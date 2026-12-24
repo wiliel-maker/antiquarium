@@ -8,6 +8,9 @@
 Музей древностей для Minecraft: раскопки, реставрация, коллекция трофеев-аксессуаров,
 музейный каталог со славой и живой дневник исследователя.
 
+**Онлайн-схемотека храмов:** https://wiliel-maker.github.io/antiquarium/
+**Репозиторий:** https://github.com/wiliel-maker/antiquarium
+
 Платформа: **NeoForge 26.3**, Minecraft 26.3, Java 25. Mod id: `antiquarium`.
 Обязательная зависимость: **Curios API** 17.0.2+26.3.
 
