@@ -1,0 +1,8 @@
+smoke_final_ru.log: BUILD SUCCESSFUL in 40s
+smoke_final_ru.log: SMOKE: музей по сети snapshot=true found=2 fame=0
+smoke_final_ru.log: SMOKE: Curios-инвентарь не найден у игрока
+smoke_final_en.log: BUILD SUCCESSFUL in 39s
+smoke_final_en.log: SMOKE: музей по сети snapshot=true found=2 fame=0
+smoke_final_en.log: SMOKE: Curios-инвентарь не найден у игрока
+PNG: run/final_ru=29, run/final_en=29
+готово

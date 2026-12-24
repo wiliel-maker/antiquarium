@@ -1,0 +1,79 @@
+﻿Compiled from "EntitiesData.java"
+public final class top.theillusivec4.curios.common.data.EntitiesData$EntitySlotEntry extends java.lang.Record implements top.theillusivec4.curios.api.type.data.IEntitiesData$IEntitySlotEntry {
+  private final boolean create;
+
+  private final top.theillusivec4.curios.api.type.data.ISlotData$Entry slot;
+
+  public static final com.mojang.serialization.Codec<top.theillusivec4.curios.api.type.data.IEntitiesData$IEntitySlotEntry> CODEC;
+
+  public top.theillusivec4.curios.common.data.EntitiesData$EntitySlotEntry(boolean, top.theillusivec4.curios.api.type.data.ISlotData$Entry);
+    Code:
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Record."<init>":()V
+         4: aload_0
+         5: iload_1
+         6: putfield      #7                  // Field create:Z
+         9: aload_0
+        10: aload_2
+        11: putfield      #13                 // Field slot:Ltop/theillusivec4/curios/api/type/data/ISlotData$Entry;
+        14: return
+
+  public final java.lang.String toString();
+    Code:
+         0: aload_0
+         1: invokedynamic #17,  0             // InvokeDynamic #0:toString:(Ltop/theillusivec4/curios/common/data/EntitiesData$EntitySlotEntry;)Ljava/lang/String;
+         6: areturn
+
+  public final int hashCode();
+    Code:
+         0: aload_0
+         1: invokedynamic #21,  0             // InvokeDynamic #0:hashCode:(Ltop/theillusivec4/curios/common/data/EntitiesData$EntitySlotEntry;)I
+         6: ireturn
+
+  public final boolean equals(java.lang.Object);
+    Code:
+         0: aload_0
+         1: aload_1
+         2: invokedynamic #25,  0             // InvokeDynamic #0:equals:(Ltop/theillusivec4/curios/common/data/EntitiesData$EntitySlotEntry;Ljava/lang/Object;)Z
+         7: ireturn
+
+  public boolean create();
+    Code:
+         0: aload_0
+         1: getfield      #7                  // Field create:Z
+         4: ireturn
+
+  public top.theillusivec4.curios.api.type.data.ISlotData$Entry slot();
+    Code:
+         0: aload_0
+         1: getfield      #13                 // Field slot:Ltop/theillusivec4/curios/api/type/data/ISlotData$Entry;
+         4: areturn
+
+  private static com.mojang.datafixers.kinds.App lambda$static$0(com.mojang.serialization.codecs.RecordCodecBuilder$Instance);
+    Code:
+         0: aload_0
+         1: getstatic     #29                 // Field com/mojang/serialization/Codec.BOOL:Lcom/mojang/serialization/codecs/PrimitiveCodec;
+         4: ldc           #35                 // String create
+         6: iconst_1
+         7: invokestatic  #36                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+        10: invokeinterface #42,  3           // InterfaceMethod com/mojang/serialization/codecs/PrimitiveCodec.optionalFieldOf:(Ljava/lang/String;Ljava/lang/Object;)Lcom/mojang/serialization/MapCodec;
+        15: invokedynamic #48,  0             // InvokeDynamic #1:apply:()Ljava/util/function/Function;
+        20: invokevirtual #52                 // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+        23: getstatic     #58                 // Field top/theillusivec4/curios/api/type/data/ISlotData$Entry.CODEC:Lcom/mojang/serialization/Codec;
+        26: ldc           #64                 // String slot
+        28: invokeinterface #65,  2           // InterfaceMethod com/mojang/serialization/Codec.fieldOf:(Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
+        33: invokedynamic #69,  0             // InvokeDynamic #2:apply:()Ljava/util/function/Function;
+        38: invokevirtual #52                 // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+        41: invokevirtual #70                 // Method com/mojang/serialization/codecs/RecordCodecBuilder$Instance.group:(Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;)Lcom/mojang/datafixers/Products$P2;
+        44: aload_0
+        45: invokedynamic #76,  0             // InvokeDynamic #3:apply:()Ljava/util/function/BiFunction;
+        50: invokevirtual #79                 // Method com/mojang/datafixers/Products$P2.apply:(Lcom/mojang/datafixers/kinds/Applicative;Ljava/util/function/BiFunction;)Lcom/mojang/datafixers/kinds/App;
+        53: areturn
+
+  static {};
+    Code:
+         0: invokedynamic #84,  0             // InvokeDynamic #4:apply:()Ljava/util/function/Function;
+         5: invokestatic  #85                 // Method com/mojang/serialization/codecs/RecordCodecBuilder.create:(Ljava/util/function/Function;)Lcom/mojang/serialization/Codec;
+         8: putstatic     #90                 // Field CODEC:Lcom/mojang/serialization/Codec;
+        11: return
+}

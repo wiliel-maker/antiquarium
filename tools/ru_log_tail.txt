@@ -1,0 +1,17 @@
+[13:47:31] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Starting FancyModLoader version 12.0.17 (CLIENT in DEV)
+[13:47:37] [modloading-worker-1/DEBUG] [io.ne.ut.ResourceLeakDetectorFactory/]: Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@3e476ab6
+[13:47:37] [modloading-sync-worker/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Loaded TOML config file C:\Users\g-ele\mc-mods\antiquarium-neoforge\run\config\curios-client.toml
+[13:47:37] [modloading-sync-worker/DEBUG] [ne.ne.ne.co.NeoForgeMod/FORGEMOD]: Loaded NeoForge config file neoforge-client.toml
+[13:47:37] [modloading-sync-worker/DEBUG] [ne.ne.fm.co.ConfigTracker/CONFIG]: Loaded TOML config file C:\Users\g-ele\mc-mods\antiquarium-neoforge\run\config\neoforge-client.toml
+[13:47:37] [modloading-sync-worker/DEBUG] [ne.ne.ne.co.NeoForgeMod/FORGEMOD]: Loaded NeoForge config file neoforge-local.toml
+...
+[13:48:04] [Render thread/INFO] [antiquarium/]: SMOKE: ╨║╨╗╨╕╨║ ╨┐╨╛ ╤Б╤В╤А╨╛╨║╨╡ ╨╝╤Г╨╖╨╡╤П handled=true selected=9
+[13:48:05] [Server thread/INFO] [antiquarium/]: SMOKE: ╨▓╤Л╨┤╨░╨╜╤Л ╨╛╤Б╨║╨╛╨╗╨║╨╕ ╨║╨╡╤А╨░╨╝╨╕╨║╨╕ ╨┤╨╗╤П ╤А╨╡╤Б╤В╨░╨▓╤А╨░╤Ж╨╕╨╕
+[13:48:06] [Render thread/INFO] [antiquarium/]: SMOKE: ╨║╨╗╨╕╨║ ╨┐╨╛ ╤А╨╡╤Ж╨╡╨┐╤В╤Г ╤А╨╡╤Б╤В╨░╨▓╤А╨░╤Ж╨╕╨╕ handled=true puzzle=true
+[13:48:06] [Render thread/INFO] [antiquarium/]: SMOKE: ╨║╨╗╨╕╨║ ╨┐╨╛ ╨┐╨╗╨╕╤В╨║╨╡ 2 handled=true puzzle=true
+[13:48:07] [Render thread/INFO] [antiquarium/]: SMOKE: ╨║╨╗╨╕╨║ ╨┐╨╛ ╨┐╨╗╨╕╤В╨║╨╡ 2 handled=true puzzle=true
+[13:48:07] [Render thread/INFO] [antiquarium/]: SMOKE: ╨║╨╗╨╕╨║ ╨┐╨╛ ╨┐╨╗╨╕╤В╨║╨╡ 1 handled=true puzzle=false
+[13:48:09] [Render thread/INFO] [antiquarium/]: SMOKE: ╨╝╤Г╨╖╨╡╨╣ ╨┐╨╛ ╤Б╨╡╤В╨╕ snapshot=true found=2 fame=0
+[13:48:09] [Render thread/INFO] [minecraft/Minecraft]: Stopping!
+[13:48:09] [Server thread/INFO] [minecraft/ServerCommonPacketListenerImpl]: Stopping singleplayer server as player logged out
+[13:48:09] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server

@@ -1,0 +1,228 @@
+﻿Compiled from "ICurioItem.java"
+public interface top.theillusivec4.curios.api.type.capability.ICurioItem {
+  public static final top.theillusivec4.curios.api.type.capability.ICurio defaultInstance;
+
+  public static top.theillusivec4.curios.api.CurioAttributeModifiers getAttributeModifiers(net.minecraft.world.item.ItemStack);
+    Code:
+         0: aload_0
+         1: invokestatic  #1                  // Method top/theillusivec4/curios/api/CuriosDataComponents.getCurioAttributeModifiersOrEmpty:(Lnet/minecraft/world/item/ItemStack;)Ltop/theillusivec4/curios/api/CurioAttributeModifiers;
+         4: astore_1
+         5: aload_1
+         6: invokevirtual #7                  // Method top/theillusivec4/curios/api/CurioAttributeModifiers.modifiers:()Ljava/util/List;
+         9: invokeinterface #13,  1           // InterfaceMethod java/util/List.isEmpty:()Z
+        14: ifeq          39
+        17: aload_0
+        18: invokestatic  #19                 // Method top/theillusivec4/curios/api/CuriosApi.getCurio:(Lnet/minecraft/world/item/ItemStack;)Ljava/util/Optional;
+        21: invokedynamic #25,  0             // InvokeDynamic #0:apply:()Ljava/util/function/Function;
+        26: invokevirtual #29                 // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+        29: getstatic     #35                 // Field top/theillusivec4/curios/api/CurioAttributeModifiers.EMPTY:Ltop/theillusivec4/curios/api/CurioAttributeModifiers;
+        32: invokevirtual #39                 // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+        35: checkcast     #8                  // class top/theillusivec4/curios/api/CurioAttributeModifiers
+        38: astore_1
+        39: aload_0
+        40: aload_1
+        41: invokestatic  #43                 // Method top/theillusivec4/curios/api/common/CuriosCommonHooks.computeModifiedAttributes:(Lnet/minecraft/world/item/ItemStack;Ltop/theillusivec4/curios/api/CurioAttributeModifiers;)Ltop/theillusivec4/curios/api/CurioAttributeModifiers;
+        44: areturn
+
+  public static void forEachModifier(net.minecraft.world.item.ItemStack, top.theillusivec4.curios.api.SlotContext, java.util.function.BiConsumer<net.minecraft.core.Holder<net.minecraft.world.entity.ai.attributes.Attribute>, net.minecraft.world.entity.ai.attributes.AttributeModifier>);
+    Code:
+         0: aload_0
+         1: invokestatic  #49                 // InterfaceMethod getAttributeModifiers:(Lnet/minecraft/world/item/ItemStack;)Ltop/theillusivec4/curios/api/CurioAttributeModifiers;
+         4: aload_1
+         5: aload_2
+         6: invokevirtual #54                 // Method top/theillusivec4/curios/api/CurioAttributeModifiers.forEach:(Ltop/theillusivec4/curios/api/SlotContext;Ljava/util/function/BiConsumer;)V
+         9: return
+
+  public static void forEachModifier(net.minecraft.world.item.ItemStack, top.theillusivec4.curios.api.type.ISlotType, java.util.function.BiConsumer<net.minecraft.core.Holder<net.minecraft.world.entity.ai.attributes.Attribute>, net.minecraft.world.entity.ai.attributes.AttributeModifier>);
+    Code:
+         0: aload_0
+         1: invokestatic  #49                 // InterfaceMethod getAttributeModifiers:(Lnet/minecraft/world/item/ItemStack;)Ltop/theillusivec4/curios/api/CurioAttributeModifiers;
+         4: aload_1
+         5: aload_2
+         6: invokevirtual #58                 // Method top/theillusivec4/curios/api/CurioAttributeModifiers.forEach:(Ltop/theillusivec4/curios/api/type/ISlotType;Ljava/util/function/BiConsumer;)V
+         9: return
+
+  public default boolean hasCurioCapability(net.minecraft.world.item.ItemStack);
+    Code:
+         0: iconst_1
+         1: ireturn
+
+  public default void curioTick(top.theillusivec4.curios.api.SlotContext, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: aload_1
+         4: invokeinterface #65,  2           // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.curioTick:(Ltop/theillusivec4/curios/api/SlotContext;)V
+         9: return
+
+  public default void onEquip(top.theillusivec4.curios.api.SlotContext, net.minecraft.world.item.ItemStack, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: aload_1
+         4: aload_2
+         5: invokeinterface #71,  3           // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.onEquip:(Ltop/theillusivec4/curios/api/SlotContext;Lnet/minecraft/world/item/ItemStack;)V
+        10: return
+
+  public default void onUnequip(top.theillusivec4.curios.api.SlotContext, net.minecraft.world.item.ItemStack, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: aload_1
+         4: aload_2
+         5: invokeinterface #75,  3           // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.onUnequip:(Ltop/theillusivec4/curios/api/SlotContext;Lnet/minecraft/world/item/ItemStack;)V
+        10: return
+
+  public default void onStateChange(top.theillusivec4.curios.api.SlotContext, net.minecraft.world.item.ItemStack, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: aload_1
+         4: aload_2
+         5: invokeinterface #78,  3           // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.onStateChange:(Ltop/theillusivec4/curios/api/SlotContext;Lnet/minecraft/world/item/ItemStack;)V
+        10: return
+
+  public default boolean canEquip(top.theillusivec4.curios.api.SlotContext, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: aload_1
+         4: invokeinterface #81,  2           // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.canEquip:(Ltop/theillusivec4/curios/api/SlotContext;)Z
+         9: ireturn
+
+  public default boolean canUnequip(top.theillusivec4.curios.api.SlotContext, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: aload_1
+         4: invokeinterface #85,  2           // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.canUnequip:(Ltop/theillusivec4/curios/api/SlotContext;)Z
+         9: ireturn
+
+  public default java.util.List<net.minecraft.network.chat.Component> getSlotsTooltip(java.util.List<net.minecraft.network.chat.Component>, net.minecraft.world.item.Item$TooltipContext, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: aload_1
+         4: aload_2
+         5: invokeinterface #88,  3           // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.getSlotsTooltip:(Ljava/util/List;Lnet/minecraft/world/item/Item$TooltipContext;)Ljava/util/List;
+        10: areturn
+
+  public default top.theillusivec4.curios.api.CurioAttributeModifiers getDefaultCurioAttributeModifiers(net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: invokeinterface #92,  1           // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.getDefaultCurioAttributeModifiers:()Ltop/theillusivec4/curios/api/CurioAttributeModifiers;
+         8: areturn
+
+  public default com.google.common.collect.Multimap<net.minecraft.core.Holder<net.minecraft.world.entity.ai.attributes.Attribute>, net.minecraft.world.entity.ai.attributes.AttributeModifier> getAttributeModifiers(top.theillusivec4.curios.api.SlotContext, net.minecraft.resources.Identifier, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: aload_1
+         4: aload_2
+         5: invokeinterface #96,  3           // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.getAttributeModifiers:(Ltop/theillusivec4/curios/api/SlotContext;Lnet/minecraft/resources/Identifier;)Lcom/google/common/collect/Multimap;
+        10: areturn
+
+  public default void onEquipFromUse(top.theillusivec4.curios.api.SlotContext, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: aload_1
+         4: invokeinterface #99,  2           // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.onEquipFromUse:(Ltop/theillusivec4/curios/api/SlotContext;)V
+         9: return
+
+  public default top.theillusivec4.curios.api.type.capability.ICurio$SoundInfo getEquipSound(top.theillusivec4.curios.api.SlotContext, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: aload_1
+         4: invokeinterface #102,  2          // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.getEquipSound:(Ltop/theillusivec4/curios/api/SlotContext;)Ltop/theillusivec4/curios/api/type/capability/ICurio$SoundInfo;
+         9: areturn
+
+  public default boolean canEquipFromUse(top.theillusivec4.curios.api.SlotContext, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: aload_1
+         4: invokeinterface #106,  2          // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.canEquipFromUse:(Ltop/theillusivec4/curios/api/SlotContext;)Z
+         9: ireturn
+
+  public default void curioBreak(top.theillusivec4.curios.api.SlotContext, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: aload_1
+         4: invokeinterface #109,  2          // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.curioBreak:(Ltop/theillusivec4/curios/api/SlotContext;)V
+         9: return
+
+  public default boolean canSync(top.theillusivec4.curios.api.SlotContext, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: aload_1
+         4: invokeinterface #112,  2          // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.canSync:(Ltop/theillusivec4/curios/api/SlotContext;)Z
+         9: ireturn
+
+  public default net.minecraft.nbt.CompoundTag writeSyncData(top.theillusivec4.curios.api.SlotContext, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: aload_1
+         4: invokeinterface #115,  2          // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.writeSyncData:(Ltop/theillusivec4/curios/api/SlotContext;)Lnet/minecraft/nbt/CompoundTag;
+         9: areturn
+
+  public default void readSyncData(top.theillusivec4.curios.api.SlotContext, net.minecraft.nbt.CompoundTag, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: aload_1
+         4: aload_2
+         5: invokeinterface #119,  3          // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.readSyncData:(Ltop/theillusivec4/curios/api/SlotContext;Lnet/minecraft/nbt/CompoundTag;)V
+        10: return
+
+  public default top.theillusivec4.curios.api.common.DropRule getDropRule(top.theillusivec4.curios.api.SlotContext, net.minecraft.world.damagesource.DamageSource, boolean, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #123                // Field top/theillusivec4/curios/api/common/DropRule.DEFAULT:Ltop/theillusivec4/curios/api/common/DropRule;
+         3: areturn
+
+  public default java.util.List<net.minecraft.network.chat.Component> getAttributesTooltip(java.util.List<net.minecraft.network.chat.Component>, net.minecraft.world.item.Item$TooltipContext, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: aload_1
+         4: aload_2
+         5: invokeinterface #129,  3          // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.getAttributesTooltip:(Ljava/util/List;Lnet/minecraft/world/item/Item$TooltipContext;)Ljava/util/List;
+        10: areturn
+
+  public default int getFortuneLevel(top.theillusivec4.curios.api.SlotContext, net.minecraft.world.level.storage.loot.LootContext, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: aload_1
+         4: aload_2
+         5: invokeinterface #132,  3          // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.getFortuneLevel:(Ltop/theillusivec4/curios/api/SlotContext;Lnet/minecraft/world/level/storage/loot/LootContext;)I
+        10: ireturn
+
+  public default int getLootingLevel(top.theillusivec4.curios.api.SlotContext, net.minecraft.world.level.storage.loot.LootContext, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: aload_1
+         4: aload_2
+         5: invokeinterface #136,  3          // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.getLootingLevel:(Ltop/theillusivec4/curios/api/SlotContext;Lnet/minecraft/world/level/storage/loot/LootContext;)I
+        10: ireturn
+
+  public default boolean makesPiglinsNeutral(top.theillusivec4.curios.api.SlotContext, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: aload_1
+         4: invokeinterface #139,  2          // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.makesPiglinsNeutral:(Ltop/theillusivec4/curios/api/SlotContext;)Z
+         9: ireturn
+
+  public default boolean canWalkOnPowderedSnow(top.theillusivec4.curios.api.SlotContext, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: aload_1
+         4: invokeinterface #142,  2          // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.canWalkOnPowderedSnow:(Ltop/theillusivec4/curios/api/SlotContext;)Z
+         9: ireturn
+
+  public default boolean isEnderMask(top.theillusivec4.curios.api.SlotContext, net.minecraft.world.entity.monster.Enderman, net.minecraft.world.item.ItemStack);
+    Code:
+         0: getstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         3: aload_1
+         4: aload_2
+         5: invokeinterface #145,  3          // InterfaceMethod top/theillusivec4/curios/api/type/capability/ICurio.isEnderMask:(Ltop/theillusivec4/curios/api/SlotContext;Lnet/minecraft/world/entity/monster/Enderman;)Z
+        10: ireturn
+
+  private static net.minecraft.world.item.ItemStack lambda$static$0();
+    Code:
+         0: getstatic     #149                // Field net/minecraft/world/item/ItemStack.EMPTY:Lnet/minecraft/world/item/ItemStack;
+         3: areturn
+
+  static {};
+    Code:
+         0: invokedynamic #154,  0            // InvokeDynamic #1:getStack:()Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         5: putstatic     #61                 // Field defaultInstance:Ltop/theillusivec4/curios/api/type/capability/ICurio;
+         8: return
+}

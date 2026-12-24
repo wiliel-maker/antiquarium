@@ -1,0 +1,333 @@
+﻿Compiled from "EntitiesData.java"
+public class top.theillusivec4.curios.common.data.EntitiesData implements top.theillusivec4.curios.api.type.data.IEntitiesData {
+  private final java.util.List<com.mojang.datafixers.util.Either<net.minecraft.tags.TagKey<net.minecraft.world.entity.EntityType<?>>, net.minecraft.resources.ResourceKey<net.minecraft.world.entity.EntityType<?>>>> entities;
+
+  private final java.util.List<com.mojang.datafixers.util.Either<java.lang.String, top.theillusivec4.curios.api.type.data.IEntitiesData$IEntitySlotEntry>> slots;
+
+  private java.lang.Boolean replace;
+
+  private java.util.List<net.neoforged.neoforge.common.conditions.ICondition> conditions;
+
+  public top.theillusivec4.curios.common.data.EntitiesData();
+    Code:
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: aload_0
+         5: new           #7                  // class java/util/ArrayList
+         8: dup
+         9: invokespecial #9                  // Method java/util/ArrayList."<init>":()V
+        12: putfield      #10                 // Field entities:Ljava/util/List;
+        15: aload_0
+        16: new           #7                  // class java/util/ArrayList
+        19: dup
+        20: invokespecial #9                  // Method java/util/ArrayList."<init>":()V
+        23: putfield      #16                 // Field slots:Ljava/util/List;
+        26: return
+
+  public top.theillusivec4.curios.api.type.data.IEntitiesData replace(boolean);
+    Code:
+         0: aload_0
+         1: iload_1
+         2: invokestatic  #19                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+         5: putfield      #25                 // Field replace:Ljava/lang/Boolean;
+         8: aload_0
+         9: areturn
+
+  public top.theillusivec4.curios.api.type.data.IEntitiesData addPlayer();
+    Code:
+         0: aload_0
+         1: iconst_1
+         2: anewarray     #29                 // class net/minecraft/tags/TagKey
+         5: dup
+         6: iconst_0
+         7: getstatic     #31                 // Field top/theillusivec4/curios/api/CuriosTags.PLAYER_LIKE:Lnet/minecraft/tags/TagKey;
+        10: aastore
+        11: invokevirtual #37                 // Method addEntities:([Lnet/minecraft/tags/TagKey;)Ltop/theillusivec4/curios/api/type/data/IEntitiesData;
+        14: areturn
+
+  public top.theillusivec4.curios.api.type.data.IEntitiesData addEntities(net.minecraft.world.entity.EntityType<?>...);
+    Code:
+         0: aload_1
+         1: astore_2
+         2: aload_2
+         3: arraylength
+         4: istore_3
+         5: iconst_0
+         6: istore        4
+         8: iload         4
+        10: iload_3
+        11: if_icmpge     45
+        14: aload_2
+        15: iload         4
+        17: aaload
+        18: astore        5
+        20: getstatic     #41                 // Field net/minecraft/core/registries/BuiltInRegistries.ENTITY_TYPE:Lnet/minecraft/core/DefaultedRegistry;
+        23: aload         5
+        25: invokeinterface #47,  2           // InterfaceMethod net/minecraft/core/DefaultedRegistry.getResourceKey:(Ljava/lang/Object;)Ljava/util/Optional;
+        30: aload_0
+        31: invokedynamic #53,  0             // InvokeDynamic #0:accept:(Ltop/theillusivec4/curios/common/data/EntitiesData;)Ljava/util/function/Consumer;
+        36: invokevirtual #57                 // Method java/util/Optional.ifPresent:(Ljava/util/function/Consumer;)V
+        39: iinc          4, 1
+        42: goto          8
+        45: aload_0
+        46: areturn
+
+  public final top.theillusivec4.curios.api.type.data.IEntitiesData addEntities(net.minecraft.tags.TagKey<net.minecraft.world.entity.EntityType<?>>...);
+    Code:
+         0: aload_1
+         1: astore_2
+         2: aload_2
+         3: arraylength
+         4: istore_3
+         5: iconst_0
+         6: istore        4
+         8: iload         4
+        10: iload_3
+        11: if_icmpge     41
+        14: aload_2
+        15: iload         4
+        17: aaload
+        18: astore        5
+        20: aload_0
+        21: getfield      #10                 // Field entities:Ljava/util/List;
+        24: aload         5
+        26: invokestatic  #63                 // Method com/mojang/datafixers/util/Either.left:(Ljava/lang/Object;)Lcom/mojang/datafixers/util/Either;
+        29: invokeinterface #69,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+        34: pop
+        35: iinc          4, 1
+        38: goto          8
+        41: aload_0
+        42: areturn
+
+  public top.theillusivec4.curios.api.type.data.IEntitiesData addAllPresetSlots();
+    Code:
+         0: aload_0
+         1: invokestatic  #75                 // Method top/theillusivec4/curios/api/CuriosSlotTypes$Preset.values:()[Ltop/theillusivec4/curios/api/CuriosSlotTypes$Preset;
+         4: invokestatic  #81                 // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+         7: invokedynamic #87,  0             // InvokeDynamic #1:apply:()Ljava/util/function/Function;
+        12: invokeinterface #91,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+        17: invokedynamic #97,  0             // InvokeDynamic #2:apply:()Ljava/util/function/IntFunction;
+        22: invokeinterface #100,  2          // InterfaceMethod java/util/stream/Stream.toArray:(Ljava/util/function/IntFunction;)[Ljava/lang/Object;
+        27: checkcast     #104                // class "[Ljava/lang/String;"
+        30: invokevirtual #106                // Method addSlots:([Ljava/lang/String;)Ltop/theillusivec4/curios/api/type/data/IEntitiesData;
+        33: areturn
+
+  public top.theillusivec4.curios.api.type.data.IEntitiesData addAllPresetSlotsExcept(top.theillusivec4.curios.api.CuriosSlotTypes$Preset...);
+    Code:
+         0: aload_0
+         1: invokestatic  #75                 // Method top/theillusivec4/curios/api/CuriosSlotTypes$Preset.values:()[Ltop/theillusivec4/curios/api/CuriosSlotTypes$Preset;
+         4: invokestatic  #81                 // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+         7: aload_1
+         8: invokedynamic #110,  0            // InvokeDynamic #3:test:([Ltop/theillusivec4/curios/api/CuriosSlotTypes$Preset;)Ljava/util/function/Predicate;
+        13: invokeinterface #114,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+        18: invokedynamic #87,  0             // InvokeDynamic #1:apply:()Ljava/util/function/Function;
+        23: invokeinterface #91,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+        28: invokedynamic #118,  0            // InvokeDynamic #4:apply:()Ljava/util/function/IntFunction;
+        33: invokeinterface #100,  2          // InterfaceMethod java/util/stream/Stream.toArray:(Ljava/util/function/IntFunction;)[Ljava/lang/Object;
+        38: checkcast     #104                // class "[Ljava/lang/String;"
+        41: invokevirtual #106                // Method addSlots:([Ljava/lang/String;)Ltop/theillusivec4/curios/api/type/data/IEntitiesData;
+        44: areturn
+
+  public top.theillusivec4.curios.api.type.data.IEntitiesData addPresetSlots(top.theillusivec4.curios.api.CuriosSlotTypes$Preset...);
+    Code:
+         0: aload_0
+         1: aload_1
+         2: invokestatic  #81                 // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+         5: invokedynamic #87,  0             // InvokeDynamic #1:apply:()Ljava/util/function/Function;
+        10: invokeinterface #91,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+        15: invokedynamic #119,  0            // InvokeDynamic #5:apply:()Ljava/util/function/IntFunction;
+        20: invokeinterface #100,  2          // InterfaceMethod java/util/stream/Stream.toArray:(Ljava/util/function/IntFunction;)[Ljava/lang/Object;
+        25: checkcast     #104                // class "[Ljava/lang/String;"
+        28: invokevirtual #106                // Method addSlots:([Ljava/lang/String;)Ltop/theillusivec4/curios/api/type/data/IEntitiesData;
+        31: areturn
+
+  public top.theillusivec4.curios.api.type.data.IEntitiesData addSlots(java.lang.String...);
+    Code:
+         0: aload_1
+         1: astore_2
+         2: aload_2
+         3: arraylength
+         4: istore_3
+         5: iconst_0
+         6: istore        4
+         8: iload         4
+        10: iload_3
+        11: if_icmpge     41
+        14: aload_2
+        15: iload         4
+        17: aaload
+        18: astore        5
+        20: aload_0
+        21: getfield      #16                 // Field slots:Ljava/util/List;
+        24: aload         5
+        26: invokestatic  #63                 // Method com/mojang/datafixers/util/Either.left:(Ljava/lang/Object;)Lcom/mojang/datafixers/util/Either;
+        29: invokeinterface #69,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+        34: pop
+        35: iinc          4, 1
+        38: goto          8
+        41: aload_0
+        42: areturn
+
+  public top.theillusivec4.curios.api.type.data.IEntitiesData addSlots(boolean, top.theillusivec4.curios.api.type.data.ISlotData...);
+    Code:
+         0: aload_2
+         1: astore_3
+         2: aload_3
+         3: arraylength
+         4: istore        4
+         6: iconst_0
+         7: istore        5
+         9: iload         5
+        11: iload         4
+        13: if_icmpge     163
+        16: aload_3
+        17: iload         5
+        19: aaload
+        20: astore        6
+        22: aload         6
+        24: invokeinterface #120,  1          // InterfaceMethod top/theillusivec4/curios/api/type/data/ISlotData.build:()Ltop/theillusivec4/curios/api/type/data/ISlotData$Entry;
+        29: astore        7
+        31: new           #126                // class top/theillusivec4/curios/common/data/SlotData$Entry
+        34: dup
+        35: aload         7
+        37: invokeinterface #128,  1          // InterfaceMethod top/theillusivec4/curios/api/type/data/ISlotData$Entry.replace:()Z
+        42: aload         6
+        44: invokeinterface #133,  1          // InterfaceMethod top/theillusivec4/curios/api/type/data/ISlotData.getId:()Ljava/lang/String;
+        49: invokestatic  #137                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+        52: aload         7
+        54: invokeinterface #140,  1          // InterfaceMethod top/theillusivec4/curios/api/type/data/ISlotData$Entry.order:()Ljava/util/Optional;
+        59: aload         7
+        61: invokeinterface #144,  1          // InterfaceMethod top/theillusivec4/curios/api/type/data/ISlotData$Entry.size:()Ljava/util/Optional;
+        66: aload         7
+        68: invokeinterface #147,  1          // InterfaceMethod top/theillusivec4/curios/api/type/data/ISlotData$Entry.operation:()Ljava/util/Optional;
+        73: aload         7
+        75: invokeinterface #150,  1          // InterfaceMethod top/theillusivec4/curios/api/type/data/ISlotData$Entry.useNativeGui:()Ljava/util/Optional;
+        80: aload         7
+        82: invokeinterface #153,  1          // InterfaceMethod top/theillusivec4/curios/api/type/data/ISlotData$Entry.hasCosmetic:()Ljava/util/Optional;
+        87: aload         7
+        89: invokeinterface #156,  1          // InterfaceMethod top/theillusivec4/curios/api/type/data/ISlotData$Entry.icon:()Ljava/util/Optional;
+        94: aload         7
+        96: invokeinterface #159,  1          // InterfaceMethod top/theillusivec4/curios/api/type/data/ISlotData$Entry.dropRule:()Ljava/util/Optional;
+       101: aload         7
+       103: invokeinterface #162,  1          // InterfaceMethod top/theillusivec4/curios/api/type/data/ISlotData$Entry.renderToggle:()Ljava/util/Optional;
+       108: aload         7
+       110: invokeinterface #165,  1          // InterfaceMethod top/theillusivec4/curios/api/type/data/ISlotData$Entry.conditions:()Ljava/util/List;
+       115: aload         7
+       117: invokeinterface #169,  1          // InterfaceMethod top/theillusivec4/curios/api/type/data/ISlotData$Entry.validators:()Ljava/util/Optional;
+       122: aload         7
+       124: invokeinterface #172,  1          // InterfaceMethod top/theillusivec4/curios/api/type/data/ISlotData$Entry.entities:()Ljava/util/Optional;
+       129: invokespecial #174                // Method top/theillusivec4/curios/common/data/SlotData$Entry."<init>":(ZLjava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;Ljava/util/List;Ljava/util/Optional;Ljava/util/Optional;)V
+       132: astore        8
+       134: aload_0
+       135: getfield      #16                 // Field slots:Ljava/util/List;
+       138: new           #177                // class top/theillusivec4/curios/common/data/EntitiesData$EntitySlotEntry
+       141: dup
+       142: iload_1
+       143: aload         8
+       145: invokespecial #179                // Method top/theillusivec4/curios/common/data/EntitiesData$EntitySlotEntry."<init>":(ZLtop/theillusivec4/curios/api/type/data/ISlotData$Entry;)V
+       148: invokestatic  #182                // Method com/mojang/datafixers/util/Either.right:(Ljava/lang/Object;)Lcom/mojang/datafixers/util/Either;
+       151: invokeinterface #69,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+       156: pop
+       157: iinc          5, 1
+       160: goto          9
+       163: aload_0
+       164: areturn
+
+  public top.theillusivec4.curios.api.type.data.IEntitiesData addSlots(top.theillusivec4.curios.api.type.data.ISlotData...);
+    Code:
+         0: aload_0
+         1: iconst_1
+         2: aload_1
+         3: invokevirtual #185                // Method addSlots:(Z[Ltop/theillusivec4/curios/api/type/data/ISlotData;)Ltop/theillusivec4/curios/api/type/data/IEntitiesData;
+         6: areturn
+
+  public top.theillusivec4.curios.api.type.data.IEntitiesData addCondition(net.neoforged.neoforge.common.conditions.ICondition);
+    Code:
+         0: aload_0
+         1: getfield      #188                // Field conditions:Ljava/util/List;
+         4: ifnonnull     18
+         7: aload_0
+         8: new           #7                  // class java/util/ArrayList
+        11: dup
+        12: invokespecial #9                  // Method java/util/ArrayList."<init>":()V
+        15: putfield      #188                // Field conditions:Ljava/util/List;
+        18: aload_0
+        19: getfield      #188                // Field conditions:Ljava/util/List;
+        22: aload_1
+        23: invokeinterface #69,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+        28: pop
+        29: aload_0
+        30: areturn
+
+  public top.theillusivec4.curios.common.data.EntitiesData$Entry build();
+    Code:
+         0: new           #190                // class top/theillusivec4/curios/common/data/EntitiesData$Entry
+         3: dup
+         4: aload_0
+         5: getfield      #25                 // Field replace:Ljava/lang/Boolean;
+         8: ifnull        21
+        11: aload_0
+        12: getfield      #25                 // Field replace:Ljava/lang/Boolean;
+        15: invokevirtual #192                // Method java/lang/Boolean.booleanValue:()Z
+        18: goto          22
+        21: iconst_0
+        22: aload_0
+        23: getfield      #10                 // Field entities:Ljava/util/List;
+        26: aload_0
+        27: getfield      #16                 // Field slots:Ljava/util/List;
+        30: aload_0
+        31: getfield      #188                // Field conditions:Ljava/util/List;
+        34: ifnull        44
+        37: aload_0
+        38: getfield      #188                // Field conditions:Ljava/util/List;
+        41: goto          47
+        44: invokestatic  #195                // InterfaceMethod java/util/List.of:()Ljava/util/List;
+        47: invokespecial #198                // Method top/theillusivec4/curios/common/data/EntitiesData$Entry."<init>":(ZLjava/util/List;Ljava/util/List;Ljava/util/List;)V
+        50: areturn
+
+  public top.theillusivec4.curios.api.type.data.IEntitiesData$Entry build();
+    Code:
+         0: aload_0
+         1: invokevirtual #201                // Method build:()Ltop/theillusivec4/curios/common/data/EntitiesData$Entry;
+         4: areturn
+
+  private static java.lang.String[] lambda$addPresetSlots$0(int);
+    Code:
+         0: iload_0
+         1: anewarray     #204                // class java/lang/String
+         4: areturn
+
+  private static java.lang.String[] lambda$addAllPresetSlotsExcept$1(int);
+    Code:
+         0: iload_0
+         1: anewarray     #204                // class java/lang/String
+         4: areturn
+
+  private static boolean lambda$addAllPresetSlotsExcept$0(top.theillusivec4.curios.api.CuriosSlotTypes$Preset[], top.theillusivec4.curios.api.CuriosSlotTypes$Preset);
+    Code:
+         0: aload_0
+         1: invokestatic  #81                 // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+         4: aload_1
+         5: dup
+         6: invokestatic  #206                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+         9: pop
+        10: invokedynamic #212,  0            // InvokeDynamic #6:test:(Ltop/theillusivec4/curios/api/CuriosSlotTypes$Preset;)Ljava/util/function/Predicate;
+        15: invokeinterface #215,  2          // InterfaceMethod java/util/stream/Stream.noneMatch:(Ljava/util/function/Predicate;)Z
+        20: ireturn
+
+  private static java.lang.String[] lambda$addAllPresetSlots$0(int);
+    Code:
+         0: iload_0
+         1: anewarray     #204                // class java/lang/String
+         4: areturn
+
+  private void lambda$addEntities$0(net.minecraft.resources.ResourceKey);
+    Code:
+         0: aload_0
+         1: getfield      #10                 // Field entities:Ljava/util/List;
+         4: aload_1
+         5: invokestatic  #182                // Method com/mojang/datafixers/util/Either.right:(Ljava/lang/Object;)Lcom/mojang/datafixers/util/Either;
+         8: invokeinterface #69,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+        13: pop
+        14: return
+}

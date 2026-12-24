@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "antiquarium:block/tide_core_side",
+    "top": "antiquarium:block/tide_core_top",
+    "bottom": "antiquarium:block/tide_core_bottom"
+  }
+}

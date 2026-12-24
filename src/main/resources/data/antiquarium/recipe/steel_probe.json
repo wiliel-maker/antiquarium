@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "antiquarium:field_probe",
+    "antiquarium:metal_fragment",
+    "antiquarium:metal_fragment",
+    "minecraft:amethyst_shard"
+  ],
+  "result": {
+    "id": "antiquarium:steel_probe"
+  }
+}

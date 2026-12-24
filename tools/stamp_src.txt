@@ -1,0 +1,12 @@
+def make_stamp(text: str, color) -> Image.Image:
+    """Штамп фиксированного размера 280×62 (после поворота — одна и та же картинка по габаритам)."""
+    w, h = 280, 62
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im, "RGBA")
+    d.rounded_rectangle([4, 4, w - 5, h - 5], radius=6, outline=color, width=3)
+    d.rounded_rectangle([10, 10, w - 11, h - 11], radius=3, outline=color, width=1)
+    # одна строка: кегль 17 гарантированно вмещает «РАСКОПКИ ЗАВЕРШЕНЫ» и «EXCAVATION COMPLETE» в 240 px
+    fit_text(im, text, 20, 12, w - 40, 38, 17, 11, color, "center", 1.1, seed=91, valign="center")
+    rot = im.rotate(-6, expand=True, resample=Image.BICUBIC)
+    return rot
+

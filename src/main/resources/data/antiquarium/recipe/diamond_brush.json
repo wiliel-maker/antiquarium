@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "antiquarium:brush",
+    "minecraft:diamond",
+    "minecraft:feather"
+  ],
+  "result": {
+    "id": "antiquarium:diamond_brush"
+  }
+}

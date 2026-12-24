@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "antiquarium:block/ember_core_side",
+    "top": "antiquarium:block/ember_core_top",
+    "bottom": "antiquarium:block/ember_core_bottom"
+  }
+}

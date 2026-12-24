@@ -1,0 +1,7 @@
+Test task 4 (client smoke logs). Work in C:\Users\g-ele\mc-mods\antiquarium-neoforge. Do NOT edit project files except writing tools/subq_result_4.txt.
+Inspect files run/smoke_final_ru.log and run/smoke_final_en.log and folders run/final_ru, run/final_en.
+Write to tools/subq_result_4.txt:
+- for each log: every line containing "BUILD SUCCESSFUL" or "BUILD FAILED",
+- every line containing "SMOKE:" with either "музей по сети" or "Curios" (quote the key part, e.g. snapshot=true/false, found=, fame=, Curios found/not found),
+- count of PNG files in run/final_ru and run/final_en.
+Keep under 15 lines. End with "готово".

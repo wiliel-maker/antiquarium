@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "antiquarium:glass_shard",
+    "antiquarium:glass_shard",
+    "minecraft:obsidian",
+    "minecraft:glowstone_dust"
+  ],
+  "result": {
+    "id": "antiquarium:obsidian_tear"
+  }
+}

@@ -1,0 +1,5 @@
+BUILD: SUCCESSFUL
+ANTIQUARIUM SELFTEST: [04:17:01] [Server thread/INFO] [antiquarium/]: ANTIQUARIUM SELFTEST: проверок 142, провалов 0, пропусков 1
+SELFTEST FAIL: none
+SELFTEST SKIP: [04:17:01] [Server thread/INFO] [antiquarium/]: SELFTEST SKIP: у FakePlayer нет Curios-инвентаря (проверяется на клиенте)
+готово

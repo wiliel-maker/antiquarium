@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "antiquarium:metal_fragment",
+    "antiquarium:metal_fragment",
+    "antiquarium:metal_fragment",
+    "antiquarium:metal_fragment",
+    "minecraft:gold_ingot"
+  ],
+  "result": {
+    "id": "antiquarium:astrolabe"
+  }
+}

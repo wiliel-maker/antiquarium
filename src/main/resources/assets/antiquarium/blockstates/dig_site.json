@@ -1,0 +1,100 @@
+{
+  "variants": {
+    "brush=0,layer=0,sealed=false": {
+      "model": "antiquarium:block/dig_site_0"
+    },
+    "brush=1,layer=0,sealed=false": {
+      "model": "antiquarium:block/dig_site_0"
+    },
+    "brush=2,layer=0,sealed=false": {
+      "model": "antiquarium:block/dig_site_0"
+    },
+    "brush=3,layer=0,sealed=false": {
+      "model": "antiquarium:block/dig_site_0"
+    },
+    "brush=0,layer=0,sealed=true": {
+      "model": "antiquarium:block/dig_site_sealed_0"
+    },
+    "brush=1,layer=0,sealed=true": {
+      "model": "antiquarium:block/dig_site_sealed_1"
+    },
+    "brush=2,layer=0,sealed=true": {
+      "model": "antiquarium:block/dig_site_sealed_2"
+    },
+    "brush=3,layer=0,sealed=true": {
+      "model": "antiquarium:block/dig_site_sealed_3"
+    },
+    "brush=0,layer=1,sealed=false": {
+      "model": "antiquarium:block/dig_site_1"
+    },
+    "brush=1,layer=1,sealed=false": {
+      "model": "antiquarium:block/dig_site_1"
+    },
+    "brush=2,layer=1,sealed=false": {
+      "model": "antiquarium:block/dig_site_1"
+    },
+    "brush=3,layer=1,sealed=false": {
+      "model": "antiquarium:block/dig_site_1"
+    },
+    "brush=0,layer=1,sealed=true": {
+      "model": "antiquarium:block/dig_site_sealed_0"
+    },
+    "brush=1,layer=1,sealed=true": {
+      "model": "antiquarium:block/dig_site_sealed_1"
+    },
+    "brush=2,layer=1,sealed=true": {
+      "model": "antiquarium:block/dig_site_sealed_2"
+    },
+    "brush=3,layer=1,sealed=true": {
+      "model": "antiquarium:block/dig_site_sealed_3"
+    },
+    "brush=0,layer=2,sealed=false": {
+      "model": "antiquarium:block/dig_site_2"
+    },
+    "brush=1,layer=2,sealed=false": {
+      "model": "antiquarium:block/dig_site_2"
+    },
+    "brush=2,layer=2,sealed=false": {
+      "model": "antiquarium:block/dig_site_2"
+    },
+    "brush=3,layer=2,sealed=false": {
+      "model": "antiquarium:block/dig_site_2"
+    },
+    "brush=0,layer=2,sealed=true": {
+      "model": "antiquarium:block/dig_site_sealed_0"
+    },
+    "brush=1,layer=2,sealed=true": {
+      "model": "antiquarium:block/dig_site_sealed_1"
+    },
+    "brush=2,layer=2,sealed=true": {
+      "model": "antiquarium:block/dig_site_sealed_2"
+    },
+    "brush=3,layer=2,sealed=true": {
+      "model": "antiquarium:block/dig_site_sealed_3"
+    },
+    "brush=0,layer=3,sealed=false": {
+      "model": "antiquarium:block/dig_site_3"
+    },
+    "brush=1,layer=3,sealed=false": {
+      "model": "antiquarium:block/dig_site_3"
+    },
+    "brush=2,layer=3,sealed=false": {
+      "model": "antiquarium:block/dig_site_3"
+    },
+    "brush=3,layer=3,sealed=false": {
+      "model": "antiquarium:block/dig_site_3"
+    },
+    "brush=0,layer=3,sealed=true": {
+      "model": "antiquarium:block/dig_site_sealed_0"
+    },
+    "brush=1,layer=3,sealed=true": {
+      "model": "antiquarium:block/dig_site_sealed_1"
+    },
+    "brush=2,layer=3,sealed=true": {
+      "model": "antiquarium:block/dig_site_sealed_2"
+    },
+    "brush=3,layer=3,sealed=true": {
+      "model": "antiquarium:block/dig_site_sealed_3"
+    }
+  }
+}

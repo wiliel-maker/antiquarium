@@ -1,0 +1,15 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 24
+  },
+  "gives": {
+    "id": "antiquarium:hint_fragment",
+    "components": {
+      "antiquarium:hint_tier": 5
+    }
+  },
+  "max_uses": 12,
+  "xp": 30,
+  "reputation_discount": 0.05
+}

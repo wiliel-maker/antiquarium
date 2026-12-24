@@ -1,0 +1,508 @@
+﻿Compiled from "CuriosCodecs.java"
+public class top.theillusivec4.curios.impl.CuriosCodecs implements top.theillusivec4.curios.api.internal.services.ICuriosCodecs {
+  public top.theillusivec4.curios.impl.CuriosCodecs();
+    Code:
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+
+  public com.mojang.serialization.Codec<top.theillusivec4.curios.api.type.ISlotType> slotTypeCodec();
+    Code:
+         0: invokedynamic #7,  0              // InvokeDynamic #0:apply:()Ljava/util/function/Function;
+         5: invokestatic  #11                 // Method com/mojang/serialization/codecs/RecordCodecBuilder.create:(Ljava/util/function/Function;)Lcom/mojang/serialization/Codec;
+         8: areturn
+
+  public com.mojang.serialization.Codec<top.theillusivec4.curios.api.type.data.ISlotData$Entry> slotDataEntryCodec();
+    Code:
+         0: getstatic     #17                 // Field net/minecraft/util/ExtraCodecs.TAG_OR_ELEMENT_ID:Lcom/mojang/serialization/Codec;
+         3: invokedynamic #23,  0             // InvokeDynamic #1:apply:()Ljava/util/function/Function;
+         8: invokedynamic #24,  0             // InvokeDynamic #2:apply:()Ljava/util/function/Function;
+        13: invokeinterface #25,  3           // InterfaceMethod com/mojang/serialization/Codec.xmap:(Ljava/util/function/Function;Ljava/util/function/Function;)Lcom/mojang/serialization/Codec;
+        18: astore_1
+        19: aload_1
+        20: invokedynamic #31,  0             // InvokeDynamic #3:apply:(Lcom/mojang/serialization/Codec;)Ljava/util/function/Function;
+        25: invokestatic  #11                 // Method com/mojang/serialization/codecs/RecordCodecBuilder.create:(Ljava/util/function/Function;)Lcom/mojang/serialization/Codec;
+        28: areturn
+
+  public com.mojang.serialization.Codec<top.theillusivec4.curios.api.type.data.IEntitiesData$Entry> entitiesDataEntryCodec();
+    Code:
+         0: getstatic     #17                 // Field net/minecraft/util/ExtraCodecs.TAG_OR_ELEMENT_ID:Lcom/mojang/serialization/Codec;
+         3: invokedynamic #34,  0             // InvokeDynamic #4:apply:()Ljava/util/function/Function;
+         8: invokedynamic #35,  0             // InvokeDynamic #5:apply:()Ljava/util/function/Function;
+        13: invokeinterface #25,  3           // InterfaceMethod com/mojang/serialization/Codec.xmap:(Ljava/util/function/Function;Ljava/util/function/Function;)Lcom/mojang/serialization/Codec;
+        18: astore_1
+        19: aload_1
+        20: invokedynamic #36,  0             // InvokeDynamic #6:apply:(Lcom/mojang/serialization/Codec;)Ljava/util/function/Function;
+        25: invokestatic  #11                 // Method com/mojang/serialization/codecs/RecordCodecBuilder.create:(Ljava/util/function/Function;)Lcom/mojang/serialization/Codec;
+        28: areturn
+
+  public com.mojang.serialization.Codec<net.minecraft.core.Holder<net.minecraft.world.entity.ai.attributes.Attribute>> slotAttributeCodec();
+    Code:
+         0: getstatic     #37                 // Field net/minecraft/resources/Identifier.CODEC:Lcom/mojang/serialization/Codec;
+         3: invokedynamic #42,  0             // InvokeDynamic #7:apply:()Ljava/util/function/Function;
+         8: invokedynamic #43,  0             // InvokeDynamic #8:apply:()Ljava/util/function/Function;
+        13: invokeinterface #25,  3           // InterfaceMethod com/mojang/serialization/Codec.xmap:(Ljava/util/function/Function;Ljava/util/function/Function;)Lcom/mojang/serialization/Codec;
+        18: areturn
+
+  public net.minecraft.network.codec.StreamCodec<net.minecraft.network.RegistryFriendlyByteBuf, net.minecraft.core.Holder<net.minecraft.world.entity.ai.attributes.Attribute>> slotAttributeStreamCodec();
+    Code:
+         0: new           #44                 // class top/theillusivec4/curios/impl/CuriosCodecs$1
+         3: dup
+         4: aload_0
+         5: invokespecial #46                 // Method top/theillusivec4/curios/impl/CuriosCodecs$1."<init>":(Ltop/theillusivec4/curios/impl/CuriosCodecs;)V
+         8: areturn
+
+  public net.minecraft.network.codec.StreamCodec<net.minecraft.network.RegistryFriendlyByteBuf, top.theillusivec4.curios.api.type.ISlotType> slotTypeStreamCodec();
+    Code:
+         0: new           #49                 // class top/theillusivec4/curios/impl/CuriosCodecs$2
+         3: dup
+         4: aload_0
+         5: invokespecial #51                 // Method top/theillusivec4/curios/impl/CuriosCodecs$2."<init>":(Ltop/theillusivec4/curios/impl/CuriosCodecs;)V
+         8: areturn
+
+  private static net.minecraft.resources.Identifier lambda$slotAttributeCodec$1(net.minecraft.core.Holder);
+    Code:
+         0: aload_0
+         1: invokeinterface #52,  1           // InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;
+         6: astore_2
+         7: aload_2
+         8: instanceof    #58                 // class top/theillusivec4/curios/api/SlotAttribute
+        11: ifeq          27
+        14: aload_2
+        15: checkcast     #58                 // class top/theillusivec4/curios/api/SlotAttribute
+        18: astore_1
+        19: aload_1
+        20: invokevirtual #60                 // Method top/theillusivec4/curios/api/SlotAttribute.id:()Ljava/lang/String;
+        23: invokestatic  #64                 // Method top/theillusivec4/curios/api/CuriosResources.resource:(Ljava/lang/String;)Lnet/minecraft/resources/Identifier;
+        26: areturn
+        27: getstatic     #70                 // Field top/theillusivec4/curios/api/CuriosSlotTypes$Preset.CURIO:Ltop/theillusivec4/curios/api/CuriosSlotTypes$Preset;
+        30: invokevirtual #76                 // Method top/theillusivec4/curios/api/CuriosSlotTypes$Preset.id:()Ljava/lang/String;
+        33: invokestatic  #64                 // Method top/theillusivec4/curios/api/CuriosResources.resource:(Ljava/lang/String;)Lnet/minecraft/resources/Identifier;
+        36: areturn
+
+  private static net.minecraft.core.Holder lambda$slotAttributeCodec$0(net.minecraft.resources.Identifier);
+    Code:
+         0: aload_0
+         1: invokevirtual #77                 // Method net/minecraft/resources/Identifier.getNamespace:()Ljava/lang/String;
+         4: ldc           #80                 // String curios
+         6: invokevirtual #82                 // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+         9: ifeq          31
+        12: aload_0
+        13: invokevirtual #88                 // Method net/minecraft/resources/Identifier.getPath:()Ljava/lang/String;
+        16: astore_1
+        17: aload_1
+        18: invokestatic  #91                 // InterfaceMethod top/theillusivec4/curios/api/type/ISlotType.get:(Ljava/lang/String;)Ltop/theillusivec4/curios/api/type/ISlotType;
+        21: astore_2
+        22: aload_2
+        23: ifnull        31
+        26: aload_1
+        27: invokestatic  #97                 // Method top/theillusivec4/curios/api/SlotAttribute.getOrCreate:(Ljava/lang/String;)Lnet/minecraft/core/Holder;
+        30: areturn
+        31: getstatic     #70                 // Field top/theillusivec4/curios/api/CuriosSlotTypes$Preset.CURIO:Ltop/theillusivec4/curios/api/CuriosSlotTypes$Preset;
+        34: invokevirtual #76                 // Method top/theillusivec4/curios/api/CuriosSlotTypes$Preset.id:()Ljava/lang/String;
+        37: invokestatic  #97                 // Method top/theillusivec4/curios/api/SlotAttribute.getOrCreate:(Ljava/lang/String;)Lnet/minecraft/core/Holder;
+        40: areturn
+
+  private static com.mojang.datafixers.kinds.App lambda$entitiesDataEntryCodec$4(com.mojang.serialization.Codec, com.mojang.serialization.codecs.RecordCodecBuilder$Instance);
+    Code:
+         0: aload_1
+         1: getstatic     #101                // Field com/mojang/serialization/Codec.BOOL:Lcom/mojang/serialization/codecs/PrimitiveCodec;
+         4: ldc           #105                // String replace
+         6: iconst_0
+         7: invokestatic  #107                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+        10: invokeinterface #113,  3          // InterfaceMethod com/mojang/serialization/codecs/PrimitiveCodec.optionalFieldOf:(Ljava/lang/String;Ljava/lang/Object;)Lcom/mojang/serialization/MapCodec;
+        15: invokedynamic #119,  0            // InvokeDynamic #9:apply:()Ljava/util/function/Function;
+        20: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+        23: aload_0
+        24: invokeinterface #126,  1          // InterfaceMethod com/mojang/serialization/Codec.listOf:()Lcom/mojang/serialization/Codec;
+        29: ldc           #130                // String entities
+        31: invokeinterface #132,  2          // InterfaceMethod com/mojang/serialization/Codec.fieldOf:(Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
+        36: invokedynamic #136,  0            // InvokeDynamic #10:apply:()Ljava/util/function/Function;
+        41: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+        44: getstatic     #137                // Field com/mojang/serialization/Codec.STRING:Lcom/mojang/serialization/codecs/PrimitiveCodec;
+        47: getstatic     #140                // Field top/theillusivec4/curios/common/data/EntitiesData$EntitySlotEntry.CODEC:Lcom/mojang/serialization/Codec;
+        50: invokestatic  #143                // InterfaceMethod com/mojang/serialization/Codec.either:(Lcom/mojang/serialization/Codec;Lcom/mojang/serialization/Codec;)Lcom/mojang/serialization/Codec;
+        53: invokeinterface #126,  1          // InterfaceMethod com/mojang/serialization/Codec.listOf:()Lcom/mojang/serialization/Codec;
+        58: ldc           #147                // String slots
+        60: invokeinterface #132,  2          // InterfaceMethod com/mojang/serialization/Codec.fieldOf:(Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
+        65: invokedynamic #149,  0            // InvokeDynamic #11:apply:()Ljava/util/function/Function;
+        70: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+        73: getstatic     #150                // Field net/neoforged/neoforge/common/conditions/ICondition.CODEC:Lcom/mojang/serialization/Codec;
+        76: invokeinterface #126,  1          // InterfaceMethod com/mojang/serialization/Codec.listOf:()Lcom/mojang/serialization/Codec;
+        81: ldc           #155                // String neoforge:conditions
+        83: invokestatic  #157                // InterfaceMethod java/util/List.of:()Ljava/util/List;
+        86: invokeinterface #163,  3          // InterfaceMethod com/mojang/serialization/Codec.optionalFieldOf:(Ljava/lang/String;Ljava/lang/Object;)Lcom/mojang/serialization/MapCodec;
+        91: invokedynamic #164,  0            // InvokeDynamic #12:apply:()Ljava/util/function/Function;
+        96: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+        99: invokevirtual #165                // Method com/mojang/serialization/codecs/RecordCodecBuilder$Instance.group:(Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;)Lcom/mojang/datafixers/Products$P4;
+       102: aload_1
+       103: invokedynamic #171,  0            // InvokeDynamic #13:apply:()Lcom/mojang/datafixers/util/Function4;
+       108: invokevirtual #174                // Method com/mojang/datafixers/Products$P4.apply:(Lcom/mojang/datafixers/kinds/Applicative;Lcom/mojang/datafixers/util/Function4;)Lcom/mojang/datafixers/kinds/App;
+       111: areturn
+
+  private static net.minecraft.util.ExtraCodecs$TagOrElementLocation lambda$entitiesDataEntryCodec$1(com.mojang.datafixers.util.Either);
+    Code:
+         0: aload_0
+         1: invokedynamic #179,  0            // InvokeDynamic #14:apply:()Ljava/util/function/Function;
+         6: invokedynamic #180,  0            // InvokeDynamic #15:apply:()Ljava/util/function/Function;
+        11: invokevirtual #181                // Method com/mojang/datafixers/util/Either.map:(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/lang/Object;
+        14: checkcast     #187                // class net/minecraft/util/ExtraCodecs$TagOrElementLocation
+        17: areturn
+
+  private static net.minecraft.util.ExtraCodecs$TagOrElementLocation lambda$entitiesDataEntryCodec$3(net.minecraft.resources.ResourceKey);
+    Code:
+         0: new           #187                // class net/minecraft/util/ExtraCodecs$TagOrElementLocation
+         3: dup
+         4: aload_0
+         5: invokevirtual #189                // Method net/minecraft/resources/ResourceKey.identifier:()Lnet/minecraft/resources/Identifier;
+         8: iconst_0
+         9: invokespecial #195                // Method net/minecraft/util/ExtraCodecs$TagOrElementLocation."<init>":(Lnet/minecraft/resources/Identifier;Z)V
+        12: areturn
+
+  private static net.minecraft.util.ExtraCodecs$TagOrElementLocation lambda$entitiesDataEntryCodec$2(net.minecraft.tags.TagKey);
+    Code:
+         0: new           #187                // class net/minecraft/util/ExtraCodecs$TagOrElementLocation
+         3: dup
+         4: aload_0
+         5: invokevirtual #198                // Method net/minecraft/tags/TagKey.location:()Lnet/minecraft/resources/Identifier;
+         8: iconst_1
+         9: invokespecial #195                // Method net/minecraft/util/ExtraCodecs$TagOrElementLocation."<init>":(Lnet/minecraft/resources/Identifier;Z)V
+        12: areturn
+
+  private static com.mojang.datafixers.util.Either lambda$entitiesDataEntryCodec$0(net.minecraft.util.ExtraCodecs$TagOrElementLocation);
+    Code:
+         0: aload_0
+         1: invokevirtual #203                // Method net/minecraft/util/ExtraCodecs$TagOrElementLocation.tag:()Z
+         4: ifeq          23
+         7: getstatic     #207                // Field net/minecraft/core/registries/Registries.ENTITY_TYPE:Lnet/minecraft/resources/ResourceKey;
+        10: aload_0
+        11: invokevirtual #213                // Method net/minecraft/util/ExtraCodecs$TagOrElementLocation.id:()Lnet/minecraft/resources/Identifier;
+        14: invokestatic  #215                // Method net/minecraft/tags/TagKey.create:(Lnet/minecraft/resources/ResourceKey;Lnet/minecraft/resources/Identifier;)Lnet/minecraft/tags/TagKey;
+        17: invokestatic  #218                // Method com/mojang/datafixers/util/Either.left:(Ljava/lang/Object;)Lcom/mojang/datafixers/util/Either;
+        20: goto          36
+        23: getstatic     #207                // Field net/minecraft/core/registries/Registries.ENTITY_TYPE:Lnet/minecraft/resources/ResourceKey;
+        26: aload_0
+        27: invokevirtual #213                // Method net/minecraft/util/ExtraCodecs$TagOrElementLocation.id:()Lnet/minecraft/resources/Identifier;
+        30: invokestatic  #222                // Method net/minecraft/resources/ResourceKey.create:(Lnet/minecraft/resources/ResourceKey;Lnet/minecraft/resources/Identifier;)Lnet/minecraft/resources/ResourceKey;
+        33: invokestatic  #225                // Method com/mojang/datafixers/util/Either.right:(Ljava/lang/Object;)Lcom/mojang/datafixers/util/Either;
+        36: areturn
+
+  private static com.mojang.datafixers.kinds.App lambda$slotDataEntryCodec$4(com.mojang.serialization.Codec, com.mojang.serialization.codecs.RecordCodecBuilder$Instance);
+    Code:
+         0: aload_1
+         1: getstatic     #101                // Field com/mojang/serialization/Codec.BOOL:Lcom/mojang/serialization/codecs/PrimitiveCodec;
+         4: ldc           #105                // String replace
+         6: iconst_0
+         7: invokestatic  #107                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+        10: invokeinterface #113,  3          // InterfaceMethod com/mojang/serialization/codecs/PrimitiveCodec.optionalFieldOf:(Ljava/lang/String;Ljava/lang/Object;)Lcom/mojang/serialization/MapCodec;
+        15: invokedynamic #228,  0            // InvokeDynamic #16:apply:()Ljava/util/function/Function;
+        20: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+        23: getstatic     #137                // Field com/mojang/serialization/Codec.STRING:Lcom/mojang/serialization/codecs/PrimitiveCodec;
+        26: ldc           #229                // String id
+        28: invokeinterface #230,  2          // InterfaceMethod com/mojang/serialization/codecs/PrimitiveCodec.optionalFieldOf:(Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
+        33: invokedynamic #232,  0            // InvokeDynamic #17:apply:()Ljava/util/function/Function;
+        38: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+        41: getstatic     #233                // Field com/mojang/serialization/Codec.INT:Lcom/mojang/serialization/codecs/PrimitiveCodec;
+        44: ldc           #236                // String order
+        46: invokeinterface #230,  2          // InterfaceMethod com/mojang/serialization/codecs/PrimitiveCodec.optionalFieldOf:(Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
+        51: invokedynamic #238,  0            // InvokeDynamic #18:apply:()Ljava/util/function/Function;
+        56: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+        59: getstatic     #233                // Field com/mojang/serialization/Codec.INT:Lcom/mojang/serialization/codecs/PrimitiveCodec;
+        62: ldc           #239                // String size
+        64: invokeinterface #230,  2          // InterfaceMethod com/mojang/serialization/codecs/PrimitiveCodec.optionalFieldOf:(Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
+        69: invokedynamic #241,  0            // InvokeDynamic #19:apply:()Ljava/util/function/Function;
+        74: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+        77: getstatic     #137                // Field com/mojang/serialization/Codec.STRING:Lcom/mojang/serialization/codecs/PrimitiveCodec;
+        80: ldc           #242                // String operation
+        82: invokeinterface #230,  2          // InterfaceMethod com/mojang/serialization/codecs/PrimitiveCodec.optionalFieldOf:(Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
+        87: invokedynamic #244,  0            // InvokeDynamic #20:apply:()Ljava/util/function/Function;
+        92: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+        95: getstatic     #101                // Field com/mojang/serialization/Codec.BOOL:Lcom/mojang/serialization/codecs/PrimitiveCodec;
+        98: ldc           #245                // String use_native_gui
+       100: invokeinterface #230,  2          // InterfaceMethod com/mojang/serialization/codecs/PrimitiveCodec.optionalFieldOf:(Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
+       105: invokedynamic #247,  0            // InvokeDynamic #21:apply:()Ljava/util/function/Function;
+       110: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+       113: getstatic     #101                // Field com/mojang/serialization/Codec.BOOL:Lcom/mojang/serialization/codecs/PrimitiveCodec;
+       116: ldc           #248                // String add_cosmetic
+       118: invokeinterface #230,  2          // InterfaceMethod com/mojang/serialization/codecs/PrimitiveCodec.optionalFieldOf:(Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
+       123: invokedynamic #250,  0            // InvokeDynamic #22:apply:()Ljava/util/function/Function;
+       128: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+       131: getstatic     #37                 // Field net/minecraft/resources/Identifier.CODEC:Lcom/mojang/serialization/Codec;
+       134: ldc           #251                // String icon
+       136: invokeinterface #253,  2          // InterfaceMethod com/mojang/serialization/Codec.optionalFieldOf:(Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
+       141: invokedynamic #254,  0            // InvokeDynamic #23:apply:()Ljava/util/function/Function;
+       146: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+       149: getstatic     #255                // Field top/theillusivec4/curios/api/common/DropRule.CODEC:Lnet/minecraft/util/StringRepresentable$EnumCodec;
+       152: ldc_w         #260                // String drop_rule
+       155: invokevirtual #262                // Method net/minecraft/util/StringRepresentable$EnumCodec.optionalFieldOf:(Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
+       158: invokedynamic #265,  0            // InvokeDynamic #24:apply:()Ljava/util/function/Function;
+       163: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+       166: getstatic     #101                // Field com/mojang/serialization/Codec.BOOL:Lcom/mojang/serialization/codecs/PrimitiveCodec;
+       169: ldc_w         #266                // String render_toggle
+       172: invokeinterface #230,  2          // InterfaceMethod com/mojang/serialization/codecs/PrimitiveCodec.optionalFieldOf:(Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
+       177: invokedynamic #268,  0            // InvokeDynamic #25:apply:()Ljava/util/function/Function;
+       182: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+       185: getstatic     #150                // Field net/neoforged/neoforge/common/conditions/ICondition.CODEC:Lcom/mojang/serialization/Codec;
+       188: invokeinterface #126,  1          // InterfaceMethod com/mojang/serialization/Codec.listOf:()Lcom/mojang/serialization/Codec;
+       193: ldc           #155                // String neoforge:conditions
+       195: invokestatic  #157                // InterfaceMethod java/util/List.of:()Ljava/util/List;
+       198: invokeinterface #163,  3          // InterfaceMethod com/mojang/serialization/Codec.optionalFieldOf:(Ljava/lang/String;Ljava/lang/Object;)Lcom/mojang/serialization/MapCodec;
+       203: invokedynamic #269,  0            // InvokeDynamic #26:apply:()Ljava/util/function/Function;
+       208: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+       211: getstatic     #37                 // Field net/minecraft/resources/Identifier.CODEC:Lcom/mojang/serialization/Codec;
+       214: invokeinterface #126,  1          // InterfaceMethod com/mojang/serialization/Codec.listOf:()Lcom/mojang/serialization/Codec;
+       219: ldc_w         #270                // String validators
+       222: invokeinterface #253,  2          // InterfaceMethod com/mojang/serialization/Codec.optionalFieldOf:(Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
+       227: invokedynamic #272,  0            // InvokeDynamic #27:apply:()Ljava/util/function/Function;
+       232: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+       235: aload_0
+       236: invokeinterface #126,  1          // InterfaceMethod com/mojang/serialization/Codec.listOf:()Lcom/mojang/serialization/Codec;
+       241: ldc           #130                // String entities
+       243: invokeinterface #253,  2          // InterfaceMethod com/mojang/serialization/Codec.optionalFieldOf:(Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
+       248: invokedynamic #273,  0            // InvokeDynamic #28:apply:()Ljava/util/function/Function;
+       253: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+       256: invokevirtual #274                // Method com/mojang/serialization/codecs/RecordCodecBuilder$Instance.group:(Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;)Lcom/mojang/datafixers/Products$P13;
+       259: aload_1
+       260: invokedynamic #277,  0            // InvokeDynamic #29:apply:()Lcom/mojang/datafixers/util/Function13;
+       265: invokevirtual #280                // Method com/mojang/datafixers/Products$P13.apply:(Lcom/mojang/datafixers/kinds/Applicative;Lcom/mojang/datafixers/util/Function13;)Lcom/mojang/datafixers/kinds/App;
+       268: areturn
+
+  private static net.minecraft.util.ExtraCodecs$TagOrElementLocation lambda$slotDataEntryCodec$1(com.mojang.datafixers.util.Either);
+    Code:
+         0: aload_0
+         1: invokedynamic #285,  0            // InvokeDynamic #30:apply:()Ljava/util/function/Function;
+         6: invokedynamic #286,  0            // InvokeDynamic #31:apply:()Ljava/util/function/Function;
+        11: invokevirtual #181                // Method com/mojang/datafixers/util/Either.map:(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/lang/Object;
+        14: checkcast     #187                // class net/minecraft/util/ExtraCodecs$TagOrElementLocation
+        17: areturn
+
+  private static net.minecraft.util.ExtraCodecs$TagOrElementLocation lambda$slotDataEntryCodec$3(net.minecraft.resources.ResourceKey);
+    Code:
+         0: new           #187                // class net/minecraft/util/ExtraCodecs$TagOrElementLocation
+         3: dup
+         4: aload_0
+         5: invokevirtual #189                // Method net/minecraft/resources/ResourceKey.identifier:()Lnet/minecraft/resources/Identifier;
+         8: iconst_0
+         9: invokespecial #195                // Method net/minecraft/util/ExtraCodecs$TagOrElementLocation."<init>":(Lnet/minecraft/resources/Identifier;Z)V
+        12: areturn
+
+  private static net.minecraft.util.ExtraCodecs$TagOrElementLocation lambda$slotDataEntryCodec$2(net.minecraft.tags.TagKey);
+    Code:
+         0: new           #187                // class net/minecraft/util/ExtraCodecs$TagOrElementLocation
+         3: dup
+         4: aload_0
+         5: invokevirtual #198                // Method net/minecraft/tags/TagKey.location:()Lnet/minecraft/resources/Identifier;
+         8: iconst_1
+         9: invokespecial #195                // Method net/minecraft/util/ExtraCodecs$TagOrElementLocation."<init>":(Lnet/minecraft/resources/Identifier;Z)V
+        12: areturn
+
+  private static com.mojang.datafixers.util.Either lambda$slotDataEntryCodec$0(net.minecraft.util.ExtraCodecs$TagOrElementLocation);
+    Code:
+         0: aload_0
+         1: invokevirtual #203                // Method net/minecraft/util/ExtraCodecs$TagOrElementLocation.tag:()Z
+         4: ifeq          23
+         7: getstatic     #207                // Field net/minecraft/core/registries/Registries.ENTITY_TYPE:Lnet/minecraft/resources/ResourceKey;
+        10: aload_0
+        11: invokevirtual #213                // Method net/minecraft/util/ExtraCodecs$TagOrElementLocation.id:()Lnet/minecraft/resources/Identifier;
+        14: invokestatic  #215                // Method net/minecraft/tags/TagKey.create:(Lnet/minecraft/resources/ResourceKey;Lnet/minecraft/resources/Identifier;)Lnet/minecraft/tags/TagKey;
+        17: invokestatic  #218                // Method com/mojang/datafixers/util/Either.left:(Ljava/lang/Object;)Lcom/mojang/datafixers/util/Either;
+        20: goto          36
+        23: getstatic     #207                // Field net/minecraft/core/registries/Registries.ENTITY_TYPE:Lnet/minecraft/resources/ResourceKey;
+        26: aload_0
+        27: invokevirtual #213                // Method net/minecraft/util/ExtraCodecs$TagOrElementLocation.id:()Lnet/minecraft/resources/Identifier;
+        30: invokestatic  #222                // Method net/minecraft/resources/ResourceKey.create:(Lnet/minecraft/resources/ResourceKey;Lnet/minecraft/resources/Identifier;)Lnet/minecraft/resources/ResourceKey;
+        33: invokestatic  #225                // Method com/mojang/datafixers/util/Either.right:(Ljava/lang/Object;)Lcom/mojang/datafixers/util/Either;
+        36: areturn
+
+  private static com.mojang.datafixers.kinds.App lambda$slotTypeCodec$0(com.mojang.serialization.codecs.RecordCodecBuilder$Instance);
+    Code:
+         0: aload_0
+         1: getstatic     #137                // Field com/mojang/serialization/Codec.STRING:Lcom/mojang/serialization/codecs/PrimitiveCodec;
+         4: ldc           #229                // String id
+         6: invokeinterface #287,  2          // InterfaceMethod com/mojang/serialization/codecs/PrimitiveCodec.fieldOf:(Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
+        11: invokedynamic #288,  0            // InvokeDynamic #32:apply:()Ljava/util/function/Function;
+        16: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+        19: getstatic     #233                // Field com/mojang/serialization/Codec.INT:Lcom/mojang/serialization/codecs/PrimitiveCodec;
+        22: ldc           #236                // String order
+        24: iconst_0
+        25: invokestatic  #289                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+        28: invokeinterface #113,  3          // InterfaceMethod com/mojang/serialization/codecs/PrimitiveCodec.optionalFieldOf:(Ljava/lang/String;Ljava/lang/Object;)Lcom/mojang/serialization/MapCodec;
+        33: invokedynamic #294,  0            // InvokeDynamic #33:apply:()Ljava/util/function/Function;
+        38: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+        41: getstatic     #233                // Field com/mojang/serialization/Codec.INT:Lcom/mojang/serialization/codecs/PrimitiveCodec;
+        44: ldc           #239                // String size
+        46: iconst_1
+        47: invokestatic  #289                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+        50: invokeinterface #113,  3          // InterfaceMethod com/mojang/serialization/codecs/PrimitiveCodec.optionalFieldOf:(Ljava/lang/String;Ljava/lang/Object;)Lcom/mojang/serialization/MapCodec;
+        55: invokedynamic #295,  0            // InvokeDynamic #34:apply:()Ljava/util/function/Function;
+        60: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+        63: getstatic     #101                // Field com/mojang/serialization/Codec.BOOL:Lcom/mojang/serialization/codecs/PrimitiveCodec;
+        66: ldc           #245                // String use_native_gui
+        68: iconst_1
+        69: invokestatic  #107                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+        72: invokeinterface #113,  3          // InterfaceMethod com/mojang/serialization/codecs/PrimitiveCodec.optionalFieldOf:(Ljava/lang/String;Ljava/lang/Object;)Lcom/mojang/serialization/MapCodec;
+        77: invokedynamic #296,  0            // InvokeDynamic #35:apply:()Ljava/util/function/Function;
+        82: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+        85: getstatic     #101                // Field com/mojang/serialization/Codec.BOOL:Lcom/mojang/serialization/codecs/PrimitiveCodec;
+        88: ldc           #248                // String add_cosmetic
+        90: iconst_0
+        91: invokestatic  #107                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+        94: invokeinterface #113,  3          // InterfaceMethod com/mojang/serialization/codecs/PrimitiveCodec.optionalFieldOf:(Ljava/lang/String;Ljava/lang/Object;)Lcom/mojang/serialization/MapCodec;
+        99: invokedynamic #297,  0            // InvokeDynamic #36:apply:()Ljava/util/function/Function;
+       104: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+       107: getstatic     #37                 // Field net/minecraft/resources/Identifier.CODEC:Lcom/mojang/serialization/Codec;
+       110: ldc           #251                // String icon
+       112: getstatic     #298                // Field top/theillusivec4/curios/api/type/ISlotType.GENERIC_ICON:Lnet/minecraft/resources/Identifier;
+       115: invokeinterface #163,  3          // InterfaceMethod com/mojang/serialization/Codec.optionalFieldOf:(Ljava/lang/String;Ljava/lang/Object;)Lcom/mojang/serialization/MapCodec;
+       120: invokedynamic #302,  0            // InvokeDynamic #37:apply:()Ljava/util/function/Function;
+       125: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+       128: getstatic     #255                // Field top/theillusivec4/curios/api/common/DropRule.CODEC:Lnet/minecraft/util/StringRepresentable$EnumCodec;
+       131: ldc_w         #260                // String drop_rule
+       134: getstatic     #303                // Field top/theillusivec4/curios/api/common/DropRule.DEFAULT:Ltop/theillusivec4/curios/api/common/DropRule;
+       137: invokevirtual #307                // Method net/minecraft/util/StringRepresentable$EnumCodec.optionalFieldOf:(Ljava/lang/String;Ljava/lang/Object;)Lcom/mojang/serialization/MapCodec;
+       140: invokedynamic #308,  0            // InvokeDynamic #38:apply:()Ljava/util/function/Function;
+       145: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+       148: getstatic     #101                // Field com/mojang/serialization/Codec.BOOL:Lcom/mojang/serialization/codecs/PrimitiveCodec;
+       151: ldc_w         #266                // String render_toggle
+       154: iconst_1
+       155: invokestatic  #107                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+       158: invokeinterface #113,  3          // InterfaceMethod com/mojang/serialization/codecs/PrimitiveCodec.optionalFieldOf:(Ljava/lang/String;Ljava/lang/Object;)Lcom/mojang/serialization/MapCodec;
+       163: invokedynamic #309,  0            // InvokeDynamic #39:apply:()Ljava/util/function/Function;
+       168: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+       171: getstatic     #37                 // Field net/minecraft/resources/Identifier.CODEC:Lcom/mojang/serialization/Codec;
+       174: invokeinterface #126,  1          // InterfaceMethod com/mojang/serialization/Codec.listOf:()Lcom/mojang/serialization/Codec;
+       179: ldc_w         #270                // String validators
+       182: invokeinterface #132,  2          // InterfaceMethod com/mojang/serialization/Codec.fieldOf:(Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
+       187: invokedynamic #310,  0            // InvokeDynamic #40:apply:()Ljava/util/function/Function;
+       192: invokedynamic #311,  0            // InvokeDynamic #41:apply:()Ljava/util/function/Function;
+       197: invokevirtual #312                // Method com/mojang/serialization/MapCodec.xmap:(Ljava/util/function/Function;Ljava/util/function/Function;)Lcom/mojang/serialization/MapCodec;
+       200: invokedynamic #315,  0            // InvokeDynamic #42:apply:()Ljava/util/function/Function;
+       205: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+       208: getstatic     #137                // Field com/mojang/serialization/Codec.STRING:Lcom/mojang/serialization/codecs/PrimitiveCodec;
+       211: invokeinterface #316,  1          // InterfaceMethod com/mojang/serialization/codecs/PrimitiveCodec.listOf:()Lcom/mojang/serialization/Codec;
+       216: invokedynamic #317,  0            // InvokeDynamic #43:apply:()Ljava/util/function/Function;
+       221: invokedynamic #318,  0            // InvokeDynamic #44:apply:()Ljava/util/function/Function;
+       226: invokeinterface #25,  3           // InterfaceMethod com/mojang/serialization/Codec.xmap:(Ljava/util/function/Function;Ljava/util/function/Function;)Lcom/mojang/serialization/Codec;
+       231: ldc           #130                // String entities
+       233: invokeinterface #132,  2          // InterfaceMethod com/mojang/serialization/Codec.fieldOf:(Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
+       238: invokedynamic #319,  0            // InvokeDynamic #45:apply:()Ljava/util/function/Function;
+       243: invokedynamic #311,  0            // InvokeDynamic #41:apply:()Ljava/util/function/Function;
+       248: invokevirtual #312                // Method com/mojang/serialization/MapCodec.xmap:(Ljava/util/function/Function;Ljava/util/function/Function;)Lcom/mojang/serialization/MapCodec;
+       251: invokedynamic #320,  0            // InvokeDynamic #46:apply:()Ljava/util/function/Function;
+       256: invokevirtual #120                // Method com/mojang/serialization/MapCodec.forGetter:(Ljava/util/function/Function;)Lcom/mojang/serialization/codecs/RecordCodecBuilder;
+       259: invokevirtual #321                // Method com/mojang/serialization/codecs/RecordCodecBuilder$Instance.group:(Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;Lcom/mojang/datafixers/kinds/App;)Lcom/mojang/datafixers/Products$P10;
+       262: aload_0
+       263: invokedynamic #324,  0            // InvokeDynamic #47:apply:()Lcom/mojang/datafixers/util/Function10;
+       268: invokevirtual #327                // Method com/mojang/datafixers/Products$P10.apply:(Lcom/mojang/datafixers/kinds/Applicative;Lcom/mojang/datafixers/util/Function10;)Lcom/mojang/datafixers/kinds/App;
+       271: areturn
+
+  private static java.util.Set lambda$slotTypeCodec$9(java.util.List);
+    Code:
+         0: new           #332                // class java/util/HashSet
+         3: dup
+         4: aload_0
+         5: invokespecial #334                // Method java/util/HashSet."<init>":(Ljava/util/Collection;)V
+         8: areturn
+
+  private static java.util.List lambda$slotTypeCodec$7(java.util.List);
+    Code:
+         0: new           #337                // class java/util/ArrayList
+         3: dup
+         4: invokespecial #339                // Method java/util/ArrayList."<init>":()V
+         7: astore_1
+         8: aload_0
+         9: aload_1
+        10: invokedynamic #340,  0            // InvokeDynamic #48:accept:(Ljava/util/List;)Ljava/util/function/Consumer;
+        15: invokeinterface #344,  2          // InterfaceMethod java/util/List.forEach:(Ljava/util/function/Consumer;)V
+        20: aload_1
+        21: areturn
+
+  private static void lambda$slotTypeCodec$8(java.util.List, net.minecraft.world.entity.EntityType);
+    Code:
+         0: aload_0
+         1: getstatic     #348                // Field net/minecraft/core/registries/BuiltInRegistries.ENTITY_TYPE:Lnet/minecraft/core/DefaultedRegistry;
+         4: aload_1
+         5: invokeinterface #353,  2          // InterfaceMethod net/minecraft/core/DefaultedRegistry.getKey:(Ljava/lang/Object;)Lnet/minecraft/resources/Identifier;
+        10: invokevirtual #359                // Method net/minecraft/resources/Identifier.toString:()Ljava/lang/String;
+        13: invokeinterface #362,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+        18: pop
+        19: return
+
+  private static java.util.List lambda$slotTypeCodec$2(java.util.List);
+    Code:
+         0: new           #337                // class java/util/ArrayList
+         3: dup
+         4: invokespecial #339                // Method java/util/ArrayList."<init>":()V
+         7: astore_1
+         8: aload_0
+         9: aload_1
+        10: invokedynamic #366,  0            // InvokeDynamic #49:accept:(Ljava/util/List;)Ljava/util/function/Consumer;
+        15: invokeinterface #344,  2          // InterfaceMethod java/util/List.forEach:(Ljava/util/function/Consumer;)V
+        20: aload_1
+        21: areturn
+
+  private static void lambda$slotTypeCodec$3(java.util.List, java.lang.String);
+    Code:
+         0: aload_1
+         1: ldc_w         #367                // String #
+         4: invokevirtual #82                 // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+         7: ifeq          46
+        10: getstatic     #207                // Field net/minecraft/core/registries/Registries.ENTITY_TYPE:Lnet/minecraft/resources/ResourceKey;
+        13: aload_1
+        14: iconst_1
+        15: invokevirtual #369                // Method java/lang/String.substring:(I)Ljava/lang/String;
+        18: invokestatic  #373                // Method net/minecraft/resources/Identifier.parse:(Ljava/lang/String;)Lnet/minecraft/resources/Identifier;
+        21: invokestatic  #215                // Method net/minecraft/tags/TagKey.create:(Lnet/minecraft/resources/ResourceKey;Lnet/minecraft/resources/Identifier;)Lnet/minecraft/tags/TagKey;
+        24: astore_2
+        25: getstatic     #348                // Field net/minecraft/core/registries/BuiltInRegistries.ENTITY_TYPE:Lnet/minecraft/core/DefaultedRegistry;
+        28: aload_2
+        29: invokeinterface #376,  2          // InterfaceMethod net/minecraft/core/DefaultedRegistry.get:(Lnet/minecraft/tags/TagKey;)Ljava/util/Optional;
+        34: aload_0
+        35: invokedynamic #379,  0            // InvokeDynamic #50:accept:(Ljava/util/List;)Ljava/util/function/Consumer;
+        40: invokevirtual #380                // Method java/util/Optional.ifPresent:(Ljava/util/function/Consumer;)V
+        43: goto          67
+        46: getstatic     #348                // Field net/minecraft/core/registries/BuiltInRegistries.ENTITY_TYPE:Lnet/minecraft/core/DefaultedRegistry;
+        49: aload_1
+        50: invokestatic  #373                // Method net/minecraft/resources/Identifier.parse:(Ljava/lang/String;)Lnet/minecraft/resources/Identifier;
+        53: invokeinterface #385,  2          // InterfaceMethod net/minecraft/core/DefaultedRegistry.get:(Lnet/minecraft/resources/Identifier;)Ljava/util/Optional;
+        58: aload_0
+        59: invokedynamic #388,  0            // InvokeDynamic #51:accept:(Ljava/util/List;)Ljava/util/function/Consumer;
+        64: invokevirtual #380                // Method java/util/Optional.ifPresent:(Ljava/util/function/Consumer;)V
+        67: return
+
+  private static void lambda$slotTypeCodec$6(java.util.List, net.minecraft.core.Holder$Reference);
+    Code:
+         0: aload_0
+         1: aload_1
+         2: invokevirtual #389                // Method net/minecraft/core/Holder$Reference.value:()Ljava/lang/Object;
+         5: checkcast     #392                // class net/minecraft/world/entity/EntityType
+         8: invokeinterface #362,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+        13: pop
+        14: return
+
+  private static void lambda$slotTypeCodec$4(java.util.List, net.minecraft.core.HolderSet$Named);
+    Code:
+         0: aload_1
+         1: aload_0
+         2: invokedynamic #394,  0            // InvokeDynamic #52:accept:(Ljava/util/List;)Ljava/util/function/Consumer;
+         7: invokevirtual #395                // Method net/minecraft/core/HolderSet$Named.forEach:(Ljava/util/function/Consumer;)V
+        10: return
+
+  private static void lambda$slotTypeCodec$5(java.util.List, net.minecraft.core.Holder);
+    Code:
+         0: aload_0
+         1: aload_1
+         2: invokeinterface #52,  1           // InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;
+         7: checkcast     #392                // class net/minecraft/world/entity/EntityType
+        10: invokeinterface #362,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+        15: pop
+        16: return
+
+  private static java.util.Set lambda$slotTypeCodec$1(java.util.List);
+    Code:
+         0: new           #332                // class java/util/HashSet
+         3: dup
+         4: aload_0
+         5: invokespecial #334                // Method java/util/HashSet."<init>":(Ljava/util/Collection;)V
+         8: areturn
+}

@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#antiquarium:desert_sites",
+  "features": "antiquarium:sun_temple",
+  "step": "underground_ores"
+}

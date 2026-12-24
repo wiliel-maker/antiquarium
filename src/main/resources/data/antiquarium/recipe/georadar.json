@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "antiquarium:steel_probe",
+    "minecraft:echo_shard",
+    "minecraft:amethyst_shard",
+    "minecraft:copper_ingot"
+  ],
+  "result": {
+    "id": "antiquarium:georadar"
+  }
+}

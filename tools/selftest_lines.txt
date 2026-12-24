@@ -1,0 +1,15 @@
+[13:46:13] [Server thread/INFO] [antiquarium/]: SELFTEST OK: ╨▒╨╛╨╜╤Г╤Б ╤Г ╤В╤А╨╛╤Д╨╡╤П bone_harp
+[13:46:13] [Server thread/INFO] [antiquarium/]: SELFTEST OK: ╨▒╨╛╨╜╤Г╤Б ╤Г ╤В╤А╨╛╤Д╨╡╤П glass_prism
+[13:46:13] [Server thread/INFO] [antiquarium/]: SELFTEST OK: ╨▒╨╛╨╜╤Г╤Б ╤Г ╤В╤А╨╛╤Д╨╡╤П astrolabe
+[13:46:13] [Server thread/INFO] [antiquarium/]: SELFTEST OK: ╨▒╨╛╨╜╤Г╤Б ╤Г ╤В╤А╨╛╤Д╨╡╤П shaman_mask
+[13:46:13] [Server thread/INFO] [antiquarium/]: SELFTEST OK: ╨▒╨╛╨╜╤Г╤Б ╤Г ╤В╤А╨╛╤Д╨╡╤П obsidian_tear
+[13:46:13] [Server thread/INFO] [antiquarium/]: SELFTEST OK: ╨▒╨╛╨╜╤Г╤Б ╤Г ╤В╤А╨╛╤Д╨╡╤П golden_egg
+[13:46:13] [Server thread/INFO] [antiquarium/]: SELFTEST OK: ╨▒╨╛╨╜╤Г╤Б ╤Г ╤В╤А╨╛╤Д╨╡╤П barrow_crown
+[13:46:13] [Server thread/INFO] [antiquarium/]: SELFTEST OK: ╨▒╨╛╨╜╤Г╤Б ╤Г ╤В╤А╨╛╤Д╨╡╤П sun_scarab
+[13:46:13] [Server thread/INFO] [antiquarium/]: SELFTEST OK: ╨▒╨╛╨╜╤Г╤Б ╤Г ╤В╤А╨╛╤Д╨╡╤П tide_pearl
+[13:46:13] [Server thread/INFO] [antiquarium/]: SELFTEST OK: ╨▒╨╛╨╜╤Г╤Б ╤Г ╤В╤А╨╛╤Д╨╡╤П jade_mask
+[13:46:13] [Server thread/INFO] [antiquarium/]: SELFTEST OK: ╨▒╨╛╨╜╤Г╤Б ╤Г ╤В╤А╨╛╤Д╨╡╤П frost_tear
+[13:46:13] [Server thread/INFO] [antiquarium/]: SELFTEST OK: ╨▒╨╛╨╜╤Г╤Б ╤Г ╤В╤А╨╛╤Д╨╡╤П ember_sigil
+[13:46:13] [Server thread/INFO] [antiquarium/]: SELFTEST OK: ╨▒╨╛╨╜╤Г╤Б ╤Г ╤В╤А╨╛╤Д╨╡╤П void_eye
+[13:46:13] [Server thread/INFO] [antiquarium/]: ANTIQUARIUM SELFTEST: ╨┐╤А╨╛╨▓╨╡╤А╨╛╨║ 143, ╨┐╤А╨╛╨▓╨░╨╗╨╛╨▓ 0, ╨┐╤А╨╛╨┐╤Г╤Б╨║╨╛╨▓ 1
+BUILD SUCCESSFUL in 9s

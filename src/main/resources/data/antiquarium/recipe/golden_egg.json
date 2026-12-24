@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "antiquarium:metal_fragment",
+    "antiquarium:metal_fragment",
+    "antiquarium:metal_fragment",
+    "antiquarium:metal_fragment",
+    "minecraft:gold_ingot",
+    "minecraft:egg"
+  ],
+  "result": {
+    "id": "antiquarium:golden_egg"
+  }
+}

@@ -1,0 +1,4 @@
+Test task 5 (journal assets and no-font rule). Work in C:\Users\g-ele\mc-mods\antiquarium-neoforge. Do NOT edit project files except writing tools/subq_result_5.txt.
+1) Count PNG files in src/main/resources/assets/antiquarium/textures/gui/journal/ru, .../en and in the root journal folder (expect 58 in ru, 58 in en, 3 shared: nav_left.png, nav_right.png, digits.png). Report actual counts and any missing shared files.
+2) Read src/main/java/com/wiliel/antiquarium/client/ExpeditionJournalScreen.java and check that it does NOT draw text with Minecraft font: search for "graphics.text(" , "centeredText(" , "font.width" , "font." in that file. Report which of these occur (expect none) and whether a languageFolder() method exists (expect yes).
+Write findings to tools/subq_result_5.txt under 15 lines. End with "готово".

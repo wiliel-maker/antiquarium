@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "antiquarium:bone_fragment",
+    "antiquarium:bone_fragment",
+    "antiquarium:bone_fragment",
+    "minecraft:charcoal"
+  ],
+  "result": {
+    "id": "antiquarium:shaman_mask"
+  }
+}

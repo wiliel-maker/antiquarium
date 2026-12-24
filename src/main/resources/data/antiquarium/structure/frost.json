@@ -1,0 +1,107 @@
+{
+  "kind": "frost",
+  "variant": "small",
+  "width": 9,
+  "height": 7,
+  "length": 9,
+  "anchor": [
+    4,
+    2,
+    4
+  ],
+  "ruin": {
+    "outer_chance": 0.24,
+    "inner_chance": 0.08
+  },
+  "palette": {
+    "B": "minecraft:blue_ice",
+    "P": "minecraft:packed_ice",
+    "S": "minecraft:snow_block",
+    "T": "minecraft:stone_bricks",
+    "C": "minecraft:cracked_stone_bricks",
+    "D": "minecraft:deepslate_tiles",
+    "E": "minecraft:deepslate_bricks",
+    "O": "minecraft:polished_deepslate",
+    "N": "minecraft:bone_block",
+    "A": "minecraft:calcite"
+  },
+  "layers": [
+    [
+      "DDDDDDDDD",
+      "DEEEEEEED",
+      "DEOOOOOED",
+      "DEONNNOED",
+      "DEONNNOED",
+      "DEONNNOED",
+      "DEOOOOOED",
+      "DEEEEEEED",
+      "DDDDDDDDD"
+    ],
+    [
+      "OOOOOOOOO",
+      "OEEEEEEEO",
+      "OEPSSSPEO",
+      "OEPBBBPEO",
+      "OEPBBBPEO",
+      "OEPBBBPEO",
+      "OEPSSSPEO",
+      "OEEEEEEEO",
+      "OOOOOOOOO"
+    ],
+    [
+      "BTTTTTTTB",
+      "TO.....OT",
+      "T.......T",
+      "T.......T",
+      "T.......T",
+      "T.......T",
+      "T.......T",
+      "TO.....OT",
+      "BTTTTTTTB"
+    ],
+    [
+      "BEEENEEEB",
+      "EO.....OE",
+      "E.......E",
+      "E.......E",
+      "N.......N",
+      "E.......E",
+      "E.......E",
+      "EO.....OE",
+      "BEEENEEEB"
+    ],
+    [
+      "BCCCPCCCB",
+      "CO.....OC",
+      "C.......C",
+      "C.......C",
+      "A.......A",
+      "C.......C",
+      "C.......C",
+      "CO.....OC",
+      "BCCCPCCCB"
+    ],
+    [
+      "EEEEEEEEE",
+      "EDDDDDDDE",
+      "EDPPPPPDE",
+      "EDPBBBPDE",
+      "EDPBSBPDE",
+      "EDPBBBPDE",
+      "EDPPPPPDE",
+      "EDDDDDDDE",
+      "EEEEEEEEE"
+    ],
+    [
+      ".........",
+      ".BBBBBBB.",
+      ".BPPPPPB.",
+      ".BPSSSPB.",
+      ".BPSSSPB.",
+      ".BPSSSPB.",
+      ".BPPPPPB.",
+      ".BBBBBBB.",
+      "........."
+    ]
+  ]
+}

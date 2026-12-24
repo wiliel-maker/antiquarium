@@ -1,0 +1,106 @@
+{
+  "kind": "jade",
+  "variant": "small",
+  "width": 9,
+  "height": 7,
+  "length": 9,
+  "anchor": [
+    4,
+    2,
+    4
+  ],
+  "ruin": {
+    "outer_chance": 0.24,
+    "inner_chance": 0.08
+  },
+  "palette": {
+    "A": "minecraft:stone_bricks",
+    "B": "minecraft:mossy_stone_bricks",
+    "C": "minecraft:mossy_cobblestone",
+    "D": "minecraft:moss_block",
+    "E": "minecraft:chiseled_stone_bricks",
+    "G": "minecraft:emerald_block",
+    "H": "minecraft:oxidized_copper",
+    "I": "minecraft:oxidized_cut_copper",
+    "N": "minecraft:deepslate_tiles"
+  },
+  "layers": [
+    [
+      "CCCCCCCCC",
+      "CNNNNNNNC",
+      "CNANANANC",
+      "CNNNNNNNC",
+      "CNANANANC",
+      "CNNNNNNNC",
+      "CNANANANC",
+      "CNNNNNNNC",
+      "CCCCCCCCC"
+    ],
+    [
+      "CCCCCCCCC",
+      "CAAAAAAAC",
+      "CAGGGGGAC",
+      "CAGAAAGAC",
+      "CAGAGAGAC",
+      "CAGAAAGAC",
+      "CAGGGGGAC",
+      "CAAAAAAAC",
+      "CCCCCCCCC"
+    ],
+    [
+      "BBBBBBBBB",
+      "BC..C..CB",
+      "BB.....BB",
+      "B.......B",
+      "BC.....CB",
+      "B.......B",
+      "BB.....BB",
+      "BC..C..CB",
+      "BBBBBBBBB"
+    ],
+    [
+      "BHHHHHHHB",
+      "BG..G..GB",
+      "BI.....IB",
+      "H.......H",
+      "BG.....GB",
+      "H.......H",
+      "BI.....IB",
+      "BG..G..GB",
+      "BHHHHHHHB"
+    ],
+    [
+      "BEEEEEEEB",
+      "BE.....EB",
+      "BE.....EB",
+      "H.......H",
+      "BG.....GB",
+      "H.......H",
+      "BE.....EB",
+      "BE.....EB",
+      "BEEEEEEEB"
+    ],
+    [
+      "BHHHHHHHB",
+      "HBBDBBBBH",
+      "HBBBBBBBH",
+      "HBB...BBH",
+      "BGG...GGB",
+      "HBB...BBH",
+      "HBBBBBBBH",
+      "HBBDBBBBH",
+      "BHHHHHHHB"
+    ],
+    [
+      ".........",
+      ".........",
+      "..GGGGG..",
+      "..B...B..",
+      "..G...G..",
+      "..B...B..",
+      "..GGGGG..",
+      ".........",
+      "........."
+    ]
+  ]
+}

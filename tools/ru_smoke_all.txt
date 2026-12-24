@@ -1,0 +1,20 @@
+[13:47:40] [Render thread/INFO] [antiquarium/]: SMOKE: ╨╛╤В╨║╤А╤Л╨▓╨░╤О ╨╝╨╕╤А smoke
+[13:47:44] [Render thread/INFO] [antiquarium/]: SMOKE interact BlockPos{x=4, y=111, z=7} -> Success[swingSource=PREDICTED, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=1 antiquarium:field_probe]], hand=1 antiquarium:field_probe
+[13:47:45] [Server thread/INFO] [antiquarium/]: SMOKE: ╤Б╨╡╤А╨▓╨╡╤А╨╜╨░╤П ╨▓╨╕╤В╤А╨╕╨╜╨░ com.wiliel.antiquarium.block.entity.DisplayCaseBlockEntity@37aacd77
+[13:47:48] [Render thread/INFO] [antiquarium/]: SMOKE: ╤В╤А╨╛╤Д╨╡╨╣ ╨▓ ╨▓╨╕╤В╤А╨╕╨╜╨╡=true client=com.wiliel.antiquarium.block.entity.DisplayCaseBlockEntity@752bc73c server=null
+[13:47:49] [Server thread/INFO] [antiquarium/]: SMOKE: ╨║╤Г╤А╨│╨░╨╜ ╨╖╨░╨╗╨╛╨╢╨╡╨╜ ╨▓ BlockPos{x=7, y=108, z=-2}
+[13:47:56] [Render thread/INFO] [antiquarium/]: SMOKE: ╨║╨╗╨╕╨║ ╨┐╨╛ ╤Б╤В╤А╨╡╨╗╨║╨╡ ╨▓╨┐╨╡╤А╤С╨┤ handled=true spread=2
+[13:47:58] [Render thread/INFO] [antiquarium/]: SMOKE: ╨┐╨╛╤Б╨╗╨╡ ╨║╨╗╨╕╨║╨░ ╨▓╨┐╨╡╤А╤С╨┤ ╤А╨░╨╖╨▓╨╛╤А╨╛╤В 2=true
+[13:47:58] [Render thread/INFO] [antiquarium/]: SMOKE: ╨║╨╗╨░╨▓╨╕╤И╨░ LEFT handled=true target=1
+[13:47:59] [Render thread/INFO] [antiquarium/]: SMOKE: ╨┐╨╛╤Б╨╗╨╡ ╨║╨╗╨░╨▓╨╕╤И╨╕ LEFT ╤А╨░╨╖╨▓╨╛╤А╨╛╤В 1=true
+[13:47:59] [Render thread/INFO] [antiquarium/]: SMOKE: ╨║╨╗╨╕╨║ ╨┐╨╛ ╨┐╨╛╨┤╤Б╨║╨░╨╖╨║╨╡ handled=true
+[13:48:00] [Render thread/INFO] [antiquarium/]: SMOKE: ╨║╨╗╨╕╨║ ╨┐╨╛ ╤В╨╛╤З╨║╨╡ 2 handled=true
+[13:48:02] [Render thread/INFO] [antiquarium/]: SMOKE: ╨┐╤А╤Л╨╢╨╛╨║ ╨╜╨░ ╤А╨░╨╖╨▓╨╛╤А╨╛╤В 2=true
+[13:48:02] [Server thread/ERROR] [antiquarium/]: SMOKE: Curios-╨╕╨╜╨▓╨╡╨╜╤В╨░╤А╤М ╨╜╨╡ ╨╜╨░╨╣╨┤╨╡╨╜ ╤Г ╨╕╨│╤А╨╛╨║╨░
+[13:48:04] [Render thread/INFO] [antiquarium/]: SMOKE: ╨║╨╗╨╕╨║ ╨┐╨╛ ╤Б╤В╤А╨╛╨║╨╡ ╨╝╤Г╨╖╨╡╤П handled=true selected=9
+[13:48:05] [Server thread/INFO] [antiquarium/]: SMOKE: ╨▓╤Л╨┤╨░╨╜╤Л ╨╛╤Б╨║╨╛╨╗╨║╨╕ ╨║╨╡╤А╨░╨╝╨╕╨║╨╕ ╨┤╨╗╤П ╤А╨╡╤Б╤В╨░╨▓╤А╨░╤Ж╨╕╨╕
+[13:48:06] [Render thread/INFO] [antiquarium/]: SMOKE: ╨║╨╗╨╕╨║ ╨┐╨╛ ╤А╨╡╤Ж╨╡╨┐╤В╤Г ╤А╨╡╤Б╤В╨░╨▓╤А╨░╤Ж╨╕╨╕ handled=true puzzle=true
+[13:48:06] [Render thread/INFO] [antiquarium/]: SMOKE: ╨║╨╗╨╕╨║ ╨┐╨╛ ╨┐╨╗╨╕╤В╨║╨╡ 2 handled=true puzzle=true
+[13:48:07] [Render thread/INFO] [antiquarium/]: SMOKE: ╨║╨╗╨╕╨║ ╨┐╨╛ ╨┐╨╗╨╕╤В╨║╨╡ 2 handled=true puzzle=true
+[13:48:07] [Render thread/INFO] [antiquarium/]: SMOKE: ╨║╨╗╨╕╨║ ╨┐╨╛ ╨┐╨╗╨╕╤В╨║╨╡ 1 handled=true puzzle=false
+[13:48:09] [Render thread/INFO] [antiquarium/]: SMOKE: ╨╝╤Г╨╖╨╡╨╣ ╨┐╨╛ ╤Б╨╡╤В╨╕ snapshot=true found=2 fame=0

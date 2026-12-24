@@ -1,0 +1,141 @@
+﻿Compiled from "CuriosRegistry.java"
+public class top.theillusivec4.curios.impl.CuriosRegistry implements top.theillusivec4.curios.api.internal.services.ICuriosRegistry {
+  private static final net.neoforged.neoforge.registries.DeferredRegister<net.neoforged.neoforge.attachment.AttachmentType<?>> ATTACHMENT_TYPES;
+
+  private static final net.neoforged.neoforge.registries.DeferredRegister<net.minecraft.advancements.triggers.CriterionTrigger<?>> CRITERION_TRIGGERS;
+
+  private static final net.neoforged.neoforge.registries.DeferredRegister<net.minecraft.commands.synchronization.ArgumentTypeInfo<?, ?>> ARGUMENT_TYPES;
+
+  private static final net.neoforged.neoforge.registries.DeferredRegister<net.minecraft.world.inventory.MenuType<?>> MENU_TYPES;
+
+  private static final net.neoforged.neoforge.registries.DeferredRegister<net.minecraft.core.component.DataComponentType<?>> DATA_COMPONENTS;
+
+  public static final java.util.function.Supplier<net.minecraft.commands.synchronization.ArgumentTypeInfo<?, ?>> CURIO_SLOT_ARGUMENT;
+
+  public static final java.util.function.Supplier<net.minecraft.world.inventory.MenuType<top.theillusivec4.curios.common.inventory.container.CuriosMenu>> CURIO_MENU;
+
+  public static final java.util.function.Supplier<top.theillusivec4.curios.common.util.EquipCurioTrigger> EQUIP_TRIGGER;
+
+  public static final java.util.function.Supplier<net.neoforged.neoforge.attachment.AttachmentType<top.theillusivec4.curios.common.capability.CurioInventory>> INVENTORY;
+
+  public static final java.util.function.Supplier<net.minecraft.core.component.DataComponentType<top.theillusivec4.curios.api.CurioAttributeModifiers>> ATTRIBUTE_MODIFIERS;
+
+  public top.theillusivec4.curios.impl.CuriosRegistry();
+    Code:
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+
+  public static void init(net.neoforged.bus.api.IEventBus);
+    Code:
+         0: getstatic     #7                  // Field ARGUMENT_TYPES:Lnet/neoforged/neoforge/registries/DeferredRegister;
+         3: aload_0
+         4: invokevirtual #13                 // Method net/neoforged/neoforge/registries/DeferredRegister.register:(Lnet/neoforged/bus/api/IEventBus;)V
+         7: getstatic     #19                 // Field MENU_TYPES:Lnet/neoforged/neoforge/registries/DeferredRegister;
+        10: aload_0
+        11: invokevirtual #13                 // Method net/neoforged/neoforge/registries/DeferredRegister.register:(Lnet/neoforged/bus/api/IEventBus;)V
+        14: getstatic     #22                 // Field ATTACHMENT_TYPES:Lnet/neoforged/neoforge/registries/DeferredRegister;
+        17: aload_0
+        18: invokevirtual #13                 // Method net/neoforged/neoforge/registries/DeferredRegister.register:(Lnet/neoforged/bus/api/IEventBus;)V
+        21: getstatic     #25                 // Field CRITERION_TRIGGERS:Lnet/neoforged/neoforge/registries/DeferredRegister;
+        24: aload_0
+        25: invokevirtual #13                 // Method net/neoforged/neoforge/registries/DeferredRegister.register:(Lnet/neoforged/bus/api/IEventBus;)V
+        28: getstatic     #28                 // Field DATA_COMPONENTS:Lnet/neoforged/neoforge/registries/DeferredRegister;
+        31: aload_0
+        32: invokevirtual #13                 // Method net/neoforged/neoforge/registries/DeferredRegister.register:(Lnet/neoforged/bus/api/IEventBus;)V
+        35: return
+
+  public net.minecraft.core.component.DataComponentType<top.theillusivec4.curios.api.CurioAttributeModifiers> getAttributeModifierComponent();
+    Code:
+         0: getstatic     #31                 // Field ATTRIBUTE_MODIFIERS:Ljava/util/function/Supplier;
+         3: invokeinterface #35,  1           // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+         8: checkcast     #41                 // class net/minecraft/core/component/DataComponentType
+        11: areturn
+
+  private static net.minecraft.core.component.DataComponentType lambda$static$4();
+    Code:
+         0: invokestatic  #43                 // InterfaceMethod net/minecraft/core/component/DataComponentType.builder:()Lnet/minecraft/core/component/DataComponentType$Builder;
+         3: getstatic     #47                 // Field top/theillusivec4/curios/api/CurioAttributeModifiers.CODEC:Lcom/mojang/serialization/Codec;
+         6: invokevirtual #53                 // Method net/minecraft/core/component/DataComponentType$Builder.persistent:(Lcom/mojang/serialization/Codec;)Lnet/minecraft/core/component/DataComponentType$Builder;
+         9: getstatic     #59                 // Field top/theillusivec4/curios/api/CurioAttributeModifiers.STREAM_CODEC:Lnet/minecraft/network/codec/StreamCodec;
+        12: invokevirtual #63                 // Method net/minecraft/core/component/DataComponentType$Builder.networkSynchronized:(Lnet/minecraft/network/codec/StreamCodec;)Lnet/minecraft/core/component/DataComponentType$Builder;
+        15: invokevirtual #67                 // Method net/minecraft/core/component/DataComponentType$Builder.cacheEncoding:()Lnet/minecraft/core/component/DataComponentType$Builder;
+        18: invokevirtual #70                 // Method net/minecraft/core/component/DataComponentType$Builder.build:()Lnet/minecraft/core/component/DataComponentType;
+        21: areturn
+
+  private static net.neoforged.neoforge.attachment.AttachmentType lambda$static$3();
+    Code:
+         0: invokedynamic #74,  0             // InvokeDynamic #0:apply:()Ljava/util/function/Function;
+         5: invokestatic  #78                 // Method net/neoforged/neoforge/attachment/AttachmentType.serializable:(Ljava/util/function/Function;)Lnet/neoforged/neoforge/attachment/AttachmentType$Builder;
+         8: invokevirtual #84                 // Method net/neoforged/neoforge/attachment/AttachmentType$Builder.copyOnDeath:()Lnet/neoforged/neoforge/attachment/AttachmentType$Builder;
+        11: invokevirtual #90                 // Method net/neoforged/neoforge/attachment/AttachmentType$Builder.build:()Lnet/neoforged/neoforge/attachment/AttachmentType;
+        14: areturn
+
+  private static top.theillusivec4.curios.common.util.EquipCurioTrigger lambda$static$2();
+    Code:
+         0: getstatic     #93                 // Field top/theillusivec4/curios/common/util/EquipCurioTrigger.INSTANCE:Ltop/theillusivec4/curios/common/util/EquipCurioTrigger;
+         3: areturn
+
+  private static net.minecraft.world.inventory.MenuType lambda$static$1();
+    Code:
+         0: invokedynamic #99,  0             // InvokeDynamic #1:create:()Lnet/neoforged/neoforge/network/IContainerFactory;
+         5: invokestatic  #103                // InterfaceMethod net/neoforged/neoforge/common/extensions/IMenuTypeExtension.create:(Lnet/neoforged/neoforge/network/IContainerFactory;)Lnet/minecraft/world/inventory/MenuType;
+         8: areturn
+
+  private static net.minecraft.commands.synchronization.ArgumentTypeInfo lambda$static$0();
+    Code:
+         0: ldc           #108                // class top/theillusivec4/curios/server/command/CurioArgumentType
+         2: invokedynamic #110,  0            // InvokeDynamic #2:get:()Ljava/util/function/Supplier;
+         7: invokestatic  #113                // Method net/minecraft/commands/synchronization/SingletonArgumentInfo.contextFree:(Ljava/util/function/Supplier;)Lnet/minecraft/commands/synchronization/SingletonArgumentInfo;
+        10: invokestatic  #119                // Method net/minecraft/commands/synchronization/ArgumentTypeInfos.registerByClass:(Ljava/lang/Class;Lnet/minecraft/commands/synchronization/ArgumentTypeInfo;)Lnet/minecraft/commands/synchronization/ArgumentTypeInfo;
+        13: areturn
+
+  static {};
+    Code:
+         0: getstatic     #125                // Field net/neoforged/neoforge/registries/NeoForgeRegistries$Keys.ATTACHMENT_TYPES:Lnet/minecraft/resources/ResourceKey;
+         3: ldc           #132                // String curios
+         5: invokestatic  #134                // Method net/neoforged/neoforge/registries/DeferredRegister.create:(Lnet/minecraft/resources/ResourceKey;Ljava/lang/String;)Lnet/neoforged/neoforge/registries/DeferredRegister;
+         8: putstatic     #22                 // Field ATTACHMENT_TYPES:Lnet/neoforged/neoforge/registries/DeferredRegister;
+        11: getstatic     #137                // Field net/minecraft/core/registries/Registries.TRIGGER_TYPE:Lnet/minecraft/resources/ResourceKey;
+        14: ldc           #132                // String curios
+        16: invokestatic  #134                // Method net/neoforged/neoforge/registries/DeferredRegister.create:(Lnet/minecraft/resources/ResourceKey;Ljava/lang/String;)Lnet/neoforged/neoforge/registries/DeferredRegister;
+        19: putstatic     #25                 // Field CRITERION_TRIGGERS:Lnet/neoforged/neoforge/registries/DeferredRegister;
+        22: getstatic     #142                // Field net/minecraft/core/registries/Registries.COMMAND_ARGUMENT_TYPE:Lnet/minecraft/resources/ResourceKey;
+        25: ldc           #132                // String curios
+        27: invokestatic  #134                // Method net/neoforged/neoforge/registries/DeferredRegister.create:(Lnet/minecraft/resources/ResourceKey;Ljava/lang/String;)Lnet/neoforged/neoforge/registries/DeferredRegister;
+        30: putstatic     #7                  // Field ARGUMENT_TYPES:Lnet/neoforged/neoforge/registries/DeferredRegister;
+        33: getstatic     #145                // Field net/minecraft/core/registries/Registries.MENU:Lnet/minecraft/resources/ResourceKey;
+        36: ldc           #132                // String curios
+        38: invokestatic  #134                // Method net/neoforged/neoforge/registries/DeferredRegister.create:(Lnet/minecraft/resources/ResourceKey;Ljava/lang/String;)Lnet/neoforged/neoforge/registries/DeferredRegister;
+        41: putstatic     #19                 // Field MENU_TYPES:Lnet/neoforged/neoforge/registries/DeferredRegister;
+        44: getstatic     #148                // Field net/minecraft/core/registries/Registries.DATA_COMPONENT_TYPE:Lnet/minecraft/resources/ResourceKey;
+        47: ldc           #132                // String curios
+        49: invokestatic  #151                // Method net/neoforged/neoforge/registries/DeferredRegister.createDataComponents:(Lnet/minecraft/resources/ResourceKey;Ljava/lang/String;)Lnet/neoforged/neoforge/registries/DeferredRegister$DataComponents;
+        52: putstatic     #28                 // Field DATA_COMPONENTS:Lnet/neoforged/neoforge/registries/DeferredRegister;
+        55: getstatic     #7                  // Field ARGUMENT_TYPES:Lnet/neoforged/neoforge/registries/DeferredRegister;
+        58: ldc           #155                // String slot_type
+        60: invokedynamic #157,  0            // InvokeDynamic #3:get:()Ljava/util/function/Supplier;
+        65: invokevirtual #158                // Method net/neoforged/neoforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+        68: putstatic     #161                // Field CURIO_SLOT_ARGUMENT:Ljava/util/function/Supplier;
+        71: getstatic     #19                 // Field MENU_TYPES:Lnet/neoforged/neoforge/registries/DeferredRegister;
+        74: ldc           #164                // String curios_container
+        76: invokedynamic #166,  0            // InvokeDynamic #4:get:()Ljava/util/function/Supplier;
+        81: invokevirtual #158                // Method net/neoforged/neoforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+        84: putstatic     #167                // Field CURIO_MENU:Ljava/util/function/Supplier;
+        87: getstatic     #25                 // Field CRITERION_TRIGGERS:Lnet/neoforged/neoforge/registries/DeferredRegister;
+        90: ldc           #170                // String equip_curio
+        92: invokedynamic #172,  0            // InvokeDynamic #5:get:()Ljava/util/function/Supplier;
+        97: invokevirtual #158                // Method net/neoforged/neoforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+       100: putstatic     #173                // Field EQUIP_TRIGGER:Ljava/util/function/Supplier;
+       103: getstatic     #22                 // Field ATTACHMENT_TYPES:Lnet/neoforged/neoforge/registries/DeferredRegister;
+       106: ldc           #176                // String inventory
+       108: invokedynamic #178,  0            // InvokeDynamic #6:get:()Ljava/util/function/Supplier;
+       113: invokevirtual #158                // Method net/neoforged/neoforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+       116: putstatic     #179                // Field INVENTORY:Ljava/util/function/Supplier;
+       119: getstatic     #28                 // Field DATA_COMPONENTS:Lnet/neoforged/neoforge/registries/DeferredRegister;
+       122: ldc           #182                // String attribute_modifiers
+       124: invokedynamic #184,  0            // InvokeDynamic #7:get:()Ljava/util/function/Supplier;
+       129: invokevirtual #158                // Method net/neoforged/neoforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredHolder;
+       132: putstatic     #31                 // Field ATTRIBUTE_MODIFIERS:Ljava/util/function/Supplier;
+       135: return
+}

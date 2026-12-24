@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "ready=false": {
+      "model": "antiquarium:block/tide_core"
+    },
+    "ready=true": {
+      "model": "antiquarium:block/tide_core_ready"
+    }
+  }
+}

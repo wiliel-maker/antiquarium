@@ -1,0 +1,109 @@
+{
+  "kind": "tide",
+  "variant": "small",
+  "width": 9,
+  "height": 7,
+  "length": 9,
+  "anchor": [
+    4,
+    2,
+    4
+  ],
+  "ruin": {
+    "outer_chance": 0.24,
+    "inner_chance": 0.08
+  },
+  "palette": {
+    "B": "minecraft:prismarine_bricks",
+    "Q": "minecraft:quartz_block",
+    "P": "minecraft:prismarine",
+    "C": "minecraft:chiseled_quartz_block",
+    "D": "minecraft:dark_prismarine",
+    "S": "minecraft:smooth_quartz",
+    "L": "minecraft:sea_lantern",
+    "I": "minecraft:lapis_block",
+    "K": "minecraft:dead_tube_coral_block",
+    "T": "minecraft:light_blue_terracotta",
+    "N": "minecraft:dead_brain_coral_block",
+    "Y": "minecraft:cyan_terracotta"
+  },
+  "layers": [
+    [
+      "DDDDDDDDD",
+      "DPPPPPPPD",
+      "DPKKKKKPD",
+      "DPKBBBKPD",
+      "DPKBNBKPD",
+      "DPKBBBKPD",
+      "DPKKKKKPD",
+      "DPPPPPPPD",
+      "DDDDDDDDD"
+    ],
+    [
+      "DDDDDDDDD",
+      "DBBBLBBBD",
+      "DBLBBBLBD",
+      "DBBQQQBBD",
+      "DLBQLQBLD",
+      "DBBQQQBBD",
+      "DBLBBBLBD",
+      "DBBBLBBBD",
+      "DDDDDDDDD"
+    ],
+    [
+      "DPDLDLDPD",
+      "PCQQLQQCP",
+      "DQ.....QD",
+      "LQ.....QL",
+      "DL.....LD",
+      "LQ.....QL",
+      "DQ.....QD",
+      "PCQQLQQCP",
+      "DPDLDLDPD"
+    ],
+    [
+      "DDDLDLDDD",
+      "DC.....CD",
+      ".Q.....Q.",
+      "L.......L",
+      "DL.....LD",
+      "L.......L",
+      ".Q.....Q.",
+      "DC.....CD",
+      "DDDLDLDDD"
+    ],
+    [
+      "DDLIIILDD",
+      "DQTTTTTQD",
+      "IY.....YI",
+      "LT.....TL",
+      "IT.....TI",
+      "LT.....TL",
+      "IY.....YI",
+      "DQTTTTTQD",
+      "DDLIIILDD"
+    ],
+    [
+      "DDDDDDDDD",
+      "DBBBBBBBD",
+      "DBPPPPPBD",
+      "DBPQQQPBD",
+      "DBPSLSPBD",
+      "DBPQQQPBD",
+      "DBPPPPPBD",
+      "DBBBBBBBD",
+      "DDDDDDDDD"
+    ],
+    [
+      ".........",
+      ".........",
+      ".........",
+      "...CLC...",
+      "...LIL...",
+      "...CLC...",
+      ".........",
+      ".........",
+      "........."
+    ]
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "parent": "antiquarium:root",
+  "display": {
+    "icon": {
+      "id": "antiquarium:barrow_crown"
+    },
+    "title": {
+      "translate": "advancements.antiquarium.clear_site.title"
+    },
+    "description": {
+      "translate": "advancements.antiquarium.clear_site.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "cleared": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "cleared"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,13 @@
+{
+  "wants": {
+    "id": "antiquarium:bone_harp",
+    "count": 1
+  },
+  "gives": {
+    "id": "minecraft:emerald",
+    "count": 7
+  },
+  "max_uses": 8,
+  "xp": 6,
+  "reputation_discount": 0.05
+}

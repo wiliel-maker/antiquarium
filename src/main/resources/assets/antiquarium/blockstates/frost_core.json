@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "ready=false": {
+      "model": "antiquarium:block/frost_core"
+    },
+    "ready=true": {
+      "model": "antiquarium:block/frost_core_ready"
+    }
+  }
+}

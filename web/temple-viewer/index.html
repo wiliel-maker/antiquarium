@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Antiquarium · Схемотека храмов</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M16 3 28 9.5v13L16 29 4 22.5v-13L16 3Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M16 3v13m0 0 12-6.5M16 16 4 9.5M16 16v13M4 16l12 6.5 12-6.5" fill="none" stroke="currentColor" stroke-width="1.25" opacity=".8"/>
+          <path d="M16 11.5 20.5 14v5L16 21.5 11.5 19v-5L16 11.5Z" fill="currentColor" opacity=".88"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">Antiquarium</span>
+          <span class="brand-sub">Схемотека храмов</span>
+        </div>
+      </div>
+      <div class="topbar-meta" id="topMeta"></div>
+    </header>
+
+    <aside class="rail" aria-label="Список структур">
+      <div class="rail-head">
+        <span class="eyebrow">Структуры</span>
+        <span class="rail-count" id="railCount">07</span>
+      </div>
+      <nav class="structure-list" id="structureList"></nav>
+      <div class="rail-foot">
+        <span class="rail-foot-line" id="railDims">9 × 7 × 9</span>
+        <span>Подземный шаблон · камера 5 × 3 × 5</span>
+      </div>
+    </aside>
+
+    <main class="stage" id="stage">
+      <div class="viewer-panel" id="viewerPanel" role="tabpanel" aria-label="Модель храма">
+        <canvas id="viewer" tabindex="0" aria-label="Трёхмерная модель храма. Стрелки — вращение, + и − — масштаб, Enter — выбрать блок в центре, Esc — снять выбор."></canvas>
+      </div>
+
+      <div class="stage-head">
+        <div class="stage-title-wrap">
+          <h1 id="structureTitle">—</h1>
+          <p class="stage-biome" id="structureBiome"></p>
+          <p class="stage-idea" id="structureIdea"></p>
+          <p class="stage-facts" id="structureFacts"></p>
+          <div class="variant-tabs" id="variantTabs" role="tablist" aria-label="Размер храма"></div>
+        </div>
+        <div class="stage-actions" role="toolbar" aria-label="Управление камерой">
+          <button type="button" class="tool-btn" id="btnRotate" aria-pressed="false" aria-label="Автовращение" title="Автовращение">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10a6 6 0 1 1-1.76-4.24M16 4v4h-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Вращение</span>
+          </button>
+          <button type="button" class="tool-btn" id="btnReset" aria-label="Сбросить камеру" title="Сбросить камеру">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10a6 6 0 1 0 1.8-4.3M4 4v4h4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Сброс</span>
+          </button>
+          <button type="button" class="tool-btn icon-only" id="btnZoomOut" title="Отдалить" aria-label="Отдалить">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </button>
+          <button type="button" class="tool-btn icon-only" id="btnZoomIn" title="Приблизить" aria-label="Приблизить">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10M10 5v10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="stage-hint" id="stageHint">
+        <span class="hint-desktop"><b>ЛКМ</b> — вращать · <b>Колесо</b> — масштаб · <b>Shift / ПКМ</b> — сдвиг · <b>Клик</b> — блок · <b>Стрелки / +−</b> — камера</span>
+        <span class="hint-touch"><b>1 палец</b> — вращать · <b>2 пальца</b> — масштаб и сдвиг · прокрутка страницы — вне модели</span>
+      </div>
+      <div class="hover-chip" id="hoverChip"></div>
+    </main>
+
+    <aside class="inspector" aria-label="Инспектор структуры">
+      <section class="panel">
+        <div class="section-head">
+          <h2>Слои</h2>
+          <button type="button" class="link-btn" id="layersAll">Показать все</button>
+        </div>
+        <div class="layer-list" id="layerList"></div>
+        <label class="range-row" for="explode">
+          <span class="range-label">Разнести слои</span>
+          <input type="range" id="explode" min="0" max="1" step="0.05" value="0">
+          <output id="explodeOut" for="explode">0.0</output>
+        </label>
+        <label class="check-row" for="ghosts">
+          <input type="checkbox" id="ghosts" checked>
+          <span class="check-box" aria-hidden="true"></span>
+          <span class="check-label">Ядро и пласты раскопа</span>
+          <span class="ghost-legend" aria-hidden="true"><i class="dot core"></i><i class="dot dig"></i></span>
+        </label>
+      </section>
+
+      <section class="panel">
+        <div class="section-head">
+          <h2>Палитра</h2>
+          <button type="button" class="link-btn" id="paletteAll">Показать все</button>
+        </div>
+        <div class="palette-list" id="paletteList"></div>
+      </section>
+
+      <section class="panel panel-block">
+        <div class="section-head">
+          <h2>Блок</h2>
+          <button type="button" class="link-btn" id="clearSelection" hidden>Снять выбор</button>
+        </div>
+        <div class="block-info" id="blockInfo"></div>
+      </section>
+    </aside>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

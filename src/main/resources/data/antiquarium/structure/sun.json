@@ -1,0 +1,106 @@
+{
+  "kind": "sun",
+  "variant": "small",
+  "width": 9,
+  "height": 7,
+  "length": 9,
+  "anchor": [
+    4,
+    2,
+    4
+  ],
+  "ruin": {
+    "outer_chance": 0.24,
+    "inner_chance": 0.08
+  },
+  "palette": {
+    "S": "minecraft:sandstone",
+    "C": "minecraft:cut_sandstone",
+    "H": "minecraft:chiseled_sandstone",
+    "M": "minecraft:smooth_sandstone",
+    "A": "minecraft:red_sandstone",
+    "K": "minecraft:chiseled_red_sandstone",
+    "O": "minecraft:orange_terracotta",
+    "Y": "minecraft:yellow_terracotta",
+    "G": "minecraft:gold_block"
+  },
+  "layers": [
+    [
+      "AAAAAAAAA",
+      "AAAAAAAAA",
+      "AAAAAAAAA",
+      "AAAAAAAAA",
+      "AAAAAAAAA",
+      "AAAAAAAAA",
+      "AAAAAAAAA",
+      "AAAAAAAAA",
+      "AAAAAAAAA"
+    ],
+    [
+      "SSSSSSSSS",
+      "SCCCCCCCS",
+      "SCCCHCCCS",
+      "SCCCCCCCS",
+      "SCHCGCHCS",
+      "SCCCCCCCS",
+      "SCCCHCCCS",
+      "SCCCCCCCS",
+      "SSSSSSSSS"
+    ],
+    [
+      "SSSSSSSSS",
+      "SKCCCCCKS",
+      "SC.....CS",
+      "SC.....CS",
+      "SC.....CS",
+      "SC.....CS",
+      "SC.....CS",
+      "SKCCCCCKS",
+      "SSSSSSSSS"
+    ],
+    [
+      "SSSSSSSSS",
+      "SHOOGOOHS",
+      "SH.....HS",
+      "SH.....HS",
+      "SG.....GS",
+      "SH.....HS",
+      "SH.....HS",
+      "SHOOGOOHS",
+      "SSSSSSSSS"
+    ],
+    [
+      "SSSSSSSSS",
+      "SMYYYYYMS",
+      "SM.....MS",
+      "SM.....MS",
+      "SY.....YS",
+      "SM.....MS",
+      "SM.....MS",
+      "SMYYYYYMS",
+      "SSSSSSSSS"
+    ],
+    [
+      ".........",
+      ".OOOOOOO.",
+      ".OHHHHHO.",
+      ".OHMMMHO.",
+      ".OHMGMHO.",
+      ".OHMMMHO.",
+      ".OHHHHHO.",
+      ".OOOOOOO.",
+      "........."
+    ],
+    [
+      ".........",
+      ".........",
+      "..OOOOO..",
+      "..OHHHO..",
+      "..OHGHO..",
+      "..OHHHO..",
+      "..OOOOO..",
+      ".........",
+      "........."
+    ]
+  ]
+}

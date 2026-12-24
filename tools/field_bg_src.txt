@@ -1,0 +1,99 @@
+﻿def make_journal_bg(w: int = 568, h: int = 384) -> Image.Image:
+    """╘юэ 568x384 (2x юЄ ярэхыш 284x192). ┬эєЄЁш Ёшёєхь т ъююЁфшэрЄрї GUI,
+    эр їюыёЄх 4x, чрЄхь єьхэ№°рхь т 2 Ёрчр фю 568x384."""
+    gui_w, gui_h = 284, 192
+    big_w, big_h = gui_w * 4, gui_h * 4
+    if os.path.isfile(AI_PARCHMENT):
+        src = Image.open(AI_PARCHMENT).convert("RGB")
+        sw, sh = src.size
+        target_ratio = gui_w / gui_h
+        crop_h = int(round(sw / target_ratio))
+        top = max(0, (sh - crop_h) // 2)
+        src = src.crop((0, top, sw, min(sh, top + crop_h)))
+        paper = src.resize((big_w, big_h), Image.LANCZOS).convert("RGBA")
+    else:
+        paper = Image.new("RGBA", (big_w, big_h), (231, 211, 172, 255))
+
+    # тшэ№хЄър ш Є╕яы√щ Єюэ яю ъЁр ь
+    yy, xx = np.mgrid[0:big_h, 0:big_w].astype(np.float32)
+    nx = (xx / (big_w - 1)) * 2 - 1
+    ny = (yy / (big_h - 1)) * 2 - 1
+    edge = np.maximum(np.abs(nx) ** 3.0, np.abs(ny) ** 3.0)
+    arr = np.asarray(paper).astype(np.float32)
+    shade = 1.0 - 0.22 * edge
+    arr[..., 0] *= shade
+    arr[..., 1] *= shade * (1.0 - 0.03 * edge)
+    arr[..., 2] *= shade * (1.0 - 0.08 * edge)
+    paper = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8), "RGBA")
+
+    draw = ImageDraw.Draw(paper, "RGBA")
+
+    def u(v: float) -> float:
+        """GUI-хфшэшЎ√ -> яшъёхыш сюы№°юую їюыёЄр (4x)."""
+        return v * 4.0
+
+    # Єюэър  тэєЄЁхээ   Ёрьър
+    draw.rectangle([u(5), u(5), u(gui_w - 5), u(gui_h - 5)],
+                   outline=(72, 50, 31, 175), width=5)
+    draw.rectangle([u(8.5), u(8.5), u(gui_w - 8.5), u(gui_h - 8.5)],
+                   outline=(176, 131, 68, 170), width=3)
+    draw.rectangle([u(11), u(11), u(gui_w - 11), u(gui_h - 11)],
+                   outline=(112, 80, 46, 70), width=2)
+
+    # єуыют√х чртшЄъш
+    def corner(x: float, y: float, sx: int, sy: int) -> None:
+        px, py = u(x), u(y)
+        col_gold = (172, 126, 62, 215)
+        col_dark = (86, 60, 36, 205)
+        for radius, a0, a1, col, width in (
+            (4.6, 0, 90, col_gold, 3),
+            (7.0, 0, 90, col_dark, 2),
+            (9.8, 20, 70, col_gold, 2),
+        ):
+            # ўхЄтхЁЄ№ юъЁєцэюёЄш, єїюф ∙р  тэєЄЁ№ юЄ єуыр
+            if sx > 0 and sy > 0:
+                box = [px - u(radius), py - u(radius), px + u(radius), py + u(radius)]
+                ang0, ang1 = a0, a1
+            elif sx < 0 and sy > 0:
+                box = [px - u(radius), py - u(radius), px + u(radius), py + u(radius)]
+                ang0, ang1 = 90, 90 + (a1 - a0)
+            elif sx < 0 and sy < 0:
+                box = [px - u(radius), py - u(radius), px + u(radius), py + u(radius)]
+                ang0, ang1 = 180, 180 + (a1 - a0)
+            else:
+                box = [px - u(radius), py - u(radius), px + u(radius), py + u(radius)]
+                ang0, ang1 = 270, 270 + (a1 - a0)
+            draw.arc(box, start=ang0, end=ang1, fill=col, width=width)
+        diamond(draw, px + sx * u(12), py + sy * u(3), u(1.4), fill=col_gold)
+        diamond(draw, px + sx * u(3), py + sy * u(12), u(1.4), fill=col_gold)
+        draw.line([px + sx * u(11), py + sy * u(8), px + sx * u(17), py + sy * u(17)],
+                  fill=col_dark, width=2)
+
+    corner(11.5, 11.5, 1, 1)
+    corner(gui_w - 11.5, 11.5, -1, 1)
+    corner(11.5, gui_h - 11.5, 1, -1)
+    corner(gui_w - 11.5, gui_h - 11.5, -1, -1)
+
+    # тхЁїэшщ ЁрчфхышЄхы№ яюф чруюыютъюь (y=34 GUI)
+    y_rule = u(34)
+    draw.line([u(20), y_rule, u(gui_w - 20), y_rule], fill=(96, 70, 42, 165), width=3)
+    draw.line([u(20), y_rule + 5, u(gui_w - 20), y_rule + 5],
+              fill=(182, 138, 74, 110), width=2)
+    diamond(draw, u(gui_w / 2), y_rule, u(2.8), fill=(169, 124, 60, 235), outline=(86, 60, 36, 225))
+    diamond(draw, u(gui_w / 2 - 8), y_rule, u(1.2), fill=(169, 124, 60, 215))
+    diamond(draw, u(gui_w / 2 + 8), y_rule, u(1.2), fill=(169, 124, 60, 215))
+
+    # тхЁЄшъры№э√щ ЁрчфхышЄхы№ x=178 GUI
+    x_div = u(178)
+    draw.line([x_div, u(40), x_div, u(167)], fill=(96, 70, 42, 125), width=3)
+    for yy_gui in range(43, 167, 8):
+        radial = abs(yy_gui - 104)
+        col = (176, 131, 68, 150 if radial > 28 else 205)
+        diamond(draw, x_div, u(yy_gui), u(1.0), fill=col)
+    for y_term in (39.5, 168.5):
+        diamond(draw, x_div, u(y_term), u(2.8), fill=(169, 124, 60, 235), outline=(86, 60, 36, 225))
+
+    # эшцэ   ышэш  эрф яюфёърчъющ
+    draw.line([u(20), u(167), u(gui_w - 20), u(167)], fill=(96, 70, 42, 95), width=2)
+
+    # рёЄЁюы сш -тюф эющ чэръ т 

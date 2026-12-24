@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "antiquarium:bronze_crow",
+    "antiquarium:astrolabe",
+    "antiquarium:obsidian_tear",
+    "antiquarium:tide_pearl",
+    "antiquarium:void_eye"
+  ]
+}

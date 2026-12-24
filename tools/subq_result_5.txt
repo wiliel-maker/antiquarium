@@ -1,0 +1,11 @@
+1) PNG counts in textures/gui/journal:
+   ru: 58 (expected 58) — OK
+   en: 58 (expected 58) — OK
+   root: 3 (expected 3) — digits.png, nav_left.png, nav_right.png present, none missing
+2) ExpeditionJournalScreen.java:
+   graphics.text( : none
+   centeredText(  : none
+   font.width     : none
+   font.         : none
+   languageFolder() exists: yes (declared line 527, used line 519)
+готово

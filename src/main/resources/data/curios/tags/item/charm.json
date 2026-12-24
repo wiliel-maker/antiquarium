@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "antiquarium:clay_idol",
+    "antiquarium:bone_harp",
+    "antiquarium:glass_prism",
+    "antiquarium:shaman_mask",
+    "antiquarium:golden_egg",
+    "antiquarium:barrow_crown",
+    "antiquarium:sun_scarab",
+    "antiquarium:jade_mask",
+    "antiquarium:frost_tear",
+    "antiquarium:ember_sigil"
+  ]
+}

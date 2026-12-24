@@ -1,0 +1,8 @@
+Test task 3 (server self-test). Work in C:\Users\g-ele\mc-mods\antiquarium-neoforge. Do NOT edit project files except writing tools/subq_result_3.txt.
+Run: .\gradlew.bat runSelftest --console=plain
+Then inspect the output and write to tools/subq_result_3.txt:
+- BUILD line (SUCCESSFUL/FAILED),
+- the exact line containing "ANTIQUARIUM SELFTEST" (or note if missing),
+- every line containing "SELFTEST FAIL" (or "none"),
+- every line containing "SELFTEST SKIP" (or "none").
+Keep it under 15 lines. End with "готово".

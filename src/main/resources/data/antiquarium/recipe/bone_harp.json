@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "antiquarium:bone_fragment",
+    "antiquarium:bone_fragment",
+    "minecraft:string",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "antiquarium:bone_harp"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": "minecraft:feather",
+    "#": "minecraft:copper_ingot",
+    "I": "minecraft:stick"
+  },
+  "pattern": [
+    "X#",
+    " I"
+  ],
+  "result": {
+    "id": "antiquarium:brush"
+  }
+}

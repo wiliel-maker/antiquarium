@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "minecraft:oak_planks",
+    "B": "minecraft:book",
+    "A": "minecraft:amethyst_shard"
+  },
+  "pattern": [
+    "PPP",
+    " B ",
+    " A "
+  ],
+  "result": {
+    "id": "antiquarium:curator_desk"
+  }
+}

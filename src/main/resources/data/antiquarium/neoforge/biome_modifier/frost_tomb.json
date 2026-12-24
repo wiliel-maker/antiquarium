@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#antiquarium:snowy_sites",
+  "features": "antiquarium:frost_tomb",
+  "step": "underground_ores"
+}

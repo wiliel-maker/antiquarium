@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "antiquarium:block/frost_core_side",
+    "top": "antiquarium:block/frost_core_top",
+    "bottom": "antiquarium:block/frost_core_bottom"
+  }
+}

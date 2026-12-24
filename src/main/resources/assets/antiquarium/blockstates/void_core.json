@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "ready=false": {
+      "model": "antiquarium:block/void_core"
+    },
+    "ready=true": {
+      "model": "antiquarium:block/void_core_ready"
+    }
+  }
+}

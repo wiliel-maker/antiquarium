@@ -1,0 +1,13 @@
+{
+  "wants": {
+    "id": "antiquarium:shaman_mask",
+    "count": 1
+  },
+  "gives": {
+    "id": "minecraft:emerald",
+    "count": 15
+  },
+  "max_uses": 6,
+  "xp": 10,
+  "reputation_discount": 0.05
+}

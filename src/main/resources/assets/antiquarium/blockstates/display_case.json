@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "occupied=false": {
+      "model": "antiquarium:block/display_case"
+    },
+    "occupied=true": {
+      "model": "antiquarium:block/display_case"
+    }
+  }
+}

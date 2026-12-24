@@ -1,0 +1,7 @@
+Test task 1 (static resources). Work in C:\Users\g-ele\mc-mods\antiquarium-neoforge. Do NOT edit any project files. Only write your report to tools/subq_result_1.txt.
+Run: python tools/validate_resources.py
+Read its output. Write to tools/subq_result_1.txt:
+- the exact summary line(s) with counts of JSON, items, blocks,
+- whether it printed "все проверки пройдены" (or the number of errors),
+- if there are errors, list them verbatim.
+Keep the report under 15 lines. End with the word "готово".

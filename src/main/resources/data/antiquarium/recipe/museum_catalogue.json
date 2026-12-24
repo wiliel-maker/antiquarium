@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:gold_ingot",
+    "minecraft:ink_sac"
+  ],
+  "result": {
+    "id": "antiquarium:museum_catalogue"
+  }
+}

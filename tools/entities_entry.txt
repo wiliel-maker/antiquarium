@@ -1,0 +1,19 @@
+﻿Compiled from "IEntitiesData.java"
+public interface top.theillusivec4.curios.api.type.data.IEntitiesData$Entry {
+  public static final com.mojang.serialization.Codec<top.theillusivec4.curios.api.type.data.IEntitiesData$Entry> CODEC;
+
+  public abstract boolean replace();
+
+  public abstract java.util.List<com.mojang.datafixers.util.Either<net.minecraft.tags.TagKey<net.minecraft.world.entity.EntityType<?>>, net.minecraft.resources.ResourceKey<net.minecraft.world.entity.EntityType<?>>>> entities();
+
+  public abstract java.util.List<com.mojang.datafixers.util.Either<java.lang.String, top.theillusivec4.curios.api.type.data.IEntitiesData$IEntitySlotEntry>> slots();
+
+  public abstract java.util.List<net.neoforged.neoforge.common.conditions.ICondition> conditions();
+
+  static {};
+    Code:
+         0: getstatic     #1                  // Field top/theillusivec4/curios/api/internal/CuriosServices.CODECS:Ltop/theillusivec4/curios/api/internal/services/ICuriosCodecs;
+         3: invokeinterface #7,  1            // InterfaceMethod top/theillusivec4/curios/api/internal/services/ICuriosCodecs.entitiesDataEntryCodec:()Lcom/mojang/serialization/Codec;
+         8: putstatic     #13                 // Field CODEC:Lcom/mojang/serialization/Codec;
+        11: return
+}

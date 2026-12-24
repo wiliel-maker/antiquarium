@@ -1,0 +1,108 @@
+{
+  "kind": "ember",
+  "variant": "small",
+  "width": 9,
+  "height": 7,
+  "length": 9,
+  "anchor": [
+    4,
+    2,
+    4
+  ],
+  "ruin": {
+    "outer_chance": 0.24,
+    "inner_chance": 0.08
+  },
+  "palette": {
+    "A": "minecraft:basalt",
+    "B": "minecraft:blackstone",
+    "P": "minecraft:polished_blackstone",
+    "K": "minecraft:polished_blackstone_bricks",
+    "C": "minecraft:chiseled_polished_blackstone",
+    "X": "minecraft:cracked_polished_blackstone_bricks",
+    "G": "minecraft:gilded_blackstone",
+    "M": "minecraft:nether_bricks",
+    "D": "minecraft:red_nether_bricks",
+    "H": "minecraft:shroomlight",
+    "L": "minecraft:glowstone"
+  },
+  "layers": [
+    [
+      "AAAAAAAAA",
+      "ABBBBBBBA",
+      "ABBBBBBBA",
+      "ABBBBBBBA",
+      "ABBBBBBBA",
+      "ABBBBBBBA",
+      "ABBBBBBBA",
+      "ABBBBBBBA",
+      "AAAAAAAAA"
+    ],
+    [
+      "PPPPPPPPP",
+      "PKKKKKKKP",
+      "PKCCCCCKP",
+      "PKCMGMCKP",
+      "PKCMLMCKP",
+      "PKCMGMCKP",
+      "PKCCCCCKP",
+      "PKKKKKKKP",
+      "PPPPPPPPP"
+    ],
+    [
+      ".BBCGCBB.",
+      "BKKCGCKKB",
+      "BK.....KB",
+      "BC.....CB",
+      "BG.....GB",
+      "BC.....CB",
+      "BX.....XB",
+      "BKKCGCKKB",
+      ".BBCGCBB."
+    ],
+    [
+      ".KCHGHCK.",
+      ".KCCCCCK.",
+      ".K.....K.",
+      ".C.....C.",
+      ".G.....G.",
+      ".C.....C.",
+      ".X.....X.",
+      ".KCCCCCK.",
+      ".KCHGHCK."
+    ],
+    [
+      ".PCPCPCP.",
+      ".P.....P.",
+      ".C.....C.",
+      ".G.....G.",
+      ".L.....L.",
+      ".G.....G.",
+      ".C.....C.",
+      ".P.....P.",
+      ".PCPCPCP."
+    ],
+    [
+      "..KDLDK..",
+      ".M.....M.",
+      ".G.....G.",
+      ".H.....H.",
+      ".L.....L.",
+      ".H.....H.",
+      ".G.....G.",
+      ".M.....M.",
+      "..KDLDK.."
+    ],
+    [
+      "...GLG...",
+      ".........",
+      ".........",
+      ".........",
+      ".H.....H.",
+      ".........",
+      ".........",
+      ".........",
+      "...GLG..."
+    ]
+  ]
+}

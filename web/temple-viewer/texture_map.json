@@ -1,0 +1,769 @@
+{
+  "amethyst_block": {
+    "id": "minecraft:amethyst_block",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/amethyst_block.png",
+      "side": "assets/minecraft/textures/block/amethyst_block.png",
+      "top": "assets/minecraft/textures/block/amethyst_block.png"
+    },
+    "textures": {
+      "bottom": "textures/amethyst_block.png",
+      "side": "textures/amethyst_block.png",
+      "top": "textures/amethyst_block.png"
+    }
+  },
+  "basalt": {
+    "id": "minecraft:basalt",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/basalt_top.png",
+      "side": "assets/minecraft/textures/block/basalt_side.png",
+      "top": "assets/minecraft/textures/block/basalt_top.png"
+    },
+    "textures": {
+      "bottom": "textures/basalt_top.png",
+      "side": "textures/basalt_side.png",
+      "top": "textures/basalt_top.png"
+    }
+  },
+  "blackstone": {
+    "id": "minecraft:blackstone",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/blackstone_top.png",
+      "side": "assets/minecraft/textures/block/blackstone.png",
+      "top": "assets/minecraft/textures/block/blackstone_top.png"
+    },
+    "textures": {
+      "bottom": "textures/blackstone_top.png",
+      "side": "textures/blackstone.png",
+      "top": "textures/blackstone_top.png"
+    }
+  },
+  "blue_ice": {
+    "id": "minecraft:blue_ice",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/blue_ice.png",
+      "side": "assets/minecraft/textures/block/blue_ice.png",
+      "top": "assets/minecraft/textures/block/blue_ice.png"
+    },
+    "textures": {
+      "bottom": "textures/blue_ice.png",
+      "side": "textures/blue_ice.png",
+      "top": "textures/blue_ice.png"
+    }
+  },
+  "bone_block": {
+    "id": "minecraft:bone_block",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/bone_block_top.png",
+      "side": "assets/minecraft/textures/block/bone_block_side.png",
+      "top": "assets/minecraft/textures/block/bone_block_top.png"
+    },
+    "textures": {
+      "bottom": "textures/bone_block_top.png",
+      "side": "textures/bone_block_side.png",
+      "top": "textures/bone_block_top.png"
+    }
+  },
+  "calcite": {
+    "id": "minecraft:calcite",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/calcite.png",
+      "side": "assets/minecraft/textures/block/calcite.png",
+      "top": "assets/minecraft/textures/block/calcite.png"
+    },
+    "textures": {
+      "bottom": "textures/calcite.png",
+      "side": "textures/calcite.png",
+      "top": "textures/calcite.png"
+    }
+  },
+  "chiseled_polished_blackstone": {
+    "id": "minecraft:chiseled_polished_blackstone",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/chiseled_polished_blackstone.png",
+      "side": "assets/minecraft/textures/block/chiseled_polished_blackstone.png",
+      "top": "assets/minecraft/textures/block/chiseled_polished_blackstone.png"
+    },
+    "textures": {
+      "bottom": "textures/chiseled_polished_blackstone.png",
+      "side": "textures/chiseled_polished_blackstone.png",
+      "top": "textures/chiseled_polished_blackstone.png"
+    }
+  },
+  "chiseled_quartz_block": {
+    "id": "minecraft:chiseled_quartz_block",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/chiseled_quartz_block_top.png",
+      "side": "assets/minecraft/textures/block/chiseled_quartz_block.png",
+      "top": "assets/minecraft/textures/block/chiseled_quartz_block_top.png"
+    },
+    "textures": {
+      "bottom": "textures/chiseled_quartz_block_top.png",
+      "side": "textures/chiseled_quartz_block.png",
+      "top": "textures/chiseled_quartz_block_top.png"
+    }
+  },
+  "chiseled_red_sandstone": {
+    "id": "minecraft:chiseled_red_sandstone",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/red_sandstone_top.png",
+      "side": "assets/minecraft/textures/block/chiseled_red_sandstone.png",
+      "top": "assets/minecraft/textures/block/red_sandstone_top.png"
+    },
+    "textures": {
+      "bottom": "textures/red_sandstone_top.png",
+      "side": "textures/chiseled_red_sandstone.png",
+      "top": "textures/red_sandstone_top.png"
+    }
+  },
+  "chiseled_sandstone": {
+    "id": "minecraft:chiseled_sandstone",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/sandstone_top.png",
+      "side": "assets/minecraft/textures/block/chiseled_sandstone.png",
+      "top": "assets/minecraft/textures/block/sandstone_top.png"
+    },
+    "textures": {
+      "bottom": "textures/sandstone_top.png",
+      "side": "textures/chiseled_sandstone.png",
+      "top": "textures/sandstone_top.png"
+    }
+  },
+  "chiseled_stone_bricks": {
+    "id": "minecraft:chiseled_stone_bricks",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/chiseled_stone_bricks.png",
+      "side": "assets/minecraft/textures/block/chiseled_stone_bricks.png",
+      "top": "assets/minecraft/textures/block/chiseled_stone_bricks.png"
+    },
+    "textures": {
+      "bottom": "textures/chiseled_stone_bricks.png",
+      "side": "textures/chiseled_stone_bricks.png",
+      "top": "textures/chiseled_stone_bricks.png"
+    }
+  },
+  "cobblestone": {
+    "id": "minecraft:cobblestone",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/cobblestone.png",
+      "side": "assets/minecraft/textures/block/cobblestone.png",
+      "top": "assets/minecraft/textures/block/cobblestone.png"
+    },
+    "textures": {
+      "bottom": "textures/cobblestone.png",
+      "side": "textures/cobblestone.png",
+      "top": "textures/cobblestone.png"
+    }
+  },
+  "cracked_polished_blackstone_bricks": {
+    "id": "minecraft:cracked_polished_blackstone_bricks",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/cracked_polished_blackstone_bricks.png",
+      "side": "assets/minecraft/textures/block/cracked_polished_blackstone_bricks.png",
+      "top": "assets/minecraft/textures/block/cracked_polished_blackstone_bricks.png"
+    },
+    "textures": {
+      "bottom": "textures/cracked_polished_blackstone_bricks.png",
+      "side": "textures/cracked_polished_blackstone_bricks.png",
+      "top": "textures/cracked_polished_blackstone_bricks.png"
+    }
+  },
+  "cracked_stone_bricks": {
+    "id": "minecraft:cracked_stone_bricks",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/cracked_stone_bricks.png",
+      "side": "assets/minecraft/textures/block/cracked_stone_bricks.png",
+      "top": "assets/minecraft/textures/block/cracked_stone_bricks.png"
+    },
+    "textures": {
+      "bottom": "textures/cracked_stone_bricks.png",
+      "side": "textures/cracked_stone_bricks.png",
+      "top": "textures/cracked_stone_bricks.png"
+    }
+  },
+  "crying_obsidian": {
+    "id": "minecraft:crying_obsidian",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/crying_obsidian.png",
+      "side": "assets/minecraft/textures/block/crying_obsidian.png",
+      "top": "assets/minecraft/textures/block/crying_obsidian.png"
+    },
+    "textures": {
+      "bottom": "textures/crying_obsidian.png",
+      "side": "textures/crying_obsidian.png",
+      "top": "textures/crying_obsidian.png"
+    }
+  },
+  "cut_sandstone": {
+    "id": "minecraft:cut_sandstone",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/sandstone_top.png",
+      "side": "assets/minecraft/textures/block/cut_sandstone.png",
+      "top": "assets/minecraft/textures/block/sandstone_top.png"
+    },
+    "textures": {
+      "bottom": "textures/sandstone_top.png",
+      "side": "textures/cut_sandstone.png",
+      "top": "textures/sandstone_top.png"
+    }
+  },
+  "cyan_terracotta": {
+    "id": "minecraft:cyan_terracotta",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/cyan_terracotta.png",
+      "side": "assets/minecraft/textures/block/cyan_terracotta.png",
+      "top": "assets/minecraft/textures/block/cyan_terracotta.png"
+    },
+    "textures": {
+      "bottom": "textures/cyan_terracotta.png",
+      "side": "textures/cyan_terracotta.png",
+      "top": "textures/cyan_terracotta.png"
+    }
+  },
+  "dark_oak_planks": {
+    "id": "minecraft:dark_oak_planks",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/dark_oak_planks.png",
+      "side": "assets/minecraft/textures/block/dark_oak_planks.png",
+      "top": "assets/minecraft/textures/block/dark_oak_planks.png"
+    },
+    "textures": {
+      "bottom": "textures/dark_oak_planks.png",
+      "side": "textures/dark_oak_planks.png",
+      "top": "textures/dark_oak_planks.png"
+    }
+  },
+  "dark_prismarine": {
+    "id": "minecraft:dark_prismarine",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/dark_prismarine.png",
+      "side": "assets/minecraft/textures/block/dark_prismarine.png",
+      "top": "assets/minecraft/textures/block/dark_prismarine.png"
+    },
+    "textures": {
+      "bottom": "textures/dark_prismarine.png",
+      "side": "textures/dark_prismarine.png",
+      "top": "textures/dark_prismarine.png"
+    }
+  },
+  "dead_brain_coral_block": {
+    "id": "minecraft:dead_brain_coral_block",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/dead_brain_coral_block.png",
+      "side": "assets/minecraft/textures/block/dead_brain_coral_block.png",
+      "top": "assets/minecraft/textures/block/dead_brain_coral_block.png"
+    },
+    "textures": {
+      "bottom": "textures/dead_brain_coral_block.png",
+      "side": "textures/dead_brain_coral_block.png",
+      "top": "textures/dead_brain_coral_block.png"
+    }
+  },
+  "dead_tube_coral_block": {
+    "id": "minecraft:dead_tube_coral_block",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/dead_tube_coral_block.png",
+      "side": "assets/minecraft/textures/block/dead_tube_coral_block.png",
+      "top": "assets/minecraft/textures/block/dead_tube_coral_block.png"
+    },
+    "textures": {
+      "bottom": "textures/dead_tube_coral_block.png",
+      "side": "textures/dead_tube_coral_block.png",
+      "top": "textures/dead_tube_coral_block.png"
+    }
+  },
+  "deepslate_bricks": {
+    "id": "minecraft:deepslate_bricks",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/deepslate_bricks.png",
+      "side": "assets/minecraft/textures/block/deepslate_bricks.png",
+      "top": "assets/minecraft/textures/block/deepslate_bricks.png"
+    },
+    "textures": {
+      "bottom": "textures/deepslate_bricks.png",
+      "side": "textures/deepslate_bricks.png",
+      "top": "textures/deepslate_bricks.png"
+    }
+  },
+  "deepslate_tiles": {
+    "id": "minecraft:deepslate_tiles",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/deepslate_tiles.png",
+      "side": "assets/minecraft/textures/block/deepslate_tiles.png",
+      "top": "assets/minecraft/textures/block/deepslate_tiles.png"
+    },
+    "textures": {
+      "bottom": "textures/deepslate_tiles.png",
+      "side": "textures/deepslate_tiles.png",
+      "top": "textures/deepslate_tiles.png"
+    }
+  },
+  "emerald_block": {
+    "id": "minecraft:emerald_block",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/emerald_block.png",
+      "side": "assets/minecraft/textures/block/emerald_block.png",
+      "top": "assets/minecraft/textures/block/emerald_block.png"
+    },
+    "textures": {
+      "bottom": "textures/emerald_block.png",
+      "side": "textures/emerald_block.png",
+      "top": "textures/emerald_block.png"
+    }
+  },
+  "end_stone_bricks": {
+    "id": "minecraft:end_stone_bricks",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/end_stone_bricks.png",
+      "side": "assets/minecraft/textures/block/end_stone_bricks.png",
+      "top": "assets/minecraft/textures/block/end_stone_bricks.png"
+    },
+    "textures": {
+      "bottom": "textures/end_stone_bricks.png",
+      "side": "textures/end_stone_bricks.png",
+      "top": "textures/end_stone_bricks.png"
+    }
+  },
+  "gilded_blackstone": {
+    "id": "minecraft:gilded_blackstone",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/gilded_blackstone.png",
+      "side": "assets/minecraft/textures/block/gilded_blackstone.png",
+      "top": "assets/minecraft/textures/block/gilded_blackstone.png"
+    },
+    "textures": {
+      "bottom": "textures/gilded_blackstone.png",
+      "side": "textures/gilded_blackstone.png",
+      "top": "textures/gilded_blackstone.png"
+    }
+  },
+  "glowstone": {
+    "id": "minecraft:glowstone",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/glowstone.png",
+      "side": "assets/minecraft/textures/block/glowstone.png",
+      "top": "assets/minecraft/textures/block/glowstone.png"
+    },
+    "textures": {
+      "bottom": "textures/glowstone.png",
+      "side": "textures/glowstone.png",
+      "top": "textures/glowstone.png"
+    }
+  },
+  "gold_block": {
+    "id": "minecraft:gold_block",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/gold_block.png",
+      "side": "assets/minecraft/textures/block/gold_block.png",
+      "top": "assets/minecraft/textures/block/gold_block.png"
+    },
+    "textures": {
+      "bottom": "textures/gold_block.png",
+      "side": "textures/gold_block.png",
+      "top": "textures/gold_block.png"
+    }
+  },
+  "gravel": {
+    "id": "minecraft:gravel",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/gravel.png",
+      "side": "assets/minecraft/textures/block/gravel.png",
+      "top": "assets/minecraft/textures/block/gravel.png"
+    },
+    "textures": {
+      "bottom": "textures/gravel.png",
+      "side": "textures/gravel.png",
+      "top": "textures/gravel.png"
+    }
+  },
+  "iron_block": {
+    "id": "minecraft:iron_block",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/iron_block.png",
+      "side": "assets/minecraft/textures/block/iron_block.png",
+      "top": "assets/minecraft/textures/block/iron_block.png"
+    },
+    "textures": {
+      "bottom": "textures/iron_block.png",
+      "side": "textures/iron_block.png",
+      "top": "textures/iron_block.png"
+    }
+  },
+  "lapis_block": {
+    "id": "minecraft:lapis_block",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/lapis_block.png",
+      "side": "assets/minecraft/textures/block/lapis_block.png",
+      "top": "assets/minecraft/textures/block/lapis_block.png"
+    },
+    "textures": {
+      "bottom": "textures/lapis_block.png",
+      "side": "textures/lapis_block.png",
+      "top": "textures/lapis_block.png"
+    }
+  },
+  "light_blue_terracotta": {
+    "id": "minecraft:light_blue_terracotta",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/light_blue_terracotta.png",
+      "side": "assets/minecraft/textures/block/light_blue_terracotta.png",
+      "top": "assets/minecraft/textures/block/light_blue_terracotta.png"
+    },
+    "textures": {
+      "bottom": "textures/light_blue_terracotta.png",
+      "side": "textures/light_blue_terracotta.png",
+      "top": "textures/light_blue_terracotta.png"
+    }
+  },
+  "moss_block": {
+    "id": "minecraft:moss_block",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/moss_block.png",
+      "side": "assets/minecraft/textures/block/moss_block.png",
+      "top": "assets/minecraft/textures/block/moss_block.png"
+    },
+    "textures": {
+      "bottom": "textures/moss_block.png",
+      "side": "textures/moss_block.png",
+      "top": "textures/moss_block.png"
+    }
+  },
+  "mossy_cobblestone": {
+    "id": "minecraft:mossy_cobblestone",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/mossy_cobblestone.png",
+      "side": "assets/minecraft/textures/block/mossy_cobblestone.png",
+      "top": "assets/minecraft/textures/block/mossy_cobblestone.png"
+    },
+    "textures": {
+      "bottom": "textures/mossy_cobblestone.png",
+      "side": "textures/mossy_cobblestone.png",
+      "top": "textures/mossy_cobblestone.png"
+    }
+  },
+  "mossy_stone_bricks": {
+    "id": "minecraft:mossy_stone_bricks",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/mossy_stone_bricks.png",
+      "side": "assets/minecraft/textures/block/mossy_stone_bricks.png",
+      "top": "assets/minecraft/textures/block/mossy_stone_bricks.png"
+    },
+    "textures": {
+      "bottom": "textures/mossy_stone_bricks.png",
+      "side": "textures/mossy_stone_bricks.png",
+      "top": "textures/mossy_stone_bricks.png"
+    }
+  },
+  "nether_bricks": {
+    "id": "minecraft:nether_bricks",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/nether_bricks.png",
+      "side": "assets/minecraft/textures/block/nether_bricks.png",
+      "top": "assets/minecraft/textures/block/nether_bricks.png"
+    },
+    "textures": {
+      "bottom": "textures/nether_bricks.png",
+      "side": "textures/nether_bricks.png",
+      "top": "textures/nether_bricks.png"
+    }
+  },
+  "obsidian": {
+    "id": "minecraft:obsidian",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/obsidian.png",
+      "side": "assets/minecraft/textures/block/obsidian.png",
+      "top": "assets/minecraft/textures/block/obsidian.png"
+    },
+    "textures": {
+      "bottom": "textures/obsidian.png",
+      "side": "textures/obsidian.png",
+      "top": "textures/obsidian.png"
+    }
+  },
+  "orange_terracotta": {
+    "id": "minecraft:orange_terracotta",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/orange_terracotta.png",
+      "side": "assets/minecraft/textures/block/orange_terracotta.png",
+      "top": "assets/minecraft/textures/block/orange_terracotta.png"
+    },
+    "textures": {
+      "bottom": "textures/orange_terracotta.png",
+      "side": "textures/orange_terracotta.png",
+      "top": "textures/orange_terracotta.png"
+    }
+  },
+  "oxidized_copper": {
+    "id": "minecraft:oxidized_copper",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/oxidized_copper.png",
+      "side": "assets/minecraft/textures/block/oxidized_copper.png",
+      "top": "assets/minecraft/textures/block/oxidized_copper.png"
+    },
+    "textures": {
+      "bottom": "textures/oxidized_copper.png",
+      "side": "textures/oxidized_copper.png",
+      "top": "textures/oxidized_copper.png"
+    }
+  },
+  "oxidized_cut_copper": {
+    "id": "minecraft:oxidized_cut_copper",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/oxidized_cut_copper.png",
+      "side": "assets/minecraft/textures/block/oxidized_cut_copper.png",
+      "top": "assets/minecraft/textures/block/oxidized_cut_copper.png"
+    },
+    "textures": {
+      "bottom": "textures/oxidized_cut_copper.png",
+      "side": "textures/oxidized_cut_copper.png",
+      "top": "textures/oxidized_cut_copper.png"
+    }
+  },
+  "packed_ice": {
+    "id": "minecraft:packed_ice",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/packed_ice.png",
+      "side": "assets/minecraft/textures/block/packed_ice.png",
+      "top": "assets/minecraft/textures/block/packed_ice.png"
+    },
+    "textures": {
+      "bottom": "textures/packed_ice.png",
+      "side": "textures/packed_ice.png",
+      "top": "textures/packed_ice.png"
+    }
+  },
+  "polished_blackstone": {
+    "id": "minecraft:polished_blackstone",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/polished_blackstone.png",
+      "side": "assets/minecraft/textures/block/polished_blackstone.png",
+      "top": "assets/minecraft/textures/block/polished_blackstone.png"
+    },
+    "textures": {
+      "bottom": "textures/polished_blackstone.png",
+      "side": "textures/polished_blackstone.png",
+      "top": "textures/polished_blackstone.png"
+    }
+  },
+  "polished_blackstone_bricks": {
+    "id": "minecraft:polished_blackstone_bricks",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/polished_blackstone_bricks.png",
+      "side": "assets/minecraft/textures/block/polished_blackstone_bricks.png",
+      "top": "assets/minecraft/textures/block/polished_blackstone_bricks.png"
+    },
+    "textures": {
+      "bottom": "textures/polished_blackstone_bricks.png",
+      "side": "textures/polished_blackstone_bricks.png",
+      "top": "textures/polished_blackstone_bricks.png"
+    }
+  },
+  "polished_deepslate": {
+    "id": "minecraft:polished_deepslate",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/polished_deepslate.png",
+      "side": "assets/minecraft/textures/block/polished_deepslate.png",
+      "top": "assets/minecraft/textures/block/polished_deepslate.png"
+    },
+    "textures": {
+      "bottom": "textures/polished_deepslate.png",
+      "side": "textures/polished_deepslate.png",
+      "top": "textures/polished_deepslate.png"
+    }
+  },
+  "prismarine": {
+    "id": "minecraft:prismarine",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/prismarine.png",
+      "side": "assets/minecraft/textures/block/prismarine.png",
+      "top": "assets/minecraft/textures/block/prismarine.png"
+    },
+    "textures": {
+      "bottom": "textures/prismarine.png",
+      "side": "textures/prismarine.png",
+      "top": "textures/prismarine.png"
+    }
+  },
+  "prismarine_bricks": {
+    "id": "minecraft:prismarine_bricks",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/prismarine_bricks.png",
+      "side": "assets/minecraft/textures/block/prismarine_bricks.png",
+      "top": "assets/minecraft/textures/block/prismarine_bricks.png"
+    },
+    "textures": {
+      "bottom": "textures/prismarine_bricks.png",
+      "side": "textures/prismarine_bricks.png",
+      "top": "textures/prismarine_bricks.png"
+    }
+  },
+  "purpur_block": {
+    "id": "minecraft:purpur_block",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/purpur_block.png",
+      "side": "assets/minecraft/textures/block/purpur_block.png",
+      "top": "assets/minecraft/textures/block/purpur_block.png"
+    },
+    "textures": {
+      "bottom": "textures/purpur_block.png",
+      "side": "textures/purpur_block.png",
+      "top": "textures/purpur_block.png"
+    }
+  },
+  "purpur_pillar": {
+    "id": "minecraft:purpur_pillar",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/purpur_pillar_top.png",
+      "side": "assets/minecraft/textures/block/purpur_pillar_side.png",
+      "top": "assets/minecraft/textures/block/purpur_pillar_top.png"
+    },
+    "textures": {
+      "bottom": "textures/purpur_pillar_top.png",
+      "side": "textures/purpur_pillar_side.png",
+      "top": "textures/purpur_pillar_top.png"
+    }
+  },
+  "quartz_block": {
+    "id": "minecraft:quartz_block",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/quartz_block_top.png",
+      "side": "assets/minecraft/textures/block/quartz_block_side.png",
+      "top": "assets/minecraft/textures/block/quartz_block_top.png"
+    },
+    "textures": {
+      "bottom": "textures/quartz_block_top.png",
+      "side": "textures/quartz_block_side.png",
+      "top": "textures/quartz_block_top.png"
+    }
+  },
+  "red_nether_bricks": {
+    "id": "minecraft:red_nether_bricks",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/red_nether_bricks.png",
+      "side": "assets/minecraft/textures/block/red_nether_bricks.png",
+      "top": "assets/minecraft/textures/block/red_nether_bricks.png"
+    },
+    "textures": {
+      "bottom": "textures/red_nether_bricks.png",
+      "side": "textures/red_nether_bricks.png",
+      "top": "textures/red_nether_bricks.png"
+    }
+  },
+  "red_sandstone": {
+    "id": "minecraft:red_sandstone",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/red_sandstone_bottom.png",
+      "side": "assets/minecraft/textures/block/red_sandstone.png",
+      "top": "assets/minecraft/textures/block/red_sandstone_top.png"
+    },
+    "textures": {
+      "bottom": "textures/red_sandstone_bottom.png",
+      "side": "textures/red_sandstone.png",
+      "top": "textures/red_sandstone_top.png"
+    }
+  },
+  "sandstone": {
+    "id": "minecraft:sandstone",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/sandstone_bottom.png",
+      "side": "assets/minecraft/textures/block/sandstone.png",
+      "top": "assets/minecraft/textures/block/sandstone_top.png"
+    },
+    "textures": {
+      "bottom": "textures/sandstone_bottom.png",
+      "side": "textures/sandstone.png",
+      "top": "textures/sandstone_top.png"
+    }
+  },
+  "sea_lantern": {
+    "id": "minecraft:sea_lantern",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/sea_lantern.png",
+      "side": "assets/minecraft/textures/block/sea_lantern.png",
+      "top": "assets/minecraft/textures/block/sea_lantern.png"
+    },
+    "textures": {
+      "bottom": "textures/sea_lantern.png",
+      "side": "textures/sea_lantern.png",
+      "top": "textures/sea_lantern.png"
+    }
+  },
+  "shroomlight": {
+    "id": "minecraft:shroomlight",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/shroomlight.png",
+      "side": "assets/minecraft/textures/block/shroomlight.png",
+      "top": "assets/minecraft/textures/block/shroomlight.png"
+    },
+    "textures": {
+      "bottom": "textures/shroomlight.png",
+      "side": "textures/shroomlight.png",
+      "top": "textures/shroomlight.png"
+    }
+  },
+  "smooth_quartz": {
+    "id": "minecraft:smooth_quartz",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/quartz_block_bottom.png",
+      "side": "assets/minecraft/textures/block/quartz_block_bottom.png",
+      "top": "assets/minecraft/textures/block/quartz_block_bottom.png"
+    },
+    "textures": {
+      "bottom": "textures/quartz_block_bottom.png",
+      "side": "textures/quartz_block_bottom.png",
+      "top": "textures/quartz_block_bottom.png"
+    }
+  },
+  "smooth_sandstone": {
+    "id": "minecraft:smooth_sandstone",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/sandstone_top.png",
+      "side": "assets/minecraft/textures/block/sandstone_top.png",
+      "top": "assets/minecraft/textures/block/sandstone_top.png"
+    },
+    "textures": {
+      "bottom": "textures/sandstone_top.png",
+      "side": "textures/sandstone_top.png",
+      "top": "textures/sandstone_top.png"
+    }
+  },
+  "snow_block": {
+    "id": "minecraft:snow_block",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/snow.png",
+      "side": "assets/minecraft/textures/block/snow.png",
+      "top": "assets/minecraft/textures/block/snow.png"
+    },
+    "textures": {
+      "bottom": "textures/snow.png",
+      "side": "textures/snow.png",
+      "top": "textures/snow.png"
+    }
+  },
+  "stone_bricks": {
+    "id": "minecraft:stone_bricks",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/stone_bricks.png",
+      "side": "assets/minecraft/textures/block/stone_bricks.png",
+      "top": "assets/minecraft/textures/block/stone_bricks.png"
+    },
+    "textures": {
+      "bottom": "textures/stone_bricks.png",
+      "side": "textures/stone_bricks.png",
+      "top": "textures/stone_bricks.png"
+    }
+  },
+  "yellow_terracotta": {
+    "id": "minecraft:yellow_terracotta",
+    "source_files": {
+      "bottom": "assets/minecraft/textures/block/yellow_terracotta.png",
+      "side": "assets/minecraft/textures/block/yellow_terracotta.png",
+      "top": "assets/minecraft/textures/block/yellow_terracotta.png"
+    },
+    "textures": {
+      "bottom": "textures/yellow_terracotta.png",
+      "side": "textures/yellow_terracotta.png",
+      "top": "textures/yellow_terracotta.png"
+    }
+  }
+}

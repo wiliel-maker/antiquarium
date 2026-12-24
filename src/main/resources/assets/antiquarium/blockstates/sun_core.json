@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "ready=false": {
+      "model": "antiquarium:block/sun_core"
+    },
+    "ready=true": {
+      "model": "antiquarium:block/sun_core_ready"
+    }
+  }
+}

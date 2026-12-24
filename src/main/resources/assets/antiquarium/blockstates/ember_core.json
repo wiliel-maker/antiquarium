@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "ready=false": {
+      "model": "antiquarium:block/ember_core"
+    },
+    "ready=true": {
+      "model": "antiquarium:block/ember_core_ready"
+    }
+  }
+}

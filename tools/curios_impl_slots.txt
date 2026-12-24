@@ -1,0 +1,268 @@
+﻿Compiled from "CuriosSlots.java"
+public class top.theillusivec4.curios.impl.CuriosSlots implements top.theillusivec4.curios.api.internal.services.ICuriosSlots {
+  private static final java.util.Map<net.minecraft.resources.Identifier, java.util.function.BiPredicate<top.theillusivec4.curios.api.SlotContext, net.minecraft.world.item.ItemStack>> PREDICATES;
+
+  public top.theillusivec4.curios.impl.CuriosSlots();
+    Code:
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+
+  private static top.theillusivec4.curios.common.data.CuriosSlotResources getSidedSlots(boolean);
+    Code:
+         0: iload_0
+         1: ifeq          10
+         4: getstatic     #7                  // Field top/theillusivec4/curios/common/data/CuriosSlotResources.CLIENT:Ltop/theillusivec4/curios/common/data/CuriosSlotResources;
+         7: goto          13
+        10: getstatic     #13                 // Field top/theillusivec4/curios/common/data/CuriosSlotResources.SERVER:Ltop/theillusivec4/curios/common/data/CuriosSlotResources;
+        13: areturn
+
+  public java.util.Map<java.lang.String, top.theillusivec4.curios.api.type.ISlotType> getSlotTypes(boolean);
+    Code:
+         0: iload_1
+         1: invokestatic  #16                 // Method getSidedSlots:(Z)Ltop/theillusivec4/curios/common/data/CuriosSlotResources;
+         4: invokevirtual #22                 // Method top/theillusivec4/curios/common/data/CuriosSlotResources.getSlots:()Ljava/util/Map;
+         7: areturn
+
+  public java.util.Map<java.lang.String, top.theillusivec4.curios.api.type.ISlotType> getSlotTypes(net.minecraft.world.entity.LivingEntity);
+    Code:
+         0: aload_1
+         1: invokevirtual #26                 // Method net/minecraft/world/entity/LivingEntity.level:()Lnet/minecraft/world/level/Level;
+         4: invokevirtual #32                 // Method net/minecraft/world/level/Level.isClientSide:()Z
+         7: invokestatic  #16                 // Method getSidedSlots:(Z)Ltop/theillusivec4/curios/common/data/CuriosSlotResources;
+        10: aload_1
+        11: invokevirtual #38                 // Method net/minecraft/world/entity/LivingEntity.getType:()Lnet/minecraft/world/entity/EntityType;
+        14: invokevirtual #42                 // Method top/theillusivec4/curios/common/data/CuriosSlotResources.getEntitySlots:(Lnet/minecraft/world/entity/EntityType;)Ljava/util/Map;
+        17: areturn
+
+  public java.util.Map<java.lang.String, top.theillusivec4.curios.api.type.ISlotType> getSlotTypes(net.minecraft.world.entity.EntityType<?>, boolean);
+    Code:
+         0: iload_2
+         1: invokestatic  #16                 // Method getSidedSlots:(Z)Ltop/theillusivec4/curios/common/data/CuriosSlotResources;
+         4: aload_1
+         5: invokevirtual #42                 // Method top/theillusivec4/curios/common/data/CuriosSlotResources.getEntitySlots:(Lnet/minecraft/world/entity/EntityType;)Ljava/util/Map;
+         8: areturn
+
+  public java.util.Map<java.lang.String, top.theillusivec4.curios.api.type.ISlotType> getSlotTypes(net.minecraft.world.item.ItemStack, boolean);
+    Code:
+         0: new           #46                 // class java/util/TreeMap
+         3: dup
+         4: invokespecial #48                 // Method java/util/TreeMap."<init>":()V
+         7: astore_3
+         8: iload_2
+         9: invokestatic  #16                 // Method getSidedSlots:(Z)Ltop/theillusivec4/curios/common/data/CuriosSlotResources;
+        12: invokevirtual #22                 // Method top/theillusivec4/curios/common/data/CuriosSlotResources.getSlots:()Ljava/util/Map;
+        15: invokeinterface #49,  1           // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+        20: invokeinterface #55,  1           // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+        25: astore        4
+        27: aload         4
+        29: invokeinterface #61,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+        34: ifeq          96
+        37: aload         4
+        39: invokeinterface #66,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        44: checkcast     #70                 // class top/theillusivec4/curios/api/type/ISlotType
+        47: astore        5
+        49: aload         5
+        51: invokeinterface #72,  1           // InterfaceMethod top/theillusivec4/curios/api/type/ISlotType.getId:()Ljava/lang/String;
+        56: astore        6
+        58: aload         5
+        60: new           #76                 // class top/theillusivec4/curios/api/SlotContext
+        63: dup
+        64: aload         6
+        66: aconst_null
+        67: iconst_0
+        68: iconst_0
+        69: iconst_1
+        70: invokespecial #78                 // Method top/theillusivec4/curios/api/SlotContext."<init>":(Ljava/lang/String;Lnet/minecraft/world/entity/LivingEntity;IZZ)V
+        73: aload_1
+        74: invokeinterface #81,  3           // InterfaceMethod top/theillusivec4/curios/api/type/ISlotType.isItemValid:(Ltop/theillusivec4/curios/api/SlotContext;Lnet/minecraft/world/item/ItemStack;)Z
+        79: ifeq          93
+        82: aload_3
+        83: aload         6
+        85: aload         5
+        87: invokeinterface #85,  3           // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+        92: pop
+        93: goto          27
+        96: aload_1
+        97: getstatic     #89                 // Field top/theillusivec4/curios/api/CuriosTags.GENERIC_EXCLUSIONS:Lnet/minecraft/tags/TagKey;
+       100: invokevirtual #95                 // Method net/minecraft/world/item/ItemStack.is:(Lnet/minecraft/tags/TagKey;)Z
+       103: ifne          137
+       106: aload_3
+       107: invokeinterface #101,  1          // InterfaceMethod java/util/Map.isEmpty:()Z
+       112: ifne          137
+       115: getstatic     #104                // Field top/theillusivec4/curios/api/CuriosSlotTypes$Preset.CURIO:Ltop/theillusivec4/curios/api/CuriosSlotTypes$Preset;
+       118: invokevirtual #110                // Method top/theillusivec4/curios/api/CuriosSlotTypes$Preset.id:()Ljava/lang/String;
+       121: astore        4
+       123: aload_3
+       124: aload         4
+       126: aload         4
+       128: invokestatic  #113                // InterfaceMethod top/theillusivec4/curios/api/type/ISlotType.get:(Ljava/lang/String;)Ltop/theillusivec4/curios/api/type/ISlotType;
+       131: invokeinterface #85,  3           // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+       136: pop
+       137: aload_3
+       138: areturn
+
+  public java.util.Map<java.lang.String, top.theillusivec4.curios.api.type.ISlotType> getSlotTypes(net.minecraft.world.item.ItemStack, net.minecraft.world.entity.LivingEntity);
+    Code:
+         0: new           #46                 // class java/util/TreeMap
+         3: dup
+         4: invokespecial #48                 // Method java/util/TreeMap."<init>":()V
+         7: astore_3
+         8: aload_0
+         9: aload_2
+        10: invokevirtual #117                // Method getSlotTypes:(Lnet/minecraft/world/entity/LivingEntity;)Ljava/util/Map;
+        13: astore        4
+        15: aload         4
+        17: invokeinterface #121,  1          // InterfaceMethod java/util/Map.entrySet:()Ljava/util/Set;
+        22: invokeinterface #125,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+        27: astore        5
+        29: aload         5
+        31: invokeinterface #61,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+        36: ifeq          117
+        39: aload         5
+        41: invokeinterface #66,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        46: checkcast     #128                // class java/util/Map$Entry
+        49: astore        6
+        51: aload         6
+        53: invokeinterface #130,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+        58: checkcast     #70                 // class top/theillusivec4/curios/api/type/ISlotType
+        61: astore        7
+        63: aload         7
+        65: new           #76                 // class top/theillusivec4/curios/api/SlotContext
+        68: dup
+        69: aload         6
+        71: invokeinterface #133,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+        76: checkcast     #136                // class java/lang/String
+        79: aload_2
+        80: iconst_0
+        81: iconst_0
+        82: iconst_1
+        83: invokespecial #78                 // Method top/theillusivec4/curios/api/SlotContext."<init>":(Ljava/lang/String;Lnet/minecraft/world/entity/LivingEntity;IZZ)V
+        86: aload_1
+        87: invokeinterface #81,  3           // InterfaceMethod top/theillusivec4/curios/api/type/ISlotType.isItemValid:(Ltop/theillusivec4/curios/api/SlotContext;Lnet/minecraft/world/item/ItemStack;)Z
+        92: ifeq          114
+        95: aload_3
+        96: aload         6
+        98: invokeinterface #133,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+       103: checkcast     #136                // class java/lang/String
+       106: aload         7
+       108: invokeinterface #85,  3           // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+       113: pop
+       114: goto          29
+       117: aload_1
+       118: getstatic     #89                 // Field top/theillusivec4/curios/api/CuriosTags.GENERIC_EXCLUSIONS:Lnet/minecraft/tags/TagKey;
+       121: invokevirtual #95                 // Method net/minecraft/world/item/ItemStack.is:(Lnet/minecraft/tags/TagKey;)Z
+       124: ifne          158
+       127: aload_3
+       128: invokeinterface #101,  1          // InterfaceMethod java/util/Map.isEmpty:()Z
+       133: ifne          158
+       136: getstatic     #104                // Field top/theillusivec4/curios/api/CuriosSlotTypes$Preset.CURIO:Ltop/theillusivec4/curios/api/CuriosSlotTypes$Preset;
+       139: invokevirtual #110                // Method top/theillusivec4/curios/api/CuriosSlotTypes$Preset.id:()Ljava/lang/String;
+       142: astore        5
+       144: aload_3
+       145: aload         5
+       147: aload         5
+       149: invokestatic  #113                // InterfaceMethod top/theillusivec4/curios/api/type/ISlotType.get:(Ljava/lang/String;)Ltop/theillusivec4/curios/api/type/ISlotType;
+       152: invokeinterface #85,  3           // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+       157: pop
+       158: aload_3
+       159: areturn
+
+  public top.theillusivec4.curios.api.type.data.ISlotData getSlotData(java.lang.String);
+    Code:
+         0: new           #138                // class top/theillusivec4/curios/common/data/SlotData
+         3: dup
+         4: aload_1
+         5: iconst_0
+         6: invokespecial #140                // Method top/theillusivec4/curios/common/data/SlotData."<init>":(Ljava/lang/String;Z)V
+         9: areturn
+
+  public top.theillusivec4.curios.api.type.data.IEntitiesData getEntitiesData();
+    Code:
+         0: new           #143                // class top/theillusivec4/curios/common/data/EntitiesData
+         3: dup
+         4: invokespecial #145                // Method top/theillusivec4/curios/common/data/EntitiesData."<init>":()V
+         7: areturn
+
+  public void registerPredicate(net.minecraft.resources.Identifier, java.util.function.BiPredicate<top.theillusivec4.curios.api.SlotContext, net.minecraft.world.item.ItemStack>);
+    Code:
+         0: getstatic     #146                // Field PREDICATES:Ljava/util/Map;
+         3: aload_1
+         4: aload_2
+         5: invokeinterface #85,  3           // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+        10: pop
+        11: return
+
+  public java.util.function.BiPredicate<top.theillusivec4.curios.api.SlotContext, net.minecraft.world.item.ItemStack> getPredicate(net.minecraft.resources.Identifier);
+    Code:
+         0: getstatic     #146                // Field PREDICATES:Ljava/util/Map;
+         3: aload_1
+         4: invokeinterface #150,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+         9: checkcast     #153                // class java/util/function/BiPredicate
+        12: areturn
+
+  public java.util.Map<net.minecraft.resources.Identifier, java.util.function.BiPredicate<top.theillusivec4.curios.api.SlotContext, net.minecraft.world.item.ItemStack>> getPredicates();
+    Code:
+         0: getstatic     #146                // Field PREDICATES:Ljava/util/Map;
+         3: invokestatic  #155                // Method com/google/common/collect/ImmutableMap.copyOf:(Ljava/util/Map;)Lcom/google/common/collect/ImmutableMap;
+         6: areturn
+
+  private static boolean lambda$static$2(top.theillusivec4.curios.api.SlotContext, net.minecraft.world.item.ItemStack);
+    Code:
+         0: aload_0
+         1: invokevirtual #161                // Method top/theillusivec4/curios/api/SlotContext.identifier:()Ljava/lang/String;
+         4: astore_2
+         5: aload_2
+         6: invokestatic  #164                // Method top/theillusivec4/curios/api/CuriosResources.resource:(Ljava/lang/String;)Lnet/minecraft/resources/Identifier;
+         9: invokestatic  #170                // Method net/minecraft/tags/ItemTags.create:(Lnet/minecraft/resources/Identifier;)Lnet/minecraft/tags/TagKey;
+        12: astore_3
+        13: aload_1
+        14: aload_3
+        15: invokevirtual #95                 // Method net/minecraft/world/item/ItemStack.is:(Lnet/minecraft/tags/TagKey;)Z
+        18: ifne          31
+        21: aload_1
+        22: getstatic     #176                // Field top/theillusivec4/curios/api/CuriosTags.CURIO:Lnet/minecraft/tags/TagKey;
+        25: invokevirtual #95                 // Method net/minecraft/world/item/ItemStack.is:(Lnet/minecraft/tags/TagKey;)Z
+        28: ifeq          35
+        31: iconst_1
+        32: goto          36
+        35: iconst_0
+        36: ireturn
+
+  private static boolean lambda$static$1(top.theillusivec4.curios.api.SlotContext, net.minecraft.world.item.ItemStack);
+    Code:
+         0: iconst_0
+         1: ireturn
+
+  private static boolean lambda$static$0(top.theillusivec4.curios.api.SlotContext, net.minecraft.world.item.ItemStack);
+    Code:
+         0: iconst_1
+         1: ireturn
+
+  static {};
+    Code:
+         0: new           #178                // class it/unimi/dsi/fastutil/objects/Object2ObjectArrayMap
+         3: dup
+         4: invokespecial #180                // Method it/unimi/dsi/fastutil/objects/Object2ObjectArrayMap."<init>":()V
+         7: invokestatic  #181                // Method it/unimi/dsi/fastutil/objects/Object2ObjectMaps.synchronize:(Lit/unimi/dsi/fastutil/objects/Object2ObjectMap;)Lit/unimi/dsi/fastutil/objects/Object2ObjectMap;
+        10: putstatic     #146                // Field PREDICATES:Ljava/util/Map;
+        13: getstatic     #146                // Field PREDICATES:Ljava/util/Map;
+        16: ldc           #187                // String all
+        18: invokestatic  #164                // Method top/theillusivec4/curios/api/CuriosResources.resource:(Ljava/lang/String;)Lnet/minecraft/resources/Identifier;
+        21: invokedynamic #189,  0            // InvokeDynamic #0:test:()Ljava/util/function/BiPredicate;
+        26: invokeinterface #85,  3           // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+        31: pop
+        32: getstatic     #146                // Field PREDICATES:Ljava/util/Map;
+        35: ldc           #193                // String none
+        37: invokestatic  #164                // Method top/theillusivec4/curios/api/CuriosResources.resource:(Ljava/lang/String;)Lnet/minecraft/resources/Identifier;
+        40: invokedynamic #195,  0            // InvokeDynamic #1:test:()Ljava/util/function/BiPredicate;
+        45: invokeinterface #85,  3           // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+        50: pop
+        51: getstatic     #146                // Field PREDICATES:Ljava/util/Map;
+        54: ldc           #196                // String tag
+        56: invokestatic  #164                // Method top/theillusivec4/curios/api/CuriosResources.resource:(Ljava/lang/String;)Lnet/minecraft/resources/Identifier;
+        59: invokedynamic #198,  0            // InvokeDynamic #2:test:()Ljava/util/function/BiPredicate;
+        64: invokeinterface #85,  3           // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+        69: pop
+        70: return
+}

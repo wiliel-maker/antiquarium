@@ -1,0 +1,6 @@
+Test task 2 (unit tests). Work in C:\Users\g-ele\mc-mods\antiquarium-neoforge. Do NOT edit project files. Only write tools/subq_result_2.txt.
+Run the gradle wrapper unit tests: .\gradlew.bat test --console=plain
+In tools/subq_result_2.txt write:
+- the BUILD SUCCESSFUL or BUILD FAILED line,
+- whether any test failed (FAILED lines), or "no test failures".
+Keep it under 12 lines. End with "готово".

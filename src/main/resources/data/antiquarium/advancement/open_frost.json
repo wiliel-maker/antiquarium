@@ -1,0 +1,36 @@
+{
+  "parent": "antiquarium:root",
+  "display": {
+    "icon": {
+      "id": "antiquarium:frost_tear"
+    },
+    "title": {
+      "translate": "advancements.antiquarium.open_frost.title"
+    },
+    "description": {
+      "translate": "advancements.antiquarium.open_frost.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "got_relic": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "antiquarium:frost_tear"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "got_relic"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,106 @@
+{
+  "kind": "void",
+  "variant": "small",
+  "width": 9,
+  "height": 7,
+  "length": 9,
+  "anchor": [
+    4,
+    2,
+    4
+  ],
+  "ruin": {
+    "outer_chance": 0.24,
+    "inner_chance": 0.08
+  },
+  "palette": {
+    "B": "minecraft:end_stone_bricks",
+    "P": "minecraft:purpur_block",
+    "I": "minecraft:purpur_pillar",
+    "O": "minecraft:obsidian",
+    "C": "minecraft:crying_obsidian",
+    "K": "minecraft:blackstone",
+    "S": "minecraft:polished_blackstone_bricks",
+    "H": "minecraft:chiseled_polished_blackstone",
+    "A": "minecraft:amethyst_block"
+  },
+  "layers": [
+    [
+      "OSSSSSSSO",
+      "SKKKKKKKS",
+      "SKKKKKKKS",
+      "SKKKKKKKS",
+      "SKKKAKKKS",
+      "SKKKKKKKS",
+      "SKKKKKKKS",
+      "SKKKKKKKS",
+      "OSSSSSSSO"
+    ],
+    [
+      "BBBBBBBBB",
+      "BPPPPPPPB",
+      "BPIIIIIPB",
+      "BPICCCIPB",
+      "BPICACIPB",
+      "BPICCCIPB",
+      "BPIIIIIPB",
+      "BPPPPPPPB",
+      "BBBBBBBBB"
+    ],
+    [
+      "OBBBIBBBO",
+      "BH.....HB",
+      "B.......B",
+      "B.......B",
+      "I.......I",
+      "B.......B",
+      "B.......B",
+      "BH.....HB",
+      "OBBBIBBBO"
+    ],
+    [
+      "OBBBPBBBO",
+      "BC.....CB",
+      "B.......B",
+      "B.......B",
+      "P.......P",
+      "B.......B",
+      "B.......B",
+      "BC.....CB",
+      "OBBBPBBBO"
+    ],
+    [
+      "ISSSCSSSI",
+      "SI.....IS",
+      "S.......S",
+      "S.......S",
+      "C.......C",
+      "S.......S",
+      "S.......S",
+      "SI.....IS",
+      "ISSSCSSSI"
+    ],
+    [
+      "BBBBBBBBB",
+      "BPPPPPPPB",
+      "BPOOOOOPB",
+      "BPOCCCOPB",
+      "BPOCACOPB",
+      "BPOCCCOPB",
+      "BPOOOOOPB",
+      "BPPPPPPPB",
+      "BBBBBBBBB"
+    ],
+    [
+      ".........",
+      ".........",
+      "..HHHHH..",
+      "..HCCCH..",
+      "..HCACH..",
+      "..HCCCH..",
+      "..HHHHH..",
+      ".........",
+      "........."
+    ]
+  ]
+}

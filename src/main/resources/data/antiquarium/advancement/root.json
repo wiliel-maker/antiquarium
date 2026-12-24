@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "antiquarium:field_probe"
+    },
+    "title": {
+      "translate": "advancements.antiquarium.root.title"
+    },
+    "description": {
+      "translate": "advancements.antiquarium.root.description"
+    },
+    "background": "minecraft:gui/advancements/backgrounds/stone",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "has_probe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "antiquarium:field_probe"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_probe"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

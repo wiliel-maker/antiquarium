@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_ocean",
+  "features": "antiquarium:tide_shrine",
+  "step": "underground_ores"
+}

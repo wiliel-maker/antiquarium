@@ -1,0 +1,36 @@
+{
+  "parent": "antiquarium:root",
+  "display": {
+    "icon": {
+      "id": "antiquarium:barrow_crown"
+    },
+    "title": {
+      "translate": "advancements.antiquarium.open_barrow.title"
+    },
+    "description": {
+      "translate": "advancements.antiquarium.open_barrow.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "got_relic": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "antiquarium:barrow_crown"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "got_relic"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

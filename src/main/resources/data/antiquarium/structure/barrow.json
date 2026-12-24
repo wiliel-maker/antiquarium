@@ -1,0 +1,109 @@
+{
+  "kind": "barrow",
+  "variant": "small",
+  "width": 9,
+  "height": 7,
+  "length": 9,
+  "anchor": [
+    4,
+    2,
+    4
+  ],
+  "ruin": {
+    "outer_chance": 0.24,
+    "inner_chance": 0.08
+  },
+  "palette": {
+    "S": "minecraft:stone_bricks",
+    "M": "minecraft:mossy_stone_bricks",
+    "C": "minecraft:cracked_stone_bricks",
+    "H": "minecraft:chiseled_stone_bricks",
+    "O": "minecraft:cobblestone",
+    "B": "minecraft:bone_block",
+    "P": "minecraft:dark_oak_planks",
+    "I": "minecraft:iron_block",
+    "D": "minecraft:deepslate_bricks",
+    "E": "minecraft:polished_deepslate",
+    "K": "minecraft:deepslate_tiles",
+    "G": "minecraft:gravel"
+  },
+  "layers": [
+    [
+      "DDDDDDDDD",
+      "DEEEEEEED",
+      "DEKKKKKED",
+      "DEKGGGKED",
+      "DEKGDGKED",
+      "DEKGGGKED",
+      "DEKKKKKED",
+      "DEEEEEEED",
+      "DDDDDDDDD"
+    ],
+    [
+      "SMSMSMSMS",
+      "MSMSMSMSM",
+      "SMBBBBBMS",
+      "MSBHBHBSM",
+      "SMBBIBBMS",
+      "MSBHBHBSM",
+      "SMBBBBBMS",
+      "MSMSMSMSM",
+      "SMSMSMSMS"
+    ],
+    [
+      "OSCSSSCSO",
+      "SHSSCSSHS",
+      "CS.....SC",
+      "SM.....SS",
+      "SB.....BS",
+      "SM.....SS",
+      "CS.....SC",
+      "SHSCSSSHS",
+      "OSCSSSCSO"
+    ],
+    [
+      "MSSSSSSSM",
+      "SPSSSSSPS",
+      "SS.....SS",
+      "MI.....IM",
+      "SB.....BS",
+      "MI.....IM",
+      "SS.....SS",
+      "SPSSSSSPS",
+      "MSSSSSSSM"
+    ],
+    [
+      "SCSSSSSCS",
+      "SHSSSSSHS",
+      "SS.....SS",
+      "SM.....SS",
+      "SP.....PS",
+      "SM.....SS",
+      "SS.....SS",
+      "SHSSSSSHS",
+      "SCSSSSSCS"
+    ],
+    [
+      "SSSSSSSSS",
+      "SMMMMMMMS",
+      "SMHHHHHMS",
+      "SMH...HMS",
+      "SMH...HMS",
+      "SMH...HMS",
+      "SMHHHHHMS",
+      "SMMMMMMMS",
+      "SSSSSSSSS"
+    ],
+    [
+      "SSSSSSSSS",
+      "SMMMMMMMS",
+      "SMBBBBBMS",
+      "SMBHHHBMS",
+      "SMBH.HBMS",
+      "SMBHHHBMS",
+      "SMBBBBBMS",
+      "SMMMMMMMS",
+      "SSSSSSSSS"
+    ]
+  ]
+}

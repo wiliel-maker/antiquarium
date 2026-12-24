@@ -1,0 +1,533 @@
+﻿Compiled from "CurioInventory.java"
+public class top.theillusivec4.curios.common.capability.CurioInventory implements net.neoforged.neoforge.common.util.ValueIOSerializable {
+  private final net.minecraft.world.entity.LivingEntity owner;
+
+  java.util.Map<java.lang.String, top.theillusivec4.curios.api.type.inventory.ICurioStacksHandler> curios;
+
+  net.minecraft.core.NonNullList<net.minecraft.world.item.ItemStack> invalidStacks;
+
+  java.util.Set<top.theillusivec4.curios.api.type.inventory.ICurioStacksHandler> updates;
+
+  final com.google.common.cache.Cache<java.lang.String, com.mojang.datafixers.util.Pair<java.lang.Long, java.util.Optional<top.theillusivec4.curios.api.SlotResult>>> firstCurioCache;
+
+  final com.google.common.cache.Cache<java.lang.String, com.mojang.datafixers.util.Pair<java.lang.Long, java.util.List<top.theillusivec4.curios.api.SlotResult>>> findCuriosCache;
+
+  private static final java.lang.String CURIOS_KEY;
+
+  public top.theillusivec4.curios.common.capability.CurioInventory(net.neoforged.neoforge.attachment.IAttachmentHolder);
+    Code:
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: aload_0
+         5: new           #7                  // class java/util/LinkedHashMap
+         8: dup
+         9: invokespecial #9                  // Method java/util/LinkedHashMap."<init>":()V
+        12: putfield      #10                 // Field curios:Ljava/util/Map;
+        15: aload_0
+        16: invokestatic  #16                 // Method net/minecraft/core/NonNullList.create:()Lnet/minecraft/core/NonNullList;
+        19: putfield      #22                 // Field invalidStacks:Lnet/minecraft/core/NonNullList;
+        22: aload_0
+        23: new           #26                 // class java/util/HashSet
+        26: dup
+        27: invokespecial #28                 // Method java/util/HashSet."<init>":()V
+        30: putfield      #29                 // Field updates:Ljava/util/Set;
+        33: aload_0
+        34: invokestatic  #33                 // Method com/google/common/cache/CacheBuilder.newBuilder:()Lcom/google/common/cache/CacheBuilder;
+        37: ldc2_w        #39                 // long 100l
+        40: invokevirtual #41                 // Method com/google/common/cache/CacheBuilder.maximumSize:(J)Lcom/google/common/cache/CacheBuilder;
+        43: lconst_1
+        44: getstatic     #45                 // Field java/util/concurrent/TimeUnit.SECONDS:Ljava/util/concurrent/TimeUnit;
+        47: invokevirtual #51                 // Method com/google/common/cache/CacheBuilder.expireAfterWrite:(JLjava/util/concurrent/TimeUnit;)Lcom/google/common/cache/CacheBuilder;
+        50: invokevirtual #55                 // Method com/google/common/cache/CacheBuilder.build:()Lcom/google/common/cache/Cache;
+        53: putfield      #59                 // Field firstCurioCache:Lcom/google/common/cache/Cache;
+        56: aload_0
+        57: invokestatic  #33                 // Method com/google/common/cache/CacheBuilder.newBuilder:()Lcom/google/common/cache/CacheBuilder;
+        60: ldc2_w        #39                 // long 100l
+        63: invokevirtual #41                 // Method com/google/common/cache/CacheBuilder.maximumSize:(J)Lcom/google/common/cache/CacheBuilder;
+        66: lconst_1
+        67: getstatic     #45                 // Field java/util/concurrent/TimeUnit.SECONDS:Ljava/util/concurrent/TimeUnit;
+        70: invokevirtual #51                 // Method com/google/common/cache/CacheBuilder.expireAfterWrite:(JLjava/util/concurrent/TimeUnit;)Lcom/google/common/cache/CacheBuilder;
+        73: invokevirtual #55                 // Method com/google/common/cache/CacheBuilder.build:()Lcom/google/common/cache/Cache;
+        76: putfield      #63                 // Field findCuriosCache:Lcom/google/common/cache/Cache;
+        79: aload_0
+        80: aload_1
+        81: instanceof    #66                 // class net/minecraft/world/entity/LivingEntity
+        84: ifeq          94
+        87: aload_1
+        88: checkcast     #66                 // class net/minecraft/world/entity/LivingEntity
+        91: goto          95
+        94: aconst_null
+        95: putfield      #68                 // Field owner:Lnet/minecraft/world/entity/LivingEntity;
+        98: return
+
+  public net.minecraft.world.entity.LivingEntity getOwner();
+    Code:
+         0: aload_0
+         1: getfield      #68                 // Field owner:Lnet/minecraft/world/entity/LivingEntity;
+         4: areturn
+
+  public void resetInventory();
+    Code:
+         0: aload_0
+         1: getfield      #68                 // Field owner:Lnet/minecraft/world/entity/LivingEntity;
+         4: ifnull        88
+         7: aload_0
+         8: invokevirtual #72                 // Method createDefaultInventory:()Ljava/util/Map;
+        11: astore_1
+        12: aload_0
+        13: getfield      #10                 // Field curios:Ljava/util/Map;
+        16: invokeinterface #76,  1           // InterfaceMethod java/util/Map.clear:()V
+        21: aload_1
+        22: invokeinterface #81,  1           // InterfaceMethod java/util/Map.entrySet:()Ljava/util/Set;
+        27: invokeinterface #85,  1           // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+        32: astore_2
+        33: aload_2
+        34: invokeinterface #91,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+        39: ifeq          88
+        42: aload_2
+        43: invokeinterface #97,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        48: checkcast     #101                // class java/util/Map$Entry
+        51: astore_3
+        52: aload_0
+        53: getfield      #10                 // Field curios:Ljava/util/Map;
+        56: aload_3
+        57: invokeinterface #103,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+        62: checkcast     #106                // class top/theillusivec4/curios/api/type/ISlotType
+        65: invokeinterface #108,  1          // InterfaceMethod top/theillusivec4/curios/api/type/ISlotType.getId:()Ljava/lang/String;
+        70: aload_3
+        71: invokeinterface #112,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+        76: checkcast     #115                // class top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler
+        79: invokeinterface #117,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+        84: pop
+        85: goto          33
+        88: return
+
+  private java.util.Map<top.theillusivec4.curios.api.type.ISlotType, top.theillusivec4.curios.api.type.inventory.ICurioStacksHandler> createDefaultInventory();
+    Code:
+         0: new           #121                // class java/util/TreeMap
+         3: dup
+         4: invokespecial #123                // Method java/util/TreeMap."<init>":()V
+         7: astore_1
+         8: aload_0
+         9: getfield      #68                 // Field owner:Lnet/minecraft/world/entity/LivingEntity;
+        12: invokestatic  #124                // Method top/theillusivec4/curios/api/CuriosSlotTypes.getDefaultEntitySlotTypes:(Lnet/minecraft/world/entity/LivingEntity;)Ljava/util/Map;
+        15: astore_2
+        16: aload_2
+        17: invokeinterface #81,  1           // InterfaceMethod java/util/Map.entrySet:()Ljava/util/Set;
+        22: invokeinterface #85,  1           // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+        27: astore_3
+        28: aload_3
+        29: invokeinterface #91,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+        34: ifeq          129
+        37: aload_3
+        38: invokeinterface #97,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        43: checkcast     #101                // class java/util/Map$Entry
+        46: astore        4
+        48: aload         4
+        50: invokeinterface #103,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+        55: checkcast     #130                // class java/lang/String
+        58: astore        5
+        60: aload         4
+        62: invokeinterface #112,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+        67: checkcast     #106                // class top/theillusivec4/curios/api/type/ISlotType
+        70: astore        6
+        72: aload_1
+        73: aload         6
+        75: new           #132                // class top/theillusivec4/curios/common/inventory/CurioStacksHandler
+        78: dup
+        79: aload_0
+        80: aload         5
+        82: aload         6
+        84: invokeinterface #134,  1          // InterfaceMethod top/theillusivec4/curios/api/type/ISlotType.getSize:()I
+        89: aload         6
+        91: invokeinterface #138,  1          // InterfaceMethod top/theillusivec4/curios/api/type/ISlotType.useNativeGui:()Z
+        96: aload         6
+        98: invokeinterface #141,  1          // InterfaceMethod top/theillusivec4/curios/api/type/ISlotType.hasCosmetic:()Z
+       103: aload         6
+       105: invokeinterface #144,  1          // InterfaceMethod top/theillusivec4/curios/api/type/ISlotType.canToggleRendering:()Z
+       110: aload         6
+       112: invokeinterface #147,  1          // InterfaceMethod top/theillusivec4/curios/api/type/ISlotType.getDropRule:()Ltop/theillusivec4/curios/api/common/DropRule;
+       117: invokespecial #151                // Method top/theillusivec4/curios/common/inventory/CurioStacksHandler."<init>":(Ltop/theillusivec4/curios/common/capability/CurioInventory;Ljava/lang/String;IZZZLtop/theillusivec4/curios/api/common/DropRule;)V
+       120: invokeinterface #117,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+       125: pop
+       126: goto          28
+       129: aload_1
+       130: areturn
+
+  public java.util.Set<top.theillusivec4.curios.api.type.inventory.ICurioStacksHandler> getUpdatingInventories();
+    Code:
+         0: aload_0
+         1: getfield      #29                 // Field updates:Ljava/util/Set;
+         4: areturn
+
+  public java.util.List<net.minecraft.world.item.ItemStack> getDroppingStacks();
+    Code:
+         0: aload_0
+         1: getfield      #22                 // Field invalidStacks:Lnet/minecraft/core/NonNullList;
+         4: areturn
+
+  public void loadInventoryConfiguration();
+    Code:
+         0: aload_0
+         1: invokevirtual #72                 // Method createDefaultInventory:()Ljava/util/Map;
+         4: astore_1
+         5: new           #121                // class java/util/TreeMap
+         8: dup
+         9: aload_1
+        10: invokespecial #154                // Method java/util/TreeMap."<init>":(Ljava/util/Map;)V
+        13: astore_2
+        14: aload_0
+        15: getfield      #10                 // Field curios:Ljava/util/Map;
+        18: invokeinterface #81,  1           // InterfaceMethod java/util/Map.entrySet:()Ljava/util/Set;
+        23: invokeinterface #85,  1           // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+        28: astore_3
+        29: aload_3
+        30: invokeinterface #91,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+        35: ifeq          647
+        38: aload_3
+        39: invokeinterface #97,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        44: checkcast     #101                // class java/util/Map$Entry
+        47: astore        4
+        49: aload         4
+        51: invokeinterface #103,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+        56: checkcast     #130                // class java/lang/String
+        59: astore        5
+        61: aload         5
+        63: aload_0
+        64: getfield      #68                 // Field owner:Lnet/minecraft/world/entity/LivingEntity;
+        67: invokevirtual #157                // Method net/minecraft/world/entity/LivingEntity.level:()Lnet/minecraft/world/level/Level;
+        70: invokevirtual #161                // Method net/minecraft/world/level/Level.isClientSide:()Z
+        73: invokestatic  #166                // Method top/theillusivec4/curios/api/CuriosSlotTypes.getSlotType:(Ljava/lang/String;Z)Ltop/theillusivec4/curios/api/type/ISlotType;
+        76: astore        6
+        78: aload         4
+        80: invokeinterface #112,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+        85: checkcast     #115                // class top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler
+        88: astore        7
+        90: aload         6
+        92: ifnull        547
+        95: aload_1
+        96: aload         6
+        98: invokeinterface #170,  2          // InterfaceMethod java/util/Map.containsKey:(Ljava/lang/Object;)Z
+       103: ifeq          547
+       106: aload_1
+       107: aload         6
+       109: invokeinterface #174,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+       114: checkcast     #115                // class top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler
+       117: astore        8
+       119: aload         8
+       121: instanceof    #132                // class top/theillusivec4/curios/common/inventory/CurioStacksHandler
+       124: ifeq          139
+       127: aload         8
+       129: checkcast     #132                // class top/theillusivec4/curios/common/inventory/CurioStacksHandler
+       132: astore        9
+       134: aload         9
+       136: invokevirtual #178                // Method top/theillusivec4/curios/common/inventory/CurioStacksHandler.setDataLoaded:()V
+       139: aload         8
+       141: aload         7
+       143: invokeinterface #181,  2          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.copyModifiers:(Ltop/theillusivec4/curios/api/type/inventory/ICurioStacksHandler;)V
+       148: iconst_0
+       149: istore        9
+       151: iload         9
+       153: aload         8
+       155: invokeinterface #185,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getSlots:()I
+       160: if_icmpge     337
+       163: iload         9
+       165: aload         7
+       167: invokeinterface #185,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getSlots:()I
+       172: if_icmpge     337
+       175: aload         7
+       177: invokeinterface #188,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getStacks:()Ltop/theillusivec4/curios/api/type/inventory/IDynamicStackHandler;
+       182: iload         9
+       184: invokeinterface #192,  2          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/IDynamicStackHandler.getStackInSlot:(I)Lnet/minecraft/world/item/ItemStack;
+       189: astore        10
+       191: aload         10
+       193: invokevirtual #198                // Method net/minecraft/world/item/ItemStack.isEmpty:()Z
+       196: ifne          247
+       199: aload         8
+       201: invokeinterface #188,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getStacks:()Ltop/theillusivec4/curios/api/type/inventory/IDynamicStackHandler;
+       206: iload         9
+       208: aload         10
+       210: invokeinterface #203,  3          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/IDynamicStackHandler.isItemValid:(ILnet/minecraft/world/item/ItemStack;)Z
+       215: ifeq          237
+       218: aload         8
+       220: invokeinterface #188,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getStacks:()Ltop/theillusivec4/curios/api/type/inventory/IDynamicStackHandler;
+       225: iload         9
+       227: aload         10
+       229: invokeinterface #207,  3          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/IDynamicStackHandler.setStackInSlot:(ILnet/minecraft/world/item/ItemStack;)V
+       234: goto          247
+       237: aload_0
+       238: getfield      #22                 // Field invalidStacks:Lnet/minecraft/core/NonNullList;
+       241: aload         10
+       243: invokevirtual #211                // Method net/minecraft/core/NonNullList.add:(Ljava/lang/Object;)Z
+       246: pop
+       247: aload         7
+       249: invokeinterface #214,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getCosmeticStacks:()Ltop/theillusivec4/curios/api/type/inventory/IDynamicStackHandler;
+       254: iload         9
+       256: invokeinterface #192,  2          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/IDynamicStackHandler.getStackInSlot:(I)Lnet/minecraft/world/item/ItemStack;
+       261: astore        11
+       263: aload         11
+       265: invokevirtual #198                // Method net/minecraft/world/item/ItemStack.isEmpty:()Z
+       268: ifne          331
+       271: aload         8
+       273: invokeinterface #188,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getStacks:()Ltop/theillusivec4/curios/api/type/inventory/IDynamicStackHandler;
+       278: iload         9
+       280: aload         11
+       282: invokeinterface #203,  3          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/IDynamicStackHandler.isItemValid:(ILnet/minecraft/world/item/ItemStack;)Z
+       287: ifeq          321
+       290: aload         8
+       292: invokeinterface #214,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getCosmeticStacks:()Ltop/theillusivec4/curios/api/type/inventory/IDynamicStackHandler;
+       297: iload         9
+       299: aload         7
+       301: invokeinterface #214,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getCosmeticStacks:()Ltop/theillusivec4/curios/api/type/inventory/IDynamicStackHandler;
+       306: iload         9
+       308: invokeinterface #192,  2          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/IDynamicStackHandler.getStackInSlot:(I)Lnet/minecraft/world/item/ItemStack;
+       313: invokeinterface #207,  3          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/IDynamicStackHandler.setStackInSlot:(ILnet/minecraft/world/item/ItemStack;)V
+       318: goto          331
+       321: aload_0
+       322: getfield      #22                 // Field invalidStacks:Lnet/minecraft/core/NonNullList;
+       325: aload         11
+       327: invokevirtual #211                // Method net/minecraft/core/NonNullList.add:(Ljava/lang/Object;)Z
+       330: pop
+       331: iinc          9, 1
+       334: goto          151
+       337: iload         9
+       339: aload         7
+       341: invokeinterface #185,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getSlots:()I
+       346: if_icmpge     399
+       349: aload_0
+       350: getfield      #22                 // Field invalidStacks:Lnet/minecraft/core/NonNullList;
+       353: aload         7
+       355: invokeinterface #188,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getStacks:()Ltop/theillusivec4/curios/api/type/inventory/IDynamicStackHandler;
+       360: iload         9
+       362: invokeinterface #192,  2          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/IDynamicStackHandler.getStackInSlot:(I)Lnet/minecraft/world/item/ItemStack;
+       367: invokevirtual #211                // Method net/minecraft/core/NonNullList.add:(Ljava/lang/Object;)Z
+       370: pop
+       371: aload_0
+       372: getfield      #22                 // Field invalidStacks:Lnet/minecraft/core/NonNullList;
+       375: aload         7
+       377: invokeinterface #214,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getCosmeticStacks:()Ltop/theillusivec4/curios/api/type/inventory/IDynamicStackHandler;
+       382: iload         9
+       384: invokeinterface #192,  2          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/IDynamicStackHandler.getStackInSlot:(I)Lnet/minecraft/world/item/ItemStack;
+       389: invokevirtual #211                // Method net/minecraft/core/NonNullList.add:(Ljava/lang/Object;)Z
+       392: pop
+       393: iinc          9, 1
+       396: goto          337
+       399: aload_2
+       400: aload         6
+       402: aload         8
+       404: invokeinterface #217,  3          // InterfaceMethod java/util/SortedMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+       409: pop
+       410: iconst_0
+       411: istore        10
+       413: iload         10
+       415: aload         8
+       417: invokeinterface #220,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getRenders:()Lnet/minecraft/core/NonNullList;
+       422: invokevirtual #223                // Method net/minecraft/core/NonNullList.size:()I
+       425: if_icmpge     477
+       428: iload         10
+       430: aload         7
+       432: invokeinterface #220,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getRenders:()Lnet/minecraft/core/NonNullList;
+       437: invokevirtual #223                // Method net/minecraft/core/NonNullList.size:()I
+       440: if_icmpge     477
+       443: aload         8
+       445: invokeinterface #220,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getRenders:()Lnet/minecraft/core/NonNullList;
+       450: iload         10
+       452: aload         7
+       454: invokeinterface #220,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getRenders:()Lnet/minecraft/core/NonNullList;
+       459: iload         10
+       461: invokevirtual #226                // Method net/minecraft/core/NonNullList.get:(I)Ljava/lang/Object;
+       464: checkcast     #229                // class java/lang/Boolean
+       467: invokevirtual #231                // Method net/minecraft/core/NonNullList.set:(ILjava/lang/Object;)Ljava/lang/Object;
+       470: pop
+       471: iinc          10, 1
+       474: goto          413
+       477: iconst_0
+       478: istore        10
+       480: iload         10
+       482: aload         8
+       484: invokeinterface #235,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getActiveStates:()Lnet/minecraft/core/NonNullList;
+       489: invokevirtual #223                // Method net/minecraft/core/NonNullList.size:()I
+       492: if_icmpge     544
+       495: iload         10
+       497: aload         7
+       499: invokeinterface #235,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getActiveStates:()Lnet/minecraft/core/NonNullList;
+       504: invokevirtual #223                // Method net/minecraft/core/NonNullList.size:()I
+       507: if_icmpge     544
+       510: aload         8
+       512: invokeinterface #235,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getActiveStates:()Lnet/minecraft/core/NonNullList;
+       517: iload         10
+       519: aload         7
+       521: invokeinterface #235,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getActiveStates:()Lnet/minecraft/core/NonNullList;
+       526: iload         10
+       528: invokevirtual #226                // Method net/minecraft/core/NonNullList.get:(I)Ljava/lang/Object;
+       531: checkcast     #229                // class java/lang/Boolean
+       534: invokevirtual #231                // Method net/minecraft/core/NonNullList.set:(ILjava/lang/Object;)Ljava/lang/Object;
+       537: pop
+       538: iinc          10, 1
+       541: goto          480
+       544: goto          644
+       547: aload         7
+       549: invokeinterface #188,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getStacks:()Ltop/theillusivec4/curios/api/type/inventory/IDynamicStackHandler;
+       554: astore        8
+       556: aload         7
+       558: invokeinterface #214,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.getCosmeticStacks:()Ltop/theillusivec4/curios/api/type/inventory/IDynamicStackHandler;
+       563: astore        9
+       565: iconst_0
+       566: istore        10
+       568: iload         10
+       570: aload         8
+       572: invokeinterface #238,  1          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/IDynamicStackHandler.getSlots:()I
+       577: if_icmpge     644
+       580: aload         8
+       582: iload         10
+       584: invokeinterface #192,  2          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/IDynamicStackHandler.getStackInSlot:(I)Lnet/minecraft/world/item/ItemStack;
+       589: astore        11
+       591: aload         11
+       593: invokevirtual #198                // Method net/minecraft/world/item/ItemStack.isEmpty:()Z
+       596: ifne          609
+       599: aload_0
+       600: getfield      #22                 // Field invalidStacks:Lnet/minecraft/core/NonNullList;
+       603: aload         11
+       605: invokevirtual #211                // Method net/minecraft/core/NonNullList.add:(Ljava/lang/Object;)Z
+       608: pop
+       609: aload         9
+       611: iload         10
+       613: invokeinterface #192,  2          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/IDynamicStackHandler.getStackInSlot:(I)Lnet/minecraft/world/item/ItemStack;
+       618: astore        12
+       620: aload         12
+       622: invokevirtual #198                // Method net/minecraft/world/item/ItemStack.isEmpty:()Z
+       625: ifne          638
+       628: aload_0
+       629: getfield      #22                 // Field invalidStacks:Lnet/minecraft/core/NonNullList;
+       632: aload         12
+       634: invokevirtual #211                // Method net/minecraft/core/NonNullList.add:(Ljava/lang/Object;)Z
+       637: pop
+       638: iinc          10, 1
+       641: goto          568
+       644: goto          29
+       647: aload_0
+       648: getfield      #10                 // Field curios:Ljava/util/Map;
+       651: invokeinterface #76,  1           // InterfaceMethod java/util/Map.clear:()V
+       656: aload_2
+       657: invokeinterface #239,  1          // InterfaceMethod java/util/SortedMap.entrySet:()Ljava/util/Set;
+       662: invokeinterface #85,  1           // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+       667: astore_3
+       668: aload_3
+       669: invokeinterface #91,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+       674: ifeq          726
+       677: aload_3
+       678: invokeinterface #97,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+       683: checkcast     #101                // class java/util/Map$Entry
+       686: astore        4
+       688: aload_0
+       689: getfield      #10                 // Field curios:Ljava/util/Map;
+       692: aload         4
+       694: invokeinterface #103,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+       699: checkcast     #106                // class top/theillusivec4/curios/api/type/ISlotType
+       702: invokeinterface #108,  1          // InterfaceMethod top/theillusivec4/curios/api/type/ISlotType.getId:()Ljava/lang/String;
+       707: aload         4
+       709: invokeinterface #112,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+       714: checkcast     #115                // class top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler
+       717: invokeinterface #117,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+       722: pop
+       723: goto          668
+       726: return
+
+  public java.util.Map<java.lang.String, top.theillusivec4.curios.api.type.inventory.ICurioStacksHandler> asMap();
+    Code:
+         0: aload_0
+         1: getfield      #10                 // Field curios:Ljava/util/Map;
+         4: areturn
+
+  public void replace(java.util.Map<java.lang.String, top.theillusivec4.curios.api.type.inventory.ICurioStacksHandler>);
+    Code:
+         0: aload_0
+         1: getfield      #10                 // Field curios:Ljava/util/Map;
+         4: invokeinterface #76,  1           // InterfaceMethod java/util/Map.clear:()V
+         9: aload_0
+        10: getfield      #10                 // Field curios:Ljava/util/Map;
+        13: aload_1
+        14: invokeinterface #240,  2          // InterfaceMethod java/util/Map.putAll:(Ljava/util/Map;)V
+        19: return
+
+  public void serialize(net.minecraft.world.level.storage.ValueOutput);
+    Code:
+         0: aload_1
+         1: ldc           #243                // String Curios
+         3: invokeinterface #245,  2          // InterfaceMethod net/minecraft/world/level/storage/ValueOutput.childrenList:(Ljava/lang/String;)Lnet/minecraft/world/level/storage/ValueOutput$ValueOutputList;
+         8: astore_2
+         9: aload_0
+        10: getfield      #10                 // Field curios:Ljava/util/Map;
+        13: aload_2
+        14: invokedynamic #251,  0            // InvokeDynamic #0:accept:(Lnet/minecraft/world/level/storage/ValueOutput$ValueOutputList;)Ljava/util/function/BiConsumer;
+        19: invokeinterface #255,  2          // InterfaceMethod java/util/Map.forEach:(Ljava/util/function/BiConsumer;)V
+        24: return
+
+  public void deserialize(net.minecraft.world.level.storage.ValueInput);
+    Code:
+         0: aload_0
+         1: getfield      #10                 // Field curios:Ljava/util/Map;
+         4: invokeinterface #76,  1           // InterfaceMethod java/util/Map.clear:()V
+         9: aload_1
+        10: ldc           #243                // String Curios
+        12: invokeinterface #259,  2          // InterfaceMethod net/minecraft/world/level/storage/ValueInput.childrenListOrEmpty:(Ljava/lang/String;)Lnet/minecraft/world/level/storage/ValueInput$ValueInputList;
+        17: astore_2
+        18: aload_2
+        19: invokeinterface #265,  1          // InterfaceMethod net/minecraft/world/level/storage/ValueInput$ValueInputList.isEmpty:()Z
+        24: ifeq          32
+        27: aload_0
+        28: invokevirtual #268                // Method resetInventory:()V
+        31: return
+        32: aload_2
+        33: aload_0
+        34: invokedynamic #271,  0            // InvokeDynamic #1:accept:(Ltop/theillusivec4/curios/common/capability/CurioInventory;)Ljava/util/function/Consumer;
+        39: invokeinterface #274,  2          // InterfaceMethod net/minecraft/world/level/storage/ValueInput$ValueInputList.forEach:(Ljava/util/function/Consumer;)V
+        44: return
+
+  private void lambda$deserialize$0(net.minecraft.world.level.storage.ValueInput);
+    Code:
+         0: aload_1
+         1: invokeinterface #277,  1          // InterfaceMethod net/minecraft/world/level/storage/ValueInput.keySet:()Ljava/util/Set;
+         6: invokeinterface #85,  1           // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+        11: astore_2
+        12: aload_2
+        13: invokeinterface #91,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+        18: ifeq          79
+        21: aload_2
+        22: invokeinterface #97,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        27: checkcast     #130                // class java/lang/String
+        30: astore_3
+        31: aload_3
+        32: invokevirtual #280                // Method java/lang/String.isEmpty:()Z
+        35: ifne          76
+        38: new           #132                // class top/theillusivec4/curios/common/inventory/CurioStacksHandler
+        41: dup
+        42: aload_0
+        43: aload_3
+        44: invokespecial #281                // Method top/theillusivec4/curios/common/inventory/CurioStacksHandler."<init>":(Ltop/theillusivec4/curios/common/capability/CurioInventory;Ljava/lang/String;)V
+        47: astore        4
+        49: aload         4
+        51: aload_1
+        52: aload_3
+        53: invokeinterface #284,  2          // InterfaceMethod net/minecraft/world/level/storage/ValueInput.childOrEmpty:(Ljava/lang/String;)Lnet/minecraft/world/level/storage/ValueInput;
+        58: invokeinterface #288,  2          // InterfaceMethod top/theillusivec4/curios/api/type/inventory/ICurioStacksHandler.deserialize:(Lnet/minecraft/world/level/storage/ValueInput;)V
+        63: aload_0
+        64: getfield      #10                 // Field curios:Ljava/util/Map;
+        67: aload_3
+        68: aload         4
+        70: invokeinterface #117,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+        75: pop
+        76: goto          12
+        79: return
+
+  private static void lambda$serialize$0(net.minecraft.world.level.storage.ValueOutput$ValueOutputList, java.lang.String, top.theillusivec4.curios.api.type.inventory.ICurioStacksHandler);
+    Code:
+         0: aload_0
+         1: invokeinterface #292,  1          // InterfaceMethod net/minecraft/world/level/storage/ValueOutput$ValueOutputList.addChild:()Lnet/minecraft/world/level/storage/ValueOutput;
+         6: astore_3
+         7: aload_3
+         8: aload_1
+         9: aload_2
+        10: invokeinterface #298,  3          // InterfaceMethod net/minecraft/world/level/storage/ValueOutput.putChild:(Ljava/lang/String;Lnet/neoforged/neoforge/common/util/ValueIOSerializable;)V
+        15: return
+}

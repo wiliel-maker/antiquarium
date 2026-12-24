@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "antiquarium:glass_shard",
+    "antiquarium:glass_shard",
+    "antiquarium:glass_shard",
+    "minecraft:amethyst_shard"
+  ],
+  "result": {
+    "id": "antiquarium:glass_prism"
+  }
+}

@@ -1,0 +1,24 @@
+﻿def museum_background() -> Image.Image:
+    w, h = 760, 460
+    im = parchment_panel(w, h, seed=2, border_color=(48, 38, 30), gold=(182, 146, 86))
+    def soft(d):
+        d.rectangle([24, 24, w - 24, 110], fill=(255, 240, 204, 62))
+        d.rounded_rectangle([40, 344, w - 40, h - 36], radius=10, fill=(78, 56, 34, 46))
+    im = soft_layer(im, soft)
+    d = ImageDraw.Draw(im, "RGBA")
+    d.line([(44, 116), (w - 44, 116)], fill=(120, 88, 52, 150), width=2)
+    d.line([(w // 2, 124), (w // 2, 342)], fill=(120, 88, 52, 90), width=1)
+    d.line([(52, 356), (w - 52, 356)], fill=(176, 140, 84, 120), width=1)
+    d.rounded_rectangle([40, 344, w - 40, h - 36], radius=10, outline=(128, 96, 58, 150), width=2)
+    return im
+
+
+def restoration_background() -> Image.Image:
+    w, h = 720, 440
+    im = parchment_panel(w, h, seed=1, border_color=(64, 44, 28), gold=(178, 138, 76))
+    im = soft_layer(im, lambda d: d.rectangle([24, 24, w - 24, 96], fill=(255, 240, 204, 58)))
+    d = ImageDraw.Draw(im, "RGBA")
+    d.line([(44, 102), (w - 44, 102)], fill=(120, 88, 52, 150), width=2)
+    return im
+
+

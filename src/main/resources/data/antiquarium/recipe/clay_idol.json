@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "antiquarium:pottery_shard",
+    "antiquarium:pottery_shard",
+    "antiquarium:pottery_shard",
+    "minecraft:clay_ball"
+  ],
+  "result": {
+    "id": "antiquarium:clay_idol"
+  }
+}
